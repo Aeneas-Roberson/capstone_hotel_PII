@@ -1,6 +1,6 @@
 # Repeatability, input format, and OCR comparison (October 30, 2026)
 
-Same 2,550 documents, answer keys, and Google configuration as `../01_formatting_variants/` (18 infoTypes, POSSIBLE).
+Same 2,550 documents, answer keys, and Google configuration as `../formatting_variants/` (18 infoTypes, POSSIBLE).
 Only the way the documents reach Google changes.
 
 | Run | What Google received | Run folder (`output/sdp_inspections/`) | Requests |
