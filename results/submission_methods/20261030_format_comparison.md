@@ -1,6 +1,6 @@
 # Repeatability, input format, and OCR comparison (October 30, 2026)
 
-Same 2,550 documents, answer keys, and Google configuration as `../formatting_variants/` (18 infoTypes, POSSIBLE).
+Same 2,550 documents, answer keys, and Google configuration as `../01_formatting_variants/` (18 infoTypes, POSSIBLE).
 Only the way the documents reach Google changes.
 
 | Run | What Google received | Run folder (`output/sdp_inspections/`) | Requests |
@@ -55,8 +55,7 @@ Every row is in `20261030_format_comparison.csv`; each run's full table is in `2
 
 1. **Repeatability.** The repeat run returned identical findings for 2,425 of 2,550 documents (95%). The rest
    differ in 266 of about 239,000 findings, mostly LOCATION, STREET_ADDRESS, and ORGANIZATION_NAME spans whose
-   boundaries shift. Every score moved by 0.005 or less, so the variant results are repeatable. The clean
-   card, confirmation, and Today's Guests runs from October 28 also match today's for 352 of 360 documents.
+   boundaries shift. Every score moved by 0.005 or less, so the variant results are repeatable.
 2. **Plain text sent one document at a time scores best.** Sending the PDFs is slightly worse overall (0.918 vs
    0.929), almost entirely on addresses. As a PDF, guest addresses are found far less often (recall 0.734 vs
    0.937), mainly on registration cards (0.574 vs 0.941; folios 0.880 vs 0.934), and abbreviated suffixes hurt much more (0.737 vs 0.903).
