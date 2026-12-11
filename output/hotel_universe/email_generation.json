@@ -1,0 +1,2628 @@
+{
+  "seed": 2026102801,
+  "domains": [
+    [
+      "gmail.com",
+      40
+    ],
+    [
+      "yahoo.com",
+      14
+    ],
+    [
+      "outlook.com",
+      12
+    ],
+    [
+      "hotmail.com",
+      10
+    ],
+    [
+      "icloud.com",
+      10
+    ],
+    [
+      "aol.com",
+      5
+    ],
+    [
+      "comcast.net",
+      4
+    ],
+    [
+      "protonmail.com",
+      3
+    ],
+    [
+      "att.net",
+      2
+    ]
+  ],
+  "patterns": [
+    [
+      "first_name+last_name",
+      22
+    ],
+    [
+      "first_initial+last_name",
+      12
+    ],
+    [
+      "first_initial+last_name+birth_year",
+      12
+    ],
+    [
+      "first_name+last_name+birth_year",
+      8
+    ],
+    [
+      "first_name+last_initial",
+      7
+    ],
+    [
+      "last_name+first_name",
+      5
+    ],
+    [
+      "last_name+first_initial+area_code",
+      5
+    ],
+    [
+      "first_name+last_name+number",
+      6
+    ],
+    [
+      "first_name+color",
+      3
+    ],
+    [
+      "first_name+hobby",
+      3
+    ],
+    [
+      "first_name+industry",
+      3
+    ],
+    [
+      "industry+last_name",
+      2
+    ],
+    [
+      "first_initial+last_initial+city",
+      2
+    ],
+    [
+      "first_name+city+area_code",
+      2
+    ],
+    [
+      "username",
+      4
+    ],
+    [
+      "first_name+birth_year",
+      4
+    ]
+  ],
+  "separators": [
+    [
+      "",
+      55
+    ],
+    [
+      ".",
+      30
+    ],
+    [
+      "_",
+      10
+    ],
+    [
+      "-",
+      5
+    ]
+  ],
+  "previous_format": "guest.NNNN@example.com",
+  "emails": {
+    "0052e507-c603-54b4-9f74-bfd36aa64f4d": {
+      "email": "d_tibbetts@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "_"
+    },
+    "0077bb66-3bfd-52b7-bfae-2134d6be5032": {
+      "email": "raven.ziegler@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "02a095a1-c577-5c08-a160-06a5300f0480": {
+      "email": "v-t-centertuftonboro@gmail.com",
+      "pattern": "first_initial+last_initial+city",
+      "separator": "-"
+    },
+    "02c5271f-ba4c-5e1f-811d-f2dfc8d03c59": {
+      "email": "rlivingston1984@yahoo.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "042b8f05-033c-51e0-bb56-5ad2442e0f06": {
+      "email": "kdliscomb@icloud.com",
+      "pattern": "first_initial+last_initial+city",
+      "separator": ""
+    },
+    "04d57948-c887-5340-a000-f8bd1555145a": {
+      "email": "ryderhammer@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "06cf9aea-b862-5d07-85ea-aee55d6c0900": {
+      "email": "melodyblankenship96@protonmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "07342f87-3451-534a-829f-5bb8061b6197": {
+      "email": "a_boehm_69@outlook.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "_"
+    },
+    "077dec23-b6a4-5810-957e-0be43cb55156": {
+      "email": "eddiecraven62@outlook.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "087f18b4-f770-53bc-af09-f829273d1b4f": {
+      "email": "izanhudson63@gmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "0a647466-fe98-5c11-a280-e2191bb13869": {
+      "email": "cahill.william@hotmail.com",
+      "pattern": "last_name+first_name",
+      "separator": "."
+    },
+    "0a9b6652-7b14-5d12-b479-04c66adf5eb6": {
+      "email": "bluejazmin@gmail.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "0b04d20d-bc0a-592b-87a1-e42ee110ca55": {
+      "email": "light_tessa@comcast.net",
+      "pattern": "last_name+first_name",
+      "separator": "_"
+    },
+    "0c913803-2d91-567d-b0b8-3009635be025": {
+      "email": "enoch.newkirk.1975@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "."
+    },
+    "0d0fe105-9bbf-5c88-9e0a-363c0b6da110": {
+      "email": "fs1yxu18i62n@yahoo.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "0d519a8c-1016-5ce4-a806-fd12087e9098": {
+      "email": "ilianalawson@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "0dcf4b37-6af5-54f4-9def-dd5f11e18d83": {
+      "email": "elleshockley44@outlook.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "0ee0a9bc-79ca-55f8-b325-1a4fe6a77fcb": {
+      "email": "mmeyers@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "0ee3f46f-9296-5264-8311-31a09ea5eb12": {
+      "email": "beckvernon@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "0ef0e7cc-0879-5341-919e-df1b11104419": {
+      "email": "ari.alarcon@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "0efcdb9b-3570-5866-97ff-1870d41c5713": {
+      "email": "nsegal@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "0f33a319-092c-56f4-aa67-6cc2b6786825": {
+      "email": "caidenphoto@yahoo.com",
+      "pattern": "first_name+hobby",
+      "separator": ""
+    },
+    "103bd456-020e-5b92-be3c-faf1a96c75d7": {
+      "email": "samara76@icloud.com",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "10f17944-362c-5375-aedf-c6ce14f6fa6a": {
+      "email": "cassius1963@comcast.net",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "10f31900-8023-5360-a9c3-b6ff01de2daf": {
+      "email": "curleyxavier@gmail.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "112e1c58-bdda-5d40-80e7-6f08a59390d2": {
+      "email": "wagonerm231@comcast.net",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "1182d585-1779-55e6-a8c7-87015623695c": {
+      "email": "everlee1961@outlook.com",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "1207c4ee-5f49-5e8f-b257-e12bff28d136": {
+      "email": "scaban1984@yahoo.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "120c62f5-58bb-5f8b-adbb-b9054ff19c08": {
+      "email": "kmaldonado55@yahoo.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "12508703-d232-5e6e-bc32-25b91b34fb52": {
+      "email": "c.sparrow@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "137afcf7-018c-5c8b-a88d-0d3bab20df28": {
+      "email": "evelinak@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "14100a08-987e-55ad-ab79-53cbd8e20c80": {
+      "email": "voamoura@gmail.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "14179965-82ea-5db4-b2ec-5bdc38094c4a": {
+      "email": "eliseoshay@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "14acbee4-4d52-515f-bc24-ed641cec7164": {
+      "email": "sashadoss61@comcast.net",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "15871d62-348b-58dc-ac5f-3dd675353e4a": {
+      "email": "jmercado@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "175e77d4-0420-5fca-a850-98e95fd9cae1": {
+      "email": "j.holcomb@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "177c54ff-59ce-591c-8880-6e58249929c6": {
+      "email": "bfraley@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "182e6bbb-535a-5957-bbe1-0422f204cbd0": {
+      "email": "dbrowne2007@hotmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "18733587-8037-5ded-9cec-832cb5b55b67": {
+      "email": "liliana1994@gmail.com",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "19146d93-b26a-54c6-b315-3936147b4a19": {
+      "email": "danielscharlee@hotmail.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "191cb6a7-2c79-5fc6-9e03-f36bd3254398": {
+      "email": "jayla.runs@yahoo.com",
+      "pattern": "first_name+hobby",
+      "separator": "."
+    },
+    "19a7521e-c22a-500b-9a80-3c6b5c300034": {
+      "email": "lilith.c@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": "."
+    },
+    "19eb618e-d813-54f8-af12-19a4c207f461": {
+      "email": "lacroixl534@gmail.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "1a392f40-e8f5-5b94-9c82-1f4b7ac0ac25": {
+      "email": "lucathomson@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "1a782f27-bb1d-5f77-93f5-5733d8b77d01": {
+      "email": "legacy.brink@comcast.net",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "1b06d1f0-9b98-52dd-99f7-94cd88879cd3": {
+      "email": "kyro.gandy.16@yahoo.com",
+      "pattern": "first_name+last_name+number",
+      "separator": "."
+    },
+    "1c2a2d3f-a2a1-55c2-89c5-65ac6d44fb03": {
+      "email": "durhams975@gmail.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "1c535766-38d8-51ae-a335-a13595baff23": {
+      "email": "shepherd.burley@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "1ca4beb6-c1c6-571f-af68-480fb0586b4e": {
+      "email": "stormi.adler.77@outlook.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "."
+    },
+    "1d04fe2e-61d1-500c-9b93-e365a97cbd1e": {
+      "email": "r.cushman@icloud.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "1d31d6d2-9473-595a-836f-82fa4d1aebaa": {
+      "email": "felix.thorp@icloud.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "1d95f0e0-ea76-5734-9af4-00ca6a97e9f5": {
+      "email": "elishagray@gmail.com",
+      "pattern": "first_name+color",
+      "separator": ""
+    },
+    "1dc9854d-6e39-527a-89e8-bf2d6a544a06": {
+      "email": "s_queen@icloud.com",
+      "pattern": "first_initial+last_name",
+      "separator": "_"
+    },
+    "1de7927f-4f50-5972-82a0-f6cbb03f4d22": {
+      "email": "denversimms6334@yahoo.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "1de980d0-79af-52a8-a781-5bb2fe532fc7": {
+      "email": "mcclaine907@yahoo.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "1df48f47-dec0-544e-81e0-378cea2f5822": {
+      "email": "abpaterson@yahoo.com",
+      "pattern": "first_initial+last_initial+city",
+      "separator": ""
+    },
+    "1e611e00-d664-546e-95f5-aca622d1635d": {
+      "email": "ronan_cade_1@gmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": "_"
+    },
+    "1f4f5c0e-6bdd-57c2-9956-d0a54c19b810": {
+      "email": "eduardo.wong@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "1fcf2625-1837-5f97-b143-f45dca198939": {
+      "email": "f.altman@outlook.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "1fde7288-96b0-5408-9db7-9b92a4c1a67a": {
+      "email": "millieshivers@aol.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "215a82b7-9049-5d22-8c58-c6d988939feb": {
+      "email": "leannaskaggs@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "21f32c91-3797-5600-813d-3ef8d6e6546b": {
+      "email": "lerner.ameer@gmail.com",
+      "pattern": "last_name+first_name",
+      "separator": "."
+    },
+    "2223b2f3-7d83-5f59-b849-c15c2c8a1e17": {
+      "email": "wellsphoto@aol.com",
+      "pattern": "first_name+hobby",
+      "separator": ""
+    },
+    "223e23d8-5a29-5b88-8dea-066d884a2c10": {
+      "email": "vicente.clary.2004@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "."
+    },
+    "2275685a-47c1-5916-af21-9a682b3cd838": {
+      "email": "zariyah-blue@outlook.com",
+      "pattern": "first_name+color",
+      "separator": "-"
+    },
+    "231bdd1b-01b6-5231-809b-e5846cef1287": {
+      "email": "tristan_snyder@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "_"
+    },
+    "2503f8d9-1888-592b-b01f-a4e09790189a": {
+      "email": "kbehrens03@att.net",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "2510fbf6-3ddb-5f04-a7ab-8db66c50d819": {
+      "email": "bacosta04@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "252aada1-7b76-5c7c-b821-55e4630479f1": {
+      "email": "judah.toler@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "252e5c68-462b-55b7-a9b9-ade4265e16dd": {
+      "email": "angieolive@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "26008642-003e-5644-ad2f-8346c11ed1ba": {
+      "email": "dilandehart54@yahoo.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "2615c623-5755-599d-aa20-87e16829defb": {
+      "email": "l_shuman@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": "_"
+    },
+    "26617e6d-b286-514c-b0b0-6b20314b33ad": {
+      "email": "consultingfredrickson@icloud.com",
+      "pattern": "industry+last_name",
+      "separator": ""
+    },
+    "26bd75ba-e8ba-546e-96cd-b22923482fb2": {
+      "email": "emmett.w@icloud.com",
+      "pattern": "first_name+last_initial",
+      "separator": "."
+    },
+    "27a0883f-1e05-5d02-b7d2-8635c3deb4be": {
+      "email": "cruzordonez@aol.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "27ed8c87-e538-5af6-b586-d4a96f78953d": {
+      "email": "bracken.k.402@outlook.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": "."
+    },
+    "2944a5ff-b2a0-540c-a7c8-5db55ae33c4a": {
+      "email": "h.stephens.1981@hotmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "."
+    },
+    "297018ff-e4b1-563c-9ac0-da7aafcf8af7": {
+      "email": "cayden_reed_86@aol.com",
+      "pattern": "first_name+last_name+number",
+      "separator": "_"
+    },
+    "2bcbc970-cfe1-56de-bdec-9390f2196a86": {
+      "email": "mustafam@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "2bf14ba4-2eb9-5061-b8e3-05fcbbcb1f85": {
+      "email": "derrickwhittle62@outlook.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "2c671eea-65dc-5b17-aefa-a1493ffa70d5": {
+      "email": "rglover94@outlook.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "2d3213af-e8af-5eb9-ae05-e33041cf84ee": {
+      "email": "matteo.singer.88@aol.com",
+      "pattern": "first_name+last_name+number",
+      "separator": "."
+    },
+    "2e4d9b99-719a-57f4-929a-a37a73c4dca8": {
+      "email": "asiegel96@outlook.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "2ec98a8f-3e1a-5ddc-89d6-7aeb26304fbd": {
+      "email": "hopefite61@comcast.net",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "2f4200ee-7c0d-5fe8-ac87-27509c3bc184": {
+      "email": "roy.d@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": "."
+    },
+    "2f7357c8-f5eb-5aa3-abcd-b1cf4469fadf": {
+      "email": "casperrand62@outlook.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "2fb532bc-91b5-53b7-9c05-954660f00286": {
+      "email": "sledge-mabel@yahoo.com",
+      "pattern": "last_name+first_name",
+      "separator": "-"
+    },
+    "3077d9b5-c3c3-56c2-b759-64e1da0e9fad": {
+      "email": "rowens@yahoo.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "308f9e11-3480-52e7-b737-a6739bd4a10c": {
+      "email": "s_keane_1951@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "_"
+    },
+    "31bdf06d-5d2d-5b25-85b4-1259cdfcabeb": {
+      "email": "ashlynnedgar54@gmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "320d9569-0024-5347-b4c1-936a72e0879d": {
+      "email": "denver.overton.1996@outlook.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "."
+    },
+    "32abe29a-dbdb-5f2f-bb07-bed447e38c3c": {
+      "email": "dredden1422@hotmail.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "32cf15cb-0c42-5588-b202-c6f47bbee255": {
+      "email": "baca4317@gmail.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "32edfb20-d20d-5d95-b877-042097a918d8": {
+      "email": "jason.forrest.38@gmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": "."
+    },
+    "33156ae7-714a-595b-82cf-f4a776dffefc": {
+      "email": "lbannister1959@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "34628bcf-92bd-580a-8445-e97c92172c80": {
+      "email": "noeclary@hotmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "34e71c14-139f-5133-8b93-7f3647d21d3d": {
+      "email": "b_bundy@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "_"
+    },
+    "34ff997a-61e4-5fb2-ac3f-c880b4c181aa": {
+      "email": "oakleemckenna@icloud.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "35b14b44-c64d-51c0-a20a-284e7ab5c683": {
+      "email": "connellmariel@icloud.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "35bbe97e-a486-5984-9461-0e97ecf312be": {
+      "email": "bmunger67@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "3693a92d-0249-58dd-803f-277173e59089": {
+      "email": "eleanorastreet15@yahoo.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "37e78e64-73b5-502f-a3bf-afe57f187ee1": {
+      "email": "leilanim@icloud.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "3861b8ad-c7b4-5bc9-a662-475d63dc0b29": {
+      "email": "lylahbenson@icloud.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "387b298d-dec9-59ae-9564-0d5dd8de5241": {
+      "email": "mchurch@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "3a2e4372-330e-508f-b7af-2a4816680905": {
+      "email": "niko.lashley@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "3afaa621-32cc-5b37-a914-7981d05b1851": {
+      "email": "ssasser93@outlook.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "3b756f10-4515-5388-9d52-3e42c12e2422": {
+      "email": "gabriellebauer@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "3bc62553-7c39-5639-8e56-09767acc3942": {
+      "email": "stanley_m@icloud.com",
+      "pattern": "first_name+last_initial",
+      "separator": "_"
+    },
+    "3bfcbfd2-4724-5eca-9468-a74a898f37dc": {
+      "email": "cal_ridley@hotmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "_"
+    },
+    "3bffa904-a6fb-5af0-bdd8-df1c78cefb8f": {
+      "email": "kollyns.whipple@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "3c62e474-f526-53a6-878a-8a6a09deee0f": {
+      "email": "emir.68@gmail.com",
+      "pattern": "first_name+birth_year",
+      "separator": "."
+    },
+    "3c856255-eb2c-5df3-9539-aa75b490fb33": {
+      "email": "y-irizarry-1958@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "-"
+    },
+    "3cb3d756-8a92-5529-8f8e-806bfd35bb57": {
+      "email": "m_golden@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "_"
+    },
+    "3cbdf34c-d997-5097-88fc-99cfb3cf0cfd": {
+      "email": "kyree.fosston.612@gmail.com",
+      "pattern": "first_name+city+area_code",
+      "separator": "."
+    },
+    "3d00dee8-e2ca-5edc-9121-c6ee9c16192a": {
+      "email": "bonniebrock@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "3d02ec6b-5ee4-50e6-97be-44759f4d386b": {
+      "email": "blair_c_605@yahoo.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": "_"
+    },
+    "3d7c7945-9e97-5a9c-9a95-656d36a58cc1": {
+      "email": "bkitchen1992@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "3e0bdb2a-69a7-5283-b4ec-3f2858deec33": {
+      "email": "adame-h-475@yahoo.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": "-"
+    },
+    "400140a9-3f32-502e-9763-eeeedabf3dc1": {
+      "email": "c_sisk@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": "_"
+    },
+    "40498004-07a2-5615-8959-5f4ab1d1223e": {
+      "email": "treysatterfield@aol.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "40ba8319-158b-5407-aee5-2d57200fa1e8": {
+      "email": "mediabarfield@yahoo.com",
+      "pattern": "industry+last_name",
+      "separator": ""
+    },
+    "40bffcff-1801-52f3-ac84-1ff319938dd6": {
+      "email": "salescoyle@yahoo.com",
+      "pattern": "industry+last_name",
+      "separator": ""
+    },
+    "40daf386-d75e-51f0-9815-beb7215fcfa8": {
+      "email": "reuben.grady@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "4119d0d1-4742-529d-92d0-3e44f1e6e579": {
+      "email": "lfrederick1949@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "41ffa096-f04b-5c3f-a397-22dbb9f8f743": {
+      "email": "dstallings@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "4242a20f-8159-57fc-88ae-b13d54347444": {
+      "email": "rrutter@protonmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "43943a8f-ddee-5012-b1f1-d1ea78811c05": {
+      "email": "woodruff-e-720@yahoo.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": "-"
+    },
+    "43bfec09-17b6-5cad-bc28-96549bd259b4": {
+      "email": "jordancrouch45@yahoo.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "448cd8c3-6be4-53d7-8034-6b0957788b9d": {
+      "email": "kallieconnors@gmail.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "44abcbd9-727c-51e5-bcdc-6f24c29a020c": {
+      "email": "a.burdette@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "4529b8b1-670d-546b-95ff-6c27af43d432": {
+      "email": "angelas@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "454ba3a6-d31a-5313-b18c-13256b5cfd69": {
+      "email": "bmalone@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "457d0ae9-2f8a-5857-9f26-d10cd79b44e0": {
+      "email": "mbrandenburg@gmail.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "458d4fc8-18c7-504c-a0de-256c0a72e185": {
+      "email": "sfritz@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "4680ceb6-d8bb-53e9-b3c4-41af061772dd": {
+      "email": "kbynum@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "46be1d31-04b2-5162-8d74-b9b28d2bdc9a": {
+      "email": "e.arndt.1975@icloud.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "."
+    },
+    "4761d081-40b4-54a9-b75b-337cf69010d5": {
+      "email": "freedmand320@outlook.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "47984869-9d99-5189-b3e8-277479f2bd90": {
+      "email": "teresa-virginiacity-406@gmail.com",
+      "pattern": "first_name+city+area_code",
+      "separator": "-"
+    },
+    "48848f81-5370-5ba5-b0d0-1143379ee4df": {
+      "email": "choigloria@yahoo.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "489c8820-36c3-5892-98cd-fbb7ec6a4938": {
+      "email": "eddiepinkerton77@icloud.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "48ae80aa-012e-50c6-bddc-0a78c5afb7a4": {
+      "email": "alma_music@comcast.net",
+      "pattern": "first_name+hobby",
+      "separator": "_"
+    },
+    "495b8af0-2a56-5597-a25a-ab0efe505e17": {
+      "email": "isa.media@gmail.com",
+      "pattern": "first_name+industry",
+      "separator": "."
+    },
+    "4a553c90-f232-5568-bbf1-a5de10e11f93": {
+      "email": "bruce.brunswick.478@icloud.com",
+      "pattern": "first_name+city+area_code",
+      "separator": "."
+    },
+    "4aa005ef-d0d7-59e6-9536-098f10099e1e": {
+      "email": "hughw@icloud.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "4aedbc46-5fdb-5eb0-9aee-f64ef2b0de77": {
+      "email": "marco.nurse@aol.com",
+      "pattern": "first_name+industry",
+      "separator": "."
+    },
+    "4b30440d-05bc-5edb-8736-33812e0a2191": {
+      "email": "catalinahedrick@comcast.net",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "4b65161f-8386-5125-a40f-7e2234a0a625": {
+      "email": "sager.zariah@yahoo.com",
+      "pattern": "last_name+first_name",
+      "separator": "."
+    },
+    "4bee022a-5c59-5c0f-8687-086ce2c04ac0": {
+      "email": "mccoymusic@gmail.com",
+      "pattern": "first_name+hobby",
+      "separator": ""
+    },
+    "4c2eb444-e9ce-5a84-89fd-dce22be3101b": {
+      "email": "alena-peyton-54@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "-"
+    },
+    "4c3c2afe-110e-5f61-ae8f-8ffa74ca50cc": {
+      "email": "kwitte@aol.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "4cb425ae-4f29-5aef-b353-fc652688ab1a": {
+      "email": "harmonym@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "4d27ea0a-c2b3-5ef0-985e-86a8d403e9c1": {
+      "email": "hbyars@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "4dc7e260-2b7f-58b8-93ac-387951ae7f2e": {
+      "email": "c.elston@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "4e55b0b1-8708-5376-abc2-8bbe8d080dac": {
+      "email": "kalebcummins@aol.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "4f2f766c-cc2e-5418-a006-2537368ca3bb": {
+      "email": "liliannad@yahoo.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "502d11f6-ebaa-5c9a-9f8e-8b462c54fe98": {
+      "email": "clooney@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "521baf12-7961-5bbd-84be-189eb6be0482": {
+      "email": "sergio.mora.99@gmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": "."
+    },
+    "53bfa32b-a24d-532b-85eb-905b6b90b658": {
+      "email": "emerald.red@gmail.com",
+      "pattern": "first_name+color",
+      "separator": "."
+    },
+    "54dd63c4-c954-5557-a73f-83154477e1a3": {
+      "email": "aselby@outlook.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "553c65d4-b695-5e9e-a146-f163f2aab612": {
+      "email": "conner_lacroix_1962@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "_"
+    },
+    "555db33e-49e5-5282-9f2b-90b1575e5b52": {
+      "email": "liv.sherry@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "5591d3aa-89f9-5c9a-be84-be1f67c2eac8": {
+      "email": "romefrost@yahoo.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "56014071-e036-5dd2-a6d6-7232d7448150": {
+      "email": "ricardotech@outlook.com",
+      "pattern": "first_name+industry",
+      "separator": ""
+    },
+    "562c98d0-ec02-5a5f-aa09-5f3d07013eb7": {
+      "email": "glombardo@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "567e7d1c-3527-5ddf-bc6a-3dfb61cf36b8": {
+      "email": "b.henderson.1985@protonmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "."
+    },
+    "56d7179d-cd7d-5344-996a-79392f864011": {
+      "email": "jairo.browne.92@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "."
+    },
+    "56fddaa8-9f42-584a-885a-e320ad124524": {
+      "email": "s.speer@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "591ff24a-a66e-54fe-8e63-946b7fd567f3": {
+      "email": "ccoffin66@protonmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "59682bfd-7bce-5927-8468-98e3c7b0ac82": {
+      "email": "m-hibbard-2003@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "-"
+    },
+    "5a7f65a1-957e-5fc8-afcc-0bf52cc9389a": {
+      "email": "r.scruggs.1948@yahoo.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "."
+    },
+    "5acb3601-5195-5eed-aaeb-8dc7f3742246": {
+      "email": "ecarman1985@outlook.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "5c0c9957-40b9-5650-9357-d0dda0f85303": {
+      "email": "colemerchant60@gmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "5cd5e62d-b878-5623-9bab-9315d19d4508": {
+      "email": "alannadesantis7168@gmail.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "5d0ac6f8-c3ed-5791-b962-2faf869b83cc": {
+      "email": "c.erdmann@icloud.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "5d708bbc-5b28-578a-9ac6-dae100e56f2c": {
+      "email": "enzocrooks@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "5dd8a322-f66f-5afe-b744-cfb586041fc3": {
+      "email": "brylee.kirkland@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "5de63a7a-d2f1-5407-99af-77b9e0a9f428": {
+      "email": "gentile_persephone@aol.com",
+      "pattern": "last_name+first_name",
+      "separator": "_"
+    },
+    "5df4b3ae-537b-56ef-a44c-7587d714ce75": {
+      "email": "dfarley@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "5fb58f2a-07b3-5f0c-9674-9dc1ada1eeff": {
+      "email": "dayana.kinard@yahoo.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "5fc8a5ea-1fa2-5977-a2b2-23812638adf2": {
+      "email": "grossc703@outlook.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "60038af4-6532-57f1-b86a-9d7d18cd5d95": {
+      "email": "o7zwq5yocv@yahoo.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "60b7edf6-63f7-533b-8959-d7b639d77727": {
+      "email": "coleson.gallegos@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "6219d034-19fd-5d2a-81ee-17dfa12e5f55": {
+      "email": "kaivanmeter@att.net",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "623dce5e-8af5-5013-910e-e76e8b7add2b": {
+      "email": "abraham.whitesandsmissilerange.505@yahoo.com",
+      "pattern": "first_name+city+area_code",
+      "separator": "."
+    },
+    "63598f46-503e-5443-8efd-b868df398ee5": {
+      "email": "jkillian1990@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "63bb8dcf-3305-5007-8369-a57758ae801a": {
+      "email": "antonio.prescott.36@gmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": "."
+    },
+    "63ccacb7-44b5-582c-8f91-eeed9cfe8223": {
+      "email": "jameson1960@gmail.com",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "66312fcc-c4a0-5e8b-8b4b-e0b7124d7ab3": {
+      "email": "neil.reagan@icloud.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "66a866fa-cc84-5797-a2ac-83b8430cfc70": {
+      "email": "harmonya@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "6769ee68-96ad-5776-aa50-e809d8deb66b": {
+      "email": "pollardmercy@yahoo.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "6860855f-1c51-5453-b9d4-c4dbc65735c8": {
+      "email": "kalebcrouse@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "68cc3835-cb23-5848-a0e9-524243b750c9": {
+      "email": "julien-ahsahka-986@gmail.com",
+      "pattern": "first_name+city+area_code",
+      "separator": "-"
+    },
+    "6a54e331-7df1-544c-abd5-ad036a14547b": {
+      "email": "cooks_s_802@gmail.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": "_"
+    },
+    "6b85efb1-c497-547a-b8c6-263a091865ae": {
+      "email": "ali_fink_95@outlook.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "_"
+    },
+    "6be31840-d1bf-5206-8c37-b0b5fd9166c1": {
+      "email": "christian.lira@yahoo.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "6c20d35d-49f1-5e0b-adf9-0788839c6656": {
+      "email": "boazaviles52@protonmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "6c985afe-33a0-57ac-a24a-e2935fec8f96": {
+      "email": "meilanim@protonmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "6cb65011-8bfe-5582-9008-d1b7da12b209": {
+      "email": "dbrackett1986@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "6d86f718-1c20-548d-b54c-70542455c1ed": {
+      "email": "eastonmusic@hotmail.com",
+      "pattern": "first_name+hobby",
+      "separator": ""
+    },
+    "6db7509e-73c3-5122-9855-97c0552ba168": {
+      "email": "falcon.makai@outlook.com",
+      "pattern": "last_name+first_name",
+      "separator": "."
+    },
+    "6dc72e9a-8a80-5dba-adf4-8706552e34ab": {
+      "email": "legacycramer@icloud.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "6e08433d-3bfd-5589-945f-d85a80195a79": {
+      "email": "calum.hall@hotmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "6e37abe8-2585-5576-a39a-641b8a5f3c77": {
+      "email": "jazmine-alcala-1972@outlook.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "-"
+    },
+    "6e83cf5f-b9d5-5aec-90e7-42af2ed10832": {
+      "email": "j_free@protonmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "_"
+    },
+    "6f8f8bdb-f12d-529a-be20-0c56a220e1ee": {
+      "email": "paisley.music@icloud.com",
+      "pattern": "first_name+hobby",
+      "separator": "."
+    },
+    "6ff667ce-5ed7-508c-80e7-1fce7070cd1d": {
+      "email": "faithmcswain@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "70766ae8-93a7-59b0-adad-41e604f45e3b": {
+      "email": "earlyy810@gmail.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "714c7e71-a2b7-53e4-b781-c2b29d0759b1": {
+      "email": "kspeight@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "72010da5-a11e-5ad6-a650-7023d0b67b8b": {
+      "email": "mpurdy@hotmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "7286e302-85fc-5807-8d0a-ce10c9b8d9b3": {
+      "email": "cmiles@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "72a7ef27-d177-53eb-9a4e-a770183f3068": {
+      "email": "lakelynn.l@hotmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": "."
+    },
+    "73575d89-7de9-5e8c-8a91-a3c61a4d4498": {
+      "email": "j.fields.1995@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "."
+    },
+    "740107fd-0f33-5a80-9f0f-4b1a3e651a87": {
+      "email": "rosalinamarquis45@gmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "74a82efb-c493-5f90-8449-91055a37281b": {
+      "email": "mylahluster1978@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "74a9a782-8a54-561d-9155-c45804062eb3": {
+      "email": "august51@aol.com",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "74c0ef9c-537e-545e-8cdf-965e79960507": {
+      "email": "emeriesayre90@outlook.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "755343fd-d01c-58db-9e0b-2529fc8f475e": {
+      "email": "hadlee.hamel@hotmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "756babca-de72-5ce7-9d59-0e4a55774503": {
+      "email": "aldodomingo2002@icloud.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "763abb46-5b0f-56a5-ab77-c3aa33096f68": {
+      "email": "celinelackey@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "76473313-7fde-596c-9a0c-9e9c15bbc3e3": {
+      "email": "violetgerald@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "76ee5830-da96-5689-9167-f76c21cb1202": {
+      "email": "fletcher.m@outlook.com",
+      "pattern": "first_name+last_initial",
+      "separator": "."
+    },
+    "77267f3f-55b1-5766-8903-94331de1e8b6": {
+      "email": "j-shifflett-75@outlook.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "-"
+    },
+    "775db935-c59e-5600-8b04-7e0f85a830e0": {
+      "email": "aleroy1956@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "784e75a5-b442-588e-91b6-53a793e81dea": {
+      "email": "cpaambrose@att.net",
+      "pattern": "industry+last_name",
+      "separator": ""
+    },
+    "79e163c4-ad86-5c11-8161-dfa0c4ad9bde": {
+      "email": "delgadoreina@gmail.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "7b0f41d7-ea35-5f49-aafe-dd6653a48714": {
+      "email": "rayanevans54@yahoo.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "7ba2a301-e794-562f-93b9-1b527ca629b5": {
+      "email": "quigleyariel@yahoo.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "7bf9d82c-49b7-54e4-8cff-ca6c6078bdb2": {
+      "email": "leyla.kunkel@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "7c697260-c86a-52d9-a833-d76fdd9dc766": {
+      "email": "skinner.madeleine@gmail.com",
+      "pattern": "last_name+first_name",
+      "separator": "."
+    },
+    "7c933241-7f79-5c08-b771-44500b6896ac": {
+      "email": "khuskey@hotmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "7d160326-0dfb-5b09-82a9-121bdc49c419": {
+      "email": "kairo-andrus@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "-"
+    },
+    "7d48a2f3-3356-5ff6-a322-c29db37aeb5a": {
+      "email": "emurrell93@outlook.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "7d66ca77-e89c-57f1-adf0-46a822d53e7b": {
+      "email": "kenna1960@hotmail.com",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "7d9bddf9-6cf7-5ead-a635-a149cc9e0560": {
+      "email": "sylas.conyers@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "7f27b7df-e53b-577b-b3bd-a34f51f7500d": {
+      "email": "zoe_fishing@gmail.com",
+      "pattern": "first_name+hobby",
+      "separator": "_"
+    },
+    "8029a5ca-34c2-576c-832d-e7b567429838": {
+      "email": "jase-wertz@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "-"
+    },
+    "8164ec74-bb3f-576c-871c-958b5134aae1": {
+      "email": "quincy.m@icloud.com",
+      "pattern": "first_name+last_initial",
+      "separator": "."
+    },
+    "81d8064d-a64b-514b-8f7d-a0ddcba20a84": {
+      "email": "aluttrell1988@aol.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "82cc7972-84c3-53d7-a1ec-ccf18d008019": {
+      "email": "juan.d@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": "."
+    },
+    "8325320a-ce94-5819-b22b-9b6b436217f6": {
+      "email": "juliangallardo33@gmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "83a380b7-1c89-53a9-b17a-f33fcfe87912": {
+      "email": "elliana.breland@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "83c3abd7-831c-59e1-831a-4bcd9ea55079": {
+      "email": "jonasmaysville816@yahoo.com",
+      "pattern": "first_name+city+area_code",
+      "separator": ""
+    },
+    "842de46d-7d89-5589-a338-48e936a392af": {
+      "email": "afurr1954@yahoo.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "84f8859c-befd-5be6-8f41-b91c03f792e7": {
+      "email": "holland_wilhite@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "_"
+    },
+    "8571e552-11bf-5b7e-9814-9bb5e3157e2b": {
+      "email": "lennoxorange@yahoo.com",
+      "pattern": "first_name+color",
+      "separator": ""
+    },
+    "85aefcfe-aeb7-580d-89d9-9a0dc4cb8b23": {
+      "email": "avincent@icloud.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "85f7ff0d-d074-5178-8a05-e5e673e1ab3c": {
+      "email": "ezequielperkins@aol.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "88d19e46-0ee1-5baa-bbec-934ffd592d78": {
+      "email": "hank.hollenbeck.1995@outlook.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "."
+    },
+    "88ebc913-506c-5cc6-a095-2a8e43d63f5a": {
+      "email": "zekerealty@gmail.com",
+      "pattern": "first_name+industry",
+      "separator": ""
+    },
+    "8925ae29-40fe-5639-a281-bb8e37a31956": {
+      "email": "raelynn_galloway@hotmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "_"
+    },
+    "893b8c28-0220-5d24-ae6b-3834a0b29394": {
+      "email": "emmy-page@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": "-"
+    },
+    "896a7165-be6f-5a41-ac93-777f9c58ea25": {
+      "email": "bode_pitt@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": "_"
+    },
+    "89f2d26b-4e62-5e85-a8a9-6205d4f2e22a": {
+      "email": "kinsleeharrison@icloud.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "8afd7d2e-9642-548d-95a9-77756a7bf8bd": {
+      "email": "carrier.ophelia@icloud.com",
+      "pattern": "last_name+first_name",
+      "separator": "."
+    },
+    "8b1ee2c0-529f-59c8-85ea-50f7c22d12fa": {
+      "email": "daleyza95@yahoo.com",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "8b85befe-8421-59a3-903e-afca4ae84053": {
+      "email": "emirreads@outlook.com",
+      "pattern": "first_name+hobby",
+      "separator": ""
+    },
+    "8c71bf8d-320b-5d5a-b2e7-8cfe85320d2b": {
+      "email": "jase_saddler@yahoo.com",
+      "pattern": "first_name+last_name",
+      "separator": "_"
+    },
+    "8d3b8b15-bde3-5271-a0d7-edacfd3b60cb": {
+      "email": "s_schaeffer_60@icloud.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "_"
+    },
+    "8df57a62-9490-5d1a-a35f-b3617be97c4b": {
+      "email": "bleahy87@outlook.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "8e314702-b1fe-59de-9560-e03140be1ad2": {
+      "email": "buckleymckenna@aol.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "8ea64ce9-6021-5871-8a43-6b4fe8a752a6": {
+      "email": "cielolittlefield@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "8ec882e7-91b1-5310-a2a3-550a57a4ef66": {
+      "email": "paula.mallory@aol.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "8efdfac6-30bd-5e77-940e-bf64d3b64f1b": {
+      "email": "shiloh.soileau@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "8f575bd1-f559-52d7-bb01-e45abd2ca253": {
+      "email": "mabbott1979@hotmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "8f7cf09a-1eef-563d-8ed4-558c62283ca3": {
+      "email": "elia1945@hotmail.com",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "8facb60c-c3ae-567c-8a85-27de7214fded": {
+      "email": "f.newsome@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "8fff4d95-87a6-5e16-a902-c792ebea969d": {
+      "email": "randlemallory@yahoo.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "9019f8e4-d1e3-589d-b887-d5c27a107b81": {
+      "email": "whitt.lila@protonmail.com",
+      "pattern": "last_name+first_name",
+      "separator": "."
+    },
+    "905d17b7-f25c-59bc-8253-8ddbecd290df": {
+      "email": "l-lang@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "-"
+    },
+    "926040bf-d078-513e-a773-df916996ffc4": {
+      "email": "georgia.mcqueen@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "9484231c-4f2a-5784-8273-c340c15c26db": {
+      "email": "mariellanier@yahoo.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "94be3aa5-ca78-5d5a-95f4-a2f429bddae3": {
+      "email": "arletgreen@icloud.com",
+      "pattern": "first_name+color",
+      "separator": ""
+    },
+    "94cd5595-f70a-59e7-abb5-22825f3c0448": {
+      "email": "currier.denver@icloud.com",
+      "pattern": "last_name+first_name",
+      "separator": "."
+    },
+    "96206f17-e718-5c25-a74c-3774269d2f16": {
+      "email": "jamari.guajardo@protonmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "962a6a65-7185-54c4-886a-ab959e9dfb56": {
+      "email": "jculbertson@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "971c983c-85fb-55d3-859d-d22e161dada4": {
+      "email": "southerncasper@icloud.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "974841d5-6a01-5cd4-a349-7958dabe4be8": {
+      "email": "ghammer@aol.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "9748543a-6242-53c1-9a02-0d914ca5c8bb": {
+      "email": "l.cantrell@icloud.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "979b67d1-4041-54c6-8205-723c536a2b49": {
+      "email": "jayson.harless@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "986e1139-30bc-5a76-aa45-b755f7e97303": {
+      "email": "s-koenig-1964@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "-"
+    },
+    "987a4999-a1e5-5ece-b55c-3e2c93e238ba": {
+      "email": "saulh@yahoo.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "9a0fb8fc-1a34-580c-b051-22ec6ec7c615": {
+      "email": "vbeaver@yahoo.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "9a836ebb-f532-5950-94b9-8f8448b80739": {
+      "email": "zaylee.nurse@yahoo.com",
+      "pattern": "first_name+industry",
+      "separator": "."
+    },
+    "9ae8719e-76f6-5735-8218-9285d798aa20": {
+      "email": "jacksonvolcano808@gmail.com",
+      "pattern": "first_name+city+area_code",
+      "separator": ""
+    },
+    "9bee7c3c-846e-5e6b-8f5c-7bbb8d86d559": {
+      "email": "colsen_labelle_49@hotmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": "_"
+    },
+    "9c29cf7d-0670-5cef-9da9-cc2141d29ea1": {
+      "email": "mina1166@yahoo.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "9c8d9647-f695-56a4-b17a-a9dd72a63095": {
+      "email": "d.vanwinkle.1982@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "."
+    },
+    "9cb5ceaf-d484-56d0-a222-1da32c3f4b5e": {
+      "email": "robertodowling@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "9cf1135a-dc4a-5ee2-a037-35a10acdb94d": {
+      "email": "jhart2001@comcast.net",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "9e493312-43eb-5d66-875a-185c49824226": {
+      "email": "r.d.abbeville@yahoo.com",
+      "pattern": "first_initial+last_initial+city",
+      "separator": "."
+    },
+    "9f916300-c692-5a93-9861-af4f8b4cacbe": {
+      "email": "angelhowell45@att.net",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "9fca369e-5da7-527f-826b-3a74c136d24e": {
+      "email": "irenedent1967@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "a005d2dc-5d0c-5959-aa64-d8c01139e495": {
+      "email": "realty.butterfield@yahoo.com",
+      "pattern": "industry+last_name",
+      "separator": "."
+    },
+    "a16ed652-e881-502d-8ae4-1cfff43b2c36": {
+      "email": "ramondye@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "a301b2c3-7fbc-5eea-8b98-7f0fa392a894": {
+      "email": "cturner1952@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "a347c654-945c-56eb-a20a-2fa49cacd0c4": {
+      "email": "r.hardaway.79@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "."
+    },
+    "a3d24ea4-10a3-51da-a170-2d174a10224c": {
+      "email": "z.belton@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "a45eb241-0aa6-5e7c-bb2c-2dff3aacdef5": {
+      "email": "violet.84@gmail.com",
+      "pattern": "first_name+birth_year",
+      "separator": "."
+    },
+    "a4fc4b62-58e6-56bf-b89d-76c36755487d": {
+      "email": "azariah.ulmer@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "a5ff8536-4b5a-512f-9d11-90d5dede8355": {
+      "email": "jbsumavaresorts@outlook.com",
+      "pattern": "first_initial+last_initial+city",
+      "separator": ""
+    },
+    "a6796922-dae2-57ff-9588-28fedd84010f": {
+      "email": "camdena@yahoo.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "a6831f59-192f-58ed-90d4-9fadec58a8d9": {
+      "email": "saraired@att.net",
+      "pattern": "first_name+color",
+      "separator": ""
+    },
+    "a7649af8-ba0b-5707-b1b9-0dc808d9ca3d": {
+      "email": "micahmixon@outlook.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "a84f4ce8-5e2d-54fe-9168-e6d22e1629d5": {
+      "email": "c_harris_03@icloud.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "_"
+    },
+    "a856d9b5-089c-5f43-8913-22a379aacb99": {
+      "email": "e_edmondson_1974@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "_"
+    },
+    "a9369ad3-e0b2-5ea9-9584-599f65559f0c": {
+      "email": "mckennagray@icloud.com",
+      "pattern": "first_name+color",
+      "separator": ""
+    },
+    "a96458e0-8e45-5348-8650-3e71dead9047": {
+      "email": "heavenstoner@hotmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "a96c0109-42a3-5c9e-a951-0313dd616bfa": {
+      "email": "zaneespinosa@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "a9700bbc-e574-5675-90a8-3c27051645b9": {
+      "email": "lmejia1995@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "ab35b47f-a033-55a2-8950-00e964163841": {
+      "email": "dakotafishing@yahoo.com",
+      "pattern": "first_name+hobby",
+      "separator": ""
+    },
+    "ab70cfb1-69b9-534e-955d-c199a4763e46": {
+      "email": "rudyhastings@hotmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "ad334983-3d19-577d-8bb1-2fb4fd055169": {
+      "email": "gianni_spain@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "_"
+    },
+    "ae3ecb02-dd27-547f-8ff0-7ae154617600": {
+      "email": "wolfordi918@hotmail.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "aea9c3e4-b1e7-504d-9b3e-aa1549a26021": {
+      "email": "jcrews90@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "af17abbd-e6fd-51df-a76b-c933ab75f6ed": {
+      "email": "johnl@icloud.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "b003aee0-a645-516c-8239-64321a94ee70": {
+      "email": "mordechaibutterfield@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "b0c30490-0de7-5592-8b5c-23dc31b5d432": {
+      "email": "shmuell@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "b0c87573-8cca-5d25-9e90-f2ef68121ce8": {
+      "email": "bruner.f.302@gmail.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": "."
+    },
+    "b0ecf825-d4a0-5d86-abc8-e3d5dd15a3cb": {
+      "email": "b.madden@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "b1367353-4d40-57c2-a662-04dc095c2b51": {
+      "email": "damicozaniyah@yahoo.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "b1b67c56-a237-511f-afee-57052fb60ffa": {
+      "email": "judith.richter.71@icloud.com",
+      "pattern": "first_name+last_name+number",
+      "separator": "."
+    },
+    "b2f1acab-e029-552b-bed9-dac866f1b2a1": {
+      "email": "birdie.staley@yahoo.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "b2f8f3df-cd50-55b2-bbc6-3e53656798a8": {
+      "email": "daniella.forestburg.940@icloud.com",
+      "pattern": "first_name+city+area_code",
+      "separator": "."
+    },
+    "b4e351bb-c823-58cd-b9e0-34df0f670da6": {
+      "email": "aleiaalvarez56@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "b55cbdcf-e715-5a96-9dd7-552893b02f16": {
+      "email": "sethh@yahoo.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "b58ca318-758d-5213-a010-a5f5e7ced91a": {
+      "email": "ocobbs2003@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "b5e518fe-3d20-5f4e-960d-cf3f199627c6": {
+      "email": "brayan-travels@gmail.com",
+      "pattern": "first_name+hobby",
+      "separator": "-"
+    },
+    "b5fe5e7b-db93-553a-83f0-4779f6d351d6": {
+      "email": "a_mcgregor@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "_"
+    },
+    "b65e69b3-1189-5241-a22b-d3e1705ec57e": {
+      "email": "haleycooks@outlook.com",
+      "pattern": "first_name+hobby",
+      "separator": ""
+    },
+    "b67e4cd1-5723-5e98-9008-04ff4c8a1f97": {
+      "email": "darianpike58@outlook.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "b8c10dd2-2212-5e26-85a5-196dc9ccd16d": {
+      "email": "mario.68@gmail.com",
+      "pattern": "first_name+birth_year",
+      "separator": "."
+    },
+    "b8d858e1-8b31-530c-93aa-16074e6a620e": {
+      "email": "derek.lamontagne@icloud.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "b9078fce-2e07-5363-878a-dd15d2b8daa7": {
+      "email": "tuckeraguiar@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "b91d57a5-9a22-5a9c-bfe7-eea94a8ecf6a": {
+      "email": "josephinesalcha907@yahoo.com",
+      "pattern": "first_name+city+area_code",
+      "separator": ""
+    },
+    "b933715e-de98-5cc1-8b2b-5ba39326dd36": {
+      "email": "ezrah.muse.57@gmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": "."
+    },
+    "b93fc384-3921-557e-93a1-a7c18815cf70": {
+      "email": "campbell.charles@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "b9a4aa5f-aa2d-543d-a6b4-61165e94a55b": {
+      "email": "eitan_honolulu_808@gmail.com",
+      "pattern": "first_name+city+area_code",
+      "separator": "_"
+    },
+    "b9ca8e16-843e-5a9b-ac0c-0b596daaa823": {
+      "email": "r.grisham@hotmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "b9e5f1a0-d0ae-523d-b68f-e57da0b0d49a": {
+      "email": "msweeney1984@icloud.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "bab30c64-c07f-5a36-95d7-80abf44f1f48": {
+      "email": "ashley.northlasvegas.702@gmail.com",
+      "pattern": "first_name+city+area_code",
+      "separator": "."
+    },
+    "bab5d8ed-e50c-5dc3-9f36-921e83aeb8ed": {
+      "email": "platt.k.651@gmail.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": "."
+    },
+    "baf6fc87-dd25-512d-9d35-6f2f8eeae5d4": {
+      "email": "mack_kirkpatrick@protonmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "_"
+    },
+    "bb327cc7-cf60-5e08-a720-818b18cdaa43": {
+      "email": "swartz_b_719@outlook.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": "_"
+    },
+    "bb605704-7245-5e3a-afff-67841c353856": {
+      "email": "eliafishing@att.net",
+      "pattern": "first_name+hobby",
+      "separator": ""
+    },
+    "bba4b491-5d75-5cad-a8aa-78a567967d85": {
+      "email": "halomusic@gmail.com",
+      "pattern": "first_name+hobby",
+      "separator": ""
+    },
+    "bd0daf58-fe42-5f40-8933-c442bdc5ccec": {
+      "email": "theo.w@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": "."
+    },
+    "be92e631-665f-5102-8dfa-893631de0104": {
+      "email": "brianadias1947@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "bfc4c23f-717f-5294-99ed-2fca23f27e93": {
+      "email": "nicoespinoza@icloud.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "c047b282-b637-59f6-8ca9-e914d6fe87a0": {
+      "email": "realtymason@hotmail.com",
+      "pattern": "industry+last_name",
+      "separator": ""
+    },
+    "c143689d-3566-537b-9543-1ecc03dccfcf": {
+      "email": "arlethoverton@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "c186df61-69b7-526c-a902-643f35a9473e": {
+      "email": "arya-r@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": "-"
+    },
+    "c1acdabb-93cc-51c5-9b30-42c3cace12ea": {
+      "email": "meadowcedar8562@gmail.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "c32841ec-7b7b-541b-a192-7e8f68bc1c72": {
+      "email": "clarklamb@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "c406022c-9605-54eb-bd8f-44fe5405dee8": {
+      "email": "bellasimone@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "c4698b05-bc95-50b6-b025-d1334cf63b69": {
+      "email": "malaysiareads@gmail.com",
+      "pattern": "first_name+hobby",
+      "separator": ""
+    },
+    "c4be67d8-8175-5332-b01a-cded87d05515": {
+      "email": "m-irving-1986@protonmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "-"
+    },
+    "c513209f-902d-5f2b-a0a7-330f51565e45": {
+      "email": "oniles04@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "c5160c87-e8a4-532d-aa3e-45d015325798": {
+      "email": "cooperhamm@hotmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "c5ac5144-5063-5ed7-9b58-8678ad5f32b1": {
+      "email": "leilanib@comcast.net",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "c5d5f6a2-9b6e-5698-809d-d6cca11103f6": {
+      "email": "gretavalliant405@yahoo.com",
+      "pattern": "first_name+city+area_code",
+      "separator": ""
+    },
+    "c610e230-b904-54f2-a306-5b06b2d4d010": {
+      "email": "rwarfield1976@yahoo.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "c63a4d8a-c0cd-5991-a01b-2f3e34102ca2": {
+      "email": "ezekiel1991@comcast.net",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "c75935f5-e538-57c0-b430-e2fbd46f2a0c": {
+      "email": "reese.a@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": "."
+    },
+    "c7b941d9-10de-508e-939f-ba8b74ff59c1": {
+      "email": "harmony-dominquez@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "-"
+    },
+    "c8bbddf2-3157-5e4e-9735-cff377d33413": {
+      "email": "a.orosco@icloud.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "c9e16f52-7ced-52e2-8e82-ecec1cc84f70": {
+      "email": "xiomara.hicks@yahoo.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "c9f44627-f552-53e2-9cb7-cf55187ce2bd": {
+      "email": "haleyvalenzuela88@yahoo.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "c9f996ba-04d1-5f16-9e70-491d14730428": {
+      "email": "xfreed07@att.net",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "ca13ba2a-7047-5b66-bf8a-79310ccbb352": {
+      "email": "melissa5592@icloud.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "cc1a9df0-a7f7-5f59-a2bd-865645563db7": {
+      "email": "arianna_grier_02@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "_"
+    },
+    "cc903a8b-b8aa-5b25-9f80-146f60e5141d": {
+      "email": "beckett07@gmail.com",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "cc932c9c-72b5-5f24-b8ee-80ffe4d5a5e6": {
+      "email": "zairew@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "cce0199c-db28-5f2b-9fa2-ab96035bc18a": {
+      "email": "aaronblack@gmail.com",
+      "pattern": "first_name+color",
+      "separator": ""
+    },
+    "cdf64ca8-c006-530b-bac4-d904fab62faa": {
+      "email": "ensleyteal@comcast.net",
+      "pattern": "first_name+color",
+      "separator": ""
+    },
+    "ce1bc53f-b651-5aba-a462-bf9636734214": {
+      "email": "atobin@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "ceabeec8-aeab-528e-b991-f890f5de738e": {
+      "email": "mcdowells989@gmail.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "cecd6bb5-d65b-5d1a-92d4-9efa47221e7b": {
+      "email": "jscholl51@icloud.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "cf9314c3-819c-510c-ad3b-102d8e0b52dc": {
+      "email": "kensleys@yahoo.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "cfaf0195-c342-5dec-b2e5-b1bd19f35413": {
+      "email": "gabrielatruong@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "d0196dd9-a633-5e0c-a6f6-fc1a716811da": {
+      "email": "lorettagoebel15@yahoo.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "d0b3830f-2f4d-5a8a-a8db-97e28feb06b2": {
+      "email": "hunterwestmoreland26@gmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "d13d3a3a-dbf0-53f9-b81b-736eaea6abc5": {
+      "email": "julien1957@gmail.com",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "d1579b08-774c-5078-a8cf-37569ede85b9": {
+      "email": "gianafoster1969@outlook.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "d1840850-aa9f-5ff1-a4c3-d098e4a13b36": {
+      "email": "mobley.adelaide@outlook.com",
+      "pattern": "last_name+first_name",
+      "separator": "."
+    },
+    "d221a026-750b-58bc-bbe0-873369d03e34": {
+      "email": "tatum.pocasset.351@yahoo.com",
+      "pattern": "first_name+city+area_code",
+      "separator": "."
+    },
+    "d23c05fe-0cc8-5981-bcd3-0a84747d97d1": {
+      "email": "saullyle2003@yahoo.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "d2b853f3-1ea5-58c6-97d6-1223d991eca2": {
+      "email": "salesbright@outlook.com",
+      "pattern": "industry+last_name",
+      "separator": ""
+    },
+    "d33c3461-33bb-56c9-ad95-d5d3c04373b2": {
+      "email": "astory1990@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "d389a282-2ba4-5c7b-82d9-c4413514522a": {
+      "email": "h_escamilla@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": "_"
+    },
+    "d3940cfe-e39c-5001-873c-3610e312d85b": {
+      "email": "wrenleer@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "d3eeba05-6aa1-5b1b-b101-2d80dab1b12f": {
+      "email": "johannawong@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "d4c99165-739b-5326-9596-df03b4785818": {
+      "email": "rhanley2001@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "d543c31d-1762-53ee-8f7c-f2ddd54880fc": {
+      "email": "ecouncil1954@hotmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "d58d2975-b0ee-52c6-8769-c788b4acf898": {
+      "email": "jwoodruff56@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "d5c26991-a707-5476-bf38-d0b643f19422": {
+      "email": "a.harrison.67@hotmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "."
+    },
+    "d64365b2-64e6-5e8c-a829-56c9128cfb62": {
+      "email": "vcoburn57@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "d669c0b2-2bbd-5b36-b634-5acc7fbc0c5a": {
+      "email": "haven_silver@yahoo.com",
+      "pattern": "first_name+color",
+      "separator": "_"
+    },
+    "d6ad1826-974d-583d-9feb-936c12b01a91": {
+      "email": "boldena227@yahoo.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "d6e89395-5f95-5604-9d6e-ccf7e2f91103": {
+      "email": "rosenberg_avianna@yahoo.com",
+      "pattern": "last_name+first_name",
+      "separator": "_"
+    },
+    "d74045d3-bf7c-56da-a888-496c654c1712": {
+      "email": "lottie_casillas_1999@icloud.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "_"
+    },
+    "d787c637-5ee4-5671-b4ba-5ef607d19f87": {
+      "email": "jwestfall@icloud.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "d900b0b7-9d78-5787-8605-50d877f5a017": {
+      "email": "aliya_p@aol.com",
+      "pattern": "first_name+last_initial",
+      "separator": "_"
+    },
+    "d90d0391-c21c-5463-b0f7-5cee6efbfb04": {
+      "email": "ruthiemartens@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "d94faee8-64f6-53b7-9c5d-306652b80ddd": {
+      "email": "ssprouse@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "da75b668-21dd-5ba8-8eea-5bd3dc4aaf01": {
+      "email": "carmelo_frasier@hotmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "_"
+    },
+    "dae1fcb1-9cea-59a8-9cf0-b197b616aa25": {
+      "email": "kelseydunaway@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "daf8073b-1ce3-55f8-bc1f-fb062d8b2f48": {
+      "email": "mlabelle@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "dafe7f86-38b1-564d-b2da-5f19ca6dd71f": {
+      "email": "angelahatfield@yahoo.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "db244704-5229-59a5-994e-9a02c7b32a79": {
+      "email": "zware59@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "db675e65-dcc1-56e5-80f7-455db828effe": {
+      "email": "m.carlisle.1977@outlook.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "."
+    },
+    "dbc1d3e8-a250-5576-9efe-46216c9422ba": {
+      "email": "celeste.horner@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "dbf43a1f-f0fc-51f7-b99f-a0806417c329": {
+      "email": "ephraimapodaca1981@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "dbf78ee1-4063-5a2d-8b46-1ba3c6b86a54": {
+      "email": "jaxotto@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "dc1ee8e9-5a6a-538c-b481-c9f8de0a6c47": {
+      "email": "kreedmorse82@gmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "dce1db0d-18a2-5e5c-9ee0-47d426111e1b": {
+      "email": "deatona857@comcast.net",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "ddc5b5a8-ef30-54a5-9454-7f04fbb667d5": {
+      "email": "e_kimbrough@att.net",
+      "pattern": "first_initial+last_name",
+      "separator": "_"
+    },
+    "ddf5ea09-d0cd-525d-90d4-b4a45f5b27b2": {
+      "email": "lilalapointe@aol.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "de890d4b-7217-5b82-aa66-84118df8d0b9": {
+      "email": "imran-britton@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": "-"
+    },
+    "df60b86c-cca1-5a37-8ec7-86ffc6e9083a": {
+      "email": "jesusoran641@aol.com",
+      "pattern": "first_name+city+area_code",
+      "separator": ""
+    },
+    "df6f1978-670f-58ad-9615-9a6ee9f70420": {
+      "email": "titus-nealy-56@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "-"
+    },
+    "dfc75b86-a82e-5916-8bbb-526a8616c6dc": {
+      "email": "kenzoforman@protonmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "e01a92b8-3c9a-57d2-8eaf-8f5eb4cd73bc": {
+      "email": "greysonmaestas@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "e1397ba1-667d-5091-826b-6dc9151721c5": {
+      "email": "wallace_h@hotmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": "_"
+    },
+    "e13e188e-0c4f-5a3f-afe1-4e23fc95b347": {
+      "email": "lisadalton@icloud.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "e18d1ca8-ce92-5dce-8de9-b5775776e5e6": {
+      "email": "lstorey@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "e195b8cc-db1f-5d37-a466-6da746deb93c": {
+      "email": "build.olvera@yahoo.com",
+      "pattern": "industry+last_name",
+      "separator": "."
+    },
+    "e298a634-0965-52be-95d9-f0dff3fd8375": {
+      "email": "aherns360@yahoo.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "e2c19c14-43cc-5b74-837d-9f4f9cef3fc2": {
+      "email": "lemons6249@gmail.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "e2db18a2-083e-59fb-a9da-295f21137063": {
+      "email": "aweston@yahoo.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "e31680ad-0bba-55f0-b1ea-e1fe8d70b14d": {
+      "email": "addison.burch.1986@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "."
+    },
+    "e36a7559-98e0-59ff-a8b1-4737ceef9c7e": {
+      "email": "cmarler@protonmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "e3752635-3cb9-5bf4-b90c-ecbf6cc56017": {
+      "email": "alan1946@icloud.com",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "e37d8d22-f553-5fde-960a-3f6aba3603eb": {
+      "email": "zayne-build@gmail.com",
+      "pattern": "first_name+industry",
+      "separator": "-"
+    },
+    "e3a59212-39d9-53c7-8f5e-592433fb061b": {
+      "email": "rfanning72@icloud.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "e4666f29-32f5-5cda-825e-7899d29afe2c": {
+      "email": "marceline.runs@icloud.com",
+      "pattern": "first_name+hobby",
+      "separator": "."
+    },
+    "e4b2eb9c-c633-5bcf-9cca-ab416f2561e9": {
+      "email": "b.r.sedgwick@icloud.com",
+      "pattern": "first_initial+last_initial+city",
+      "separator": "."
+    },
+    "e5948bf6-ecf9-5b0a-89fc-201760de3b0c": {
+      "email": "skyler.media@comcast.net",
+      "pattern": "first_name+industry",
+      "separator": "."
+    },
+    "e5eeb7df-0b8f-5e30-84f9-0ab259c053f2": {
+      "email": "ischreiber1958@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "e6121c30-1bb6-5c4c-868b-a958f8aa2149": {
+      "email": "elliottkimberly@att.net",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "e67285f7-0743-564f-9425-a01c4d2d06bd": {
+      "email": "paxton.pulteney.716@gmail.com",
+      "pattern": "first_name+city+area_code",
+      "separator": "."
+    },
+    "e6af15ff-5b48-50ac-8648-3a2c10e35740": {
+      "email": "r.varner@icloud.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "e6cc525a-d948-5d5a-bda5-cd7a8f741be3": {
+      "email": "aflagg@outlook.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "e74fc1fd-e31b-5ddb-8398-2500d53d1501": {
+      "email": "keving@yahoo.com",
+      "pattern": "first_name+last_initial",
+      "separator": ""
+    },
+    "e75d5b4a-49ef-502c-9f80-1e57aaf678ff": {
+      "email": "jprescott81@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "e7bbae59-b417-5ea7-ae41-5bb248df5519": {
+      "email": "kevinfortune@hotmail.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "e7cd4e33-1412-5da0-89d5-404844ca5524": {
+      "email": "connollye610@gmail.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "e7e7a0ed-73b0-505a-8f60-0bf80ff9c03b": {
+      "email": "micah.s@gmail.com",
+      "pattern": "first_name+last_initial",
+      "separator": "."
+    },
+    "e87713a5-db75-5544-bc9f-cdd57a8f373f": {
+      "email": "l.hurtado@hotmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "e8d49360-c10a-592c-8226-8fcc1cb77d6b": {
+      "email": "aswartz@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "e9892d86-c8ed-5562-8b99-7e0697dce512": {
+      "email": "landryphoto@yahoo.com",
+      "pattern": "first_name+hobby",
+      "separator": ""
+    },
+    "e9a8a66b-7bd3-54c8-b686-e8a0b37e6105": {
+      "email": "alessia.p@outlook.com",
+      "pattern": "first_name+last_initial",
+      "separator": "."
+    },
+    "e9fa9cac-63ae-5112-bcb2-9d2292db5211": {
+      "email": "hana.harkins.74@outlook.com",
+      "pattern": "first_name+last_name+number",
+      "separator": "."
+    },
+    "ea05a0ab-cd7c-5b2f-bcb2-be015d8822c9": {
+      "email": "austineden208@yahoo.com",
+      "pattern": "first_name+city+area_code",
+      "separator": ""
+    },
+    "eb179452-7696-51f6-afa9-fc4b09466c67": {
+      "email": "nstoner@outlook.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "eb2496bc-2c5c-5056-8d96-424c96ec6448": {
+      "email": "nagel.jakai@yahoo.com",
+      "pattern": "last_name+first_name",
+      "separator": "."
+    },
+    "eb9b6835-60f4-5925-ba61-161897929802": {
+      "email": "jeremiahrosado92@outlook.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "ebf641ee-5268-5c74-a446-1ead2aee9753": {
+      "email": "rosered@outlook.com",
+      "pattern": "first_name+color",
+      "separator": ""
+    },
+    "ebfe44f8-41a5-5326-b6f6-e79664ded2eb": {
+      "email": "solanaduran1962@protonmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "ebff1a2d-05f0-5ef1-9c0a-5a4a2679db46": {
+      "email": "dellapalmer63@outlook.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "ecb74e14-8fd6-5fdc-af57-6e1c10baa40a": {
+      "email": "stradera480@hotmail.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "ed1151c5-36e9-5972-ba21-79a4e9070a10": {
+      "email": "ailani-l@att.net",
+      "pattern": "first_name+last_initial",
+      "separator": "-"
+    },
+    "ed232f3f-23bc-5bde-a3e3-b1cc4946d168": {
+      "email": "jordyn.build@gmail.com",
+      "pattern": "first_name+industry",
+      "separator": "."
+    },
+    "ed710939-7b6b-54b6-96a4-5e0b3a640838": {
+      "email": "dianaferro@outlook.com",
+      "pattern": "username",
+      "separator": ""
+    },
+    "ee09b506-24d0-51d3-a5de-49f2220dba25": {
+      "email": "joviethayer@icloud.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "ee469bfb-c16a-57b3-b672-0ef398c0fcb0": {
+      "email": "natalie1956@hotmail.com",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "ee4e7ce2-7f9d-587a-9482-97a26e89c256": {
+      "email": "tannergriggs66@icloud.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    },
+    "ee99c49e-943f-52f8-84f7-260d723263fc": {
+      "email": "sylvie.welker.31@gmail.com",
+      "pattern": "first_name+last_name+number",
+      "separator": "."
+    },
+    "eeed0d36-ef91-5477-91d9-8f0375382dfa": {
+      "email": "j.albers.62@comcast.net",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "."
+    },
+    "f1ef52df-1b12-5f16-a13b-5e1ff3d23b05": {
+      "email": "alleyluna@yahoo.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "f2b80129-405d-5767-b1f9-a65bf8090d12": {
+      "email": "journirenteria@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "f2d47743-ddd2-5e9e-a52a-3126970a6409": {
+      "email": "blaylockmohamed@yahoo.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "f2ddb81e-ea2e-59f4-bb8f-c1940a351bd9": {
+      "email": "lawsoncatlett@hotmail.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "f3a389ae-c296-5635-8128-ce095e64aba0": {
+      "email": "viviana.albritton@gmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "f3b00a39-07b8-5b30-a790-83347a99131b": {
+      "email": "a_mccray@gmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": "_"
+    },
+    "f3c133ff-2e3f-551b-a6b5-f36c1d6e4b15": {
+      "email": "alonso.seaton.1953@gmail.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": "."
+    },
+    "f3fd236f-8f01-5a7c-92a5-c52594acc408": {
+      "email": "quentin-broughton@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": "-"
+    },
+    "f46c6afd-4fad-52ea-9ec1-16a276206621": {
+      "email": "d.carrico@outlook.com",
+      "pattern": "first_initial+last_name",
+      "separator": "."
+    },
+    "f4d140b9-7345-5990-bd25-99da80b0f67b": {
+      "email": "kennedy.arias@aol.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "f57fc696-0234-5e2b-826a-bdd84486bdf4": {
+      "email": "mstarr@outlook.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "f5d70ed0-ee8c-5db4-85df-62a5f8df8ba1": {
+      "email": "frankie1999@yahoo.com",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "f7dd0f37-bff2-5f8f-90d7-939eeead782a": {
+      "email": "wesmoultrie@comcast.net",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "f7ff78d3-bf1f-5958-b14f-d1e00058aec6": {
+      "email": "alfredk406@comcast.net",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": ""
+    },
+    "f86ef13a-f6b2-524e-bf3e-a033467380cd": {
+      "email": "bonnieluck353@gmail.com",
+      "pattern": "first_name+city+area_code",
+      "separator": ""
+    },
+    "f92341fa-426a-502f-abc2-32f40fd842bb": {
+      "email": "juliochurchill1989@aol.com",
+      "pattern": "first_name+last_name+birth_year",
+      "separator": ""
+    },
+    "f9346429-8f36-5d5b-9221-5e9521a0fa81": {
+      "email": "jesus.barth@att.net",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "fb4497c4-0715-5061-9469-ef40a0164b5c": {
+      "email": "yehuda.c@yahoo.com",
+      "pattern": "first_name+last_initial",
+      "separator": "."
+    },
+    "fb736d69-1fbf-5411-ab8b-f604340175e7": {
+      "email": "carnes.r.470@yahoo.com",
+      "pattern": "last_name+first_initial+area_code",
+      "separator": "."
+    },
+    "fbb5334a-27fe-5684-9054-5d5d90d21cc3": {
+      "email": "hardmankeith@icloud.com",
+      "pattern": "last_name+first_name",
+      "separator": ""
+    },
+    "fbea6f45-715f-5890-b9d4-1bed96e69d84": {
+      "email": "easton.currier@yahoo.com",
+      "pattern": "first_name+last_name",
+      "separator": "."
+    },
+    "fd3deabb-de22-5ea0-93d7-05c23c638447": {
+      "email": "kayleigh-underwood@hotmail.com",
+      "pattern": "first_name+last_name",
+      "separator": "-"
+    },
+    "fd7c87c4-d7f1-5572-bfaf-b614a3d132f9": {
+      "email": "hsoliz52@outlook.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": ""
+    },
+    "fdd95baa-b025-59c0-9edd-a5818ec64a8d": {
+      "email": "coastcrooks@outlook.com",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "fe2f97ad-2fe0-590f-a3f1-6f0109bd133b": {
+      "email": "l.jamison.1999@gmail.com",
+      "pattern": "first_initial+last_name+birth_year",
+      "separator": "."
+    },
+    "fe452ed3-9263-5314-a4c0-048ff981a992": {
+      "email": "judithdesign@gmail.com",
+      "pattern": "first_name+industry",
+      "separator": ""
+    },
+    "fe687f29-883e-59c4-af68-5d2dc13acbae": {
+      "email": "jhand@comcast.net",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "fea7c091-1230-51ea-8afb-c42d715c83ae": {
+      "email": "alanna_leonard@yahoo.com",
+      "pattern": "first_name+last_name",
+      "separator": "_"
+    },
+    "ff3e4411-a780-55ae-a70d-d2a3039464c1": {
+      "email": "dromo@hotmail.com",
+      "pattern": "first_initial+last_name",
+      "separator": ""
+    },
+    "ff4907a1-9cbe-5ff4-b4f9-ff9718819b3e": {
+      "email": "kallie1969@comcast.net",
+      "pattern": "first_name+birth_year",
+      "separator": ""
+    },
+    "ff5676a1-02f7-5b33-99c7-475ccd4de06c": {
+      "email": "dakarihuang@att.net",
+      "pattern": "first_name+last_name",
+      "separator": ""
+    },
+    "ffecfb9b-7183-5667-bf03-946e5f6f7e79": {
+      "email": "jakarirobb31@outlook.com",
+      "pattern": "first_name+last_name+number",
+      "separator": ""
+    }
+  }
+}

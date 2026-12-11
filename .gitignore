@@ -1,0 +1,12 @@
+# Generated files. The inputs needed to re-render the study documents are kept (see README).
+/output/*
+!/output/hotel_universe/
+!/output/hotel_reservations/
+!/output/hotel_reports/
+!/output/guest_signatures/
+/.postgres/
+/.venv/
+/vendor/
+__pycache__/
+*.pyc
+.DS_Store

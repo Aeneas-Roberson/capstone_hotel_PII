@@ -1,0 +1,280 @@
+{
+  "source": "area_codes.pdf",
+  "sha256": "ee7238b3e6bf262c751187882e0e74c0faa0e6d0d020e887757805eaaf90e7b1",
+  "source_entries": 418,
+  "imported": 359,
+  "excluded_count": 59,
+  "excluded_entries": [
+    [
+      "204",
+      "Manitoba"
+    ],
+    [
+      "226",
+      "Ontario"
+    ],
+    [
+      "236",
+      "British Columbia"
+    ],
+    [
+      "249",
+      "Ontario"
+    ],
+    [
+      "250",
+      "British Columbia"
+    ],
+    [
+      "263",
+      "Quebec"
+    ],
+    [
+      "289",
+      "Ontario"
+    ],
+    [
+      "304",
+      "West Virginia"
+    ],
+    [
+      "306",
+      "Saskatchewan"
+    ],
+    [
+      "343",
+      "Ontario"
+    ],
+    [
+      "354",
+      "Quebec"
+    ],
+    [
+      "365",
+      "Ontario"
+    ],
+    [
+      "367",
+      "Quebec"
+    ],
+    [
+      "368",
+      "Alberta"
+    ],
+    [
+      "382",
+      "Ontario"
+    ],
+    [
+      "403",
+      "Alberta"
+    ],
+    [
+      "416",
+      "Ontario"
+    ],
+    [
+      "418",
+      "Quebec"
+    ],
+    [
+      "428",
+      "New Brunswick"
+    ],
+    [
+      "431",
+      "Manitoba"
+    ],
+    [
+      "437",
+      "Ontario"
+    ],
+    [
+      "438",
+      "Quebec"
+    ],
+    [
+      "450",
+      "Quebec"
+    ],
+    [
+      "458",
+      "Oregon"
+    ],
+    [
+      "468",
+      "Quebec"
+    ],
+    [
+      "474",
+      "Saskatchewan"
+    ],
+    [
+      "503",
+      "Oregon"
+    ],
+    [
+      "506",
+      "New Brunswick"
+    ],
+    [
+      "514",
+      "Quebec"
+    ],
+    [
+      "519",
+      "Ontario"
+    ],
+    [
+      "541",
+      "Oregon"
+    ],
+    [
+      "548",
+      "Ontario"
+    ],
+    [
+      "579",
+      "Quebec"
+    ],
+    [
+      "581",
+      "Quebec"
+    ],
+    [
+      "584",
+      "Manitoba"
+    ],
+    [
+      "587",
+      "Alberta"
+    ],
+    [
+      "604",
+      "British Columbia"
+    ],
+    [
+      "613",
+      "Ontario"
+    ],
+    [
+      "639",
+      "Saskatchewan"
+    ],
+    [
+      "647",
+      "Ontario"
+    ],
+    [
+      "672",
+      "British Columbia"
+    ],
+    [
+      "681",
+      "West Virginia"
+    ],
+    [
+      "683",
+      "Ontario"
+    ],
+    [
+      "705",
+      "Ontario"
+    ],
+    [
+      "709",
+      "Newfoundland"
+    ],
+    [
+      "742",
+      "Ontario"
+    ],
+    [
+      "753",
+      "Ontario"
+    ],
+    [
+      "778",
+      "British Columbia"
+    ],
+    [
+      "780",
+      "Alberta"
+    ],
+    [
+      "782",
+      "Nova Scotia / Prince Edward Island"
+    ],
+    [
+      "807",
+      "Ontario"
+    ],
+    [
+      "819",
+      "Quebec"
+    ],
+    [
+      "825",
+      "Alberta"
+    ],
+    [
+      "867",
+      "Yukon / Nunavut / NW Territories"
+    ],
+    [
+      "873",
+      "Quebec"
+    ],
+    [
+      "879",
+      "Newfoundland"
+    ],
+    [
+      "902",
+      "Nova Scotia / Prince Edward Island"
+    ],
+    [
+      "905",
+      "Ontario"
+    ],
+    [
+      "971",
+      "Oregon"
+    ]
+  ],
+  "scope": "48 included U.S. states, District of Columbia, and U.S. territories",
+  "territory_codes": [
+    [
+      "340",
+      "VI",
+      "Virgin Islands"
+    ],
+    [
+      "670",
+      "MP",
+      "Northern Mariana Islands"
+    ],
+    [
+      "671",
+      "GU",
+      "Guam"
+    ],
+    [
+      "684",
+      "AS",
+      "American Samoa"
+    ],
+    [
+      "787",
+      "PR",
+      "Puerto Rico"
+    ],
+    [
+      "939",
+      "PR",
+      "Puerto Rico"
+    ]
+  ],
+  "currency": "Imported as supplied; no independent currency check.",
+  "geography": "State/territory only; precise location mapping remains pending."
+}

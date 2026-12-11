@@ -1,0 +1,2489 @@
+[
+  {
+    "person_id": "0052e507-c603-54b4-9f74-bfd36aa64f4d",
+    "state": "OH",
+    "plate": "HDL 7036",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "0077bb66-3bfd-52b7-bfae-2134d6be5032",
+    "state": "OH",
+    "plate": "GIR 1096",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "02c5271f-ba4c-5e1f-811d-f2dfc8d03c59",
+    "state": "OH",
+    "plate": "GXB 1007",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "04d57948-c887-5340-a000-f8bd1555145a",
+    "state": "OH",
+    "plate": "HMJ 8788",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "06cf9aea-b862-5d07-85ea-aee55d6c0900",
+    "state": "OH",
+    "plate": "GSJ 2838",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "07342f87-3451-534a-829f-5bb8061b6197",
+    "state": "OH",
+    "plate": "HKP 9265",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "077dec23-b6a4-5810-957e-0be43cb55156",
+    "state": "OH",
+    "plate": "HPG 9606",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "087f18b4-f770-53bc-af09-f829273d1b4f",
+    "state": "NV",
+    "plate": "131-2C2",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "0a647466-fe98-5c11-a280-e2191bb13869",
+    "state": "OH",
+    "plate": "GVR 7933",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "0b04d20d-bc0a-592b-87a1-e42ee110ca55",
+    "state": "OH",
+    "plate": "HBE 2687",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "0c913803-2d91-567d-b0b8-3009635be025",
+    "state": "OH",
+    "plate": "GHS 1395",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "0d0fe105-9bbf-5c88-9e0a-363c0b6da110",
+    "state": "OH",
+    "plate": "HXV 3492",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "0d519a8c-1016-5ce4-a806-fd12087e9098",
+    "state": "OH",
+    "plate": "GPJ 6798",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "0dcf4b37-6af5-54f4-9def-dd5f11e18d83",
+    "state": "OH",
+    "plate": "GIJ 4329",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "0ee0a9bc-79ca-55f8-b325-1a4fe6a77fcb",
+    "state": "OH",
+    "plate": "HYA 5070",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "0ee3f46f-9296-5264-8311-31a09ea5eb12",
+    "state": "OH",
+    "plate": "HZN 8286",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "0ef0e7cc-0879-5341-919e-df1b11104419",
+    "state": "OH",
+    "plate": "GMJ 2685",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "0efcdb9b-3570-5866-97ff-1870d41c5713",
+    "state": "GA",
+    "plate": "CNM5621",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "10f17944-362c-5375-aedf-c6ce14f6fa6a",
+    "state": "OH",
+    "plate": "GRU 8683",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "10f31900-8023-5360-a9c3-b6ff01de2daf",
+    "state": "OH",
+    "plate": "HDK 1795",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "112e1c58-bdda-5d40-80e7-6f08a59390d2",
+    "state": "MI",
+    "plate": "DCZ 0704",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1182d585-1779-55e6-a8c7-87015623695c",
+    "state": "KY",
+    "plate": "E4C274",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "120c62f5-58bb-5f8b-adbb-b9054ff19c08",
+    "state": "OH",
+    "plate": "GVZ 8818",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "12508703-d232-5e6e-bc32-25b91b34fb52",
+    "state": "NM",
+    "plate": "MTX 921",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "137afcf7-018c-5c8b-a88d-0d3bab20df28",
+    "state": "OH",
+    "plate": "GLX 6147",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "14100a08-987e-55ad-ab79-53cbd8e20c80",
+    "state": "LA",
+    "plate": "368GRN",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "14179965-82ea-5db4-b2ec-5bdc38094c4a",
+    "state": "MD",
+    "plate": "1CG4210",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "14acbee4-4d52-515f-bc24-ed641cec7164",
+    "state": "MD",
+    "plate": "2CB1109",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "175e77d4-0420-5fca-a850-98e95fd9cae1",
+    "state": "SD",
+    "plate": "30S 565",
+    "rule_version": "2025-state-rules-v2",
+    "county_code": "30",
+    "registration_county": "Gregory"
+  },
+  {
+    "person_id": "182e6bbb-535a-5957-bbe1-0422f204cbd0",
+    "state": "OH",
+    "plate": "GWP 6903",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "18733587-8037-5ded-9cec-832cb5b55b67",
+    "state": "OH",
+    "plate": "GAH 2398",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "191cb6a7-2c79-5fc6-9e03-f36bd3254398",
+    "state": "OH",
+    "plate": "HIA 9391",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "19a7521e-c22a-500b-9a80-3c6b5c300034",
+    "state": "OH",
+    "plate": "GZH 9879",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1a392f40-e8f5-5b94-9c82-1f4b7ac0ac25",
+    "state": "OH",
+    "plate": "HPK 7842",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1a782f27-bb1d-5f77-93f5-5733d8b77d01",
+    "state": "OH",
+    "plate": "GES 7062",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1b06d1f0-9b98-52dd-99f7-94cd88879cd3",
+    "state": "OH",
+    "plate": "GNV 6803",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1c2a2d3f-a2a1-55c2-89c5-65ac6d44fb03",
+    "state": "MO",
+    "plate": "KF8 Z4U",
+    "rule_version": "2025-state-rules-v2",
+    "renewal_month": 6
+  },
+  {
+    "person_id": "1c535766-38d8-51ae-a335-a13595baff23",
+    "state": "IN",
+    "plate": "605RJP",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1ca4beb6-c1c6-571f-af68-480fb0586b4e",
+    "state": "OH",
+    "plate": "GUR 7399",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1d31d6d2-9473-595a-836f-82fa4d1aebaa",
+    "state": "AZ",
+    "plate": "V1A0JB",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1d95f0e0-ea76-5734-9af4-00ca6a97e9f5",
+    "state": "OH",
+    "plate": "GJU 5033",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1dc9854d-6e39-527a-89e8-bf2d6a544a06",
+    "state": "OH",
+    "plate": "GKY 6036",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1de7927f-4f50-5972-82a0-f6cbb03f4d22",
+    "state": "GA",
+    "plate": "CRK5798",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1df48f47-dec0-544e-81e0-378cea2f5822",
+    "state": "OH",
+    "plate": "HIA 1550",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1f4f5c0e-6bdd-57c2-9956-d0a54c19b810",
+    "state": "OH",
+    "plate": "GCM 8430",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1fcf2625-1837-5f97-b143-f45dca198939",
+    "state": "OH",
+    "plate": "GUK 3688",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "1fde7288-96b0-5408-9db7-9b92a4c1a67a",
+    "state": "OH",
+    "plate": "GBT 7186",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "215a82b7-9049-5d22-8c58-c6d988939feb",
+    "state": "OK",
+    "plate": "PUZ 220",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "21f32c91-3797-5600-813d-3ef8d6e6546b",
+    "state": "OH",
+    "plate": "GXQ 9123",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "2223b2f3-7d83-5f59-b849-c15c2c8a1e17",
+    "state": "OH",
+    "plate": "GMD 2786",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "223e23d8-5a29-5b88-8dea-066d884a2c10",
+    "state": "GA",
+    "plate": "CFQ9085",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "2275685a-47c1-5916-af21-9a682b3cd838",
+    "state": "OH",
+    "plate": "HGQ 7561",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "231bdd1b-01b6-5231-809b-e5846cef1287",
+    "state": "OH",
+    "plate": "GPE 7451",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "2503f8d9-1888-592b-b01f-a4e09790189a",
+    "state": "OH",
+    "plate": "HUX 4968",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "2510fbf6-3ddb-5f04-a7ab-8db66c50d819",
+    "state": "OH",
+    "plate": "GXM 5763",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "252aada1-7b76-5c7c-b821-55e4630479f1",
+    "state": "OH",
+    "plate": "GOM 7812",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "252e5c68-462b-55b7-a9b9-ade4265e16dd",
+    "state": "OH",
+    "plate": "HJX 4536",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "26008642-003e-5644-ad2f-8346c11ed1ba",
+    "state": "MO",
+    "plate": "RN6 X2H",
+    "rule_version": "2025-state-rules-v2",
+    "renewal_month": 8
+  },
+  {
+    "person_id": "2615c623-5755-599d-aa20-87e16829defb",
+    "state": "LA",
+    "plate": "757ETR",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "26bd75ba-e8ba-546e-96cd-b22923482fb2",
+    "state": "NC",
+    "plate": "EYM-4985",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "27ed8c87-e538-5af6-b586-d4a96f78953d",
+    "state": "NE",
+    "plate": "60-C676",
+    "rule_version": "2025-state-rules-v2",
+    "county_code": "60"
+  },
+  {
+    "person_id": "2944a5ff-b2a0-540c-a7c8-5db55ae33c4a",
+    "state": "OH",
+    "plate": "GKD 9377",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "297018ff-e4b1-563c-9ac0-da7aafcf8af7",
+    "state": "OH",
+    "plate": "GGM 9307",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "2bcbc970-cfe1-56de-bdec-9390f2196a86",
+    "state": "OH",
+    "plate": "GZE 9973",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "2bf14ba4-2eb9-5061-b8e3-05fcbbcb1f85",
+    "state": "OH",
+    "plate": "HYY 9608",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "2c671eea-65dc-5b17-aefa-a1493ffa70d5",
+    "state": "OH",
+    "plate": "GVN 8103",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "2d3213af-e8af-5eb9-ae05-e33041cf84ee",
+    "state": "OH",
+    "plate": "HSR 1948",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "2e4d9b99-719a-57f4-929a-a37a73c4dca8",
+    "state": "LA",
+    "plate": "935AJH",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "2f4200ee-7c0d-5fe8-ac87-27509c3bc184",
+    "state": "OH",
+    "plate": "GOT 2895",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "2f7357c8-f5eb-5aa3-abcd-b1cf4469fadf",
+    "state": "OH",
+    "plate": "GGR 8761",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "2fb532bc-91b5-53b7-9c05-954660f00286",
+    "state": "OH",
+    "plate": "GID 6370",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3077d9b5-c3c3-56c2-b759-64e1da0e9fad",
+    "state": "WA",
+    "plate": "BRX9387",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "308f9e11-3480-52e7-b737-a6739bd4a10c",
+    "state": "OH",
+    "plate": "GVD 2313",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "31bdf06d-5d2d-5b25-85b4-1259cdfcabeb",
+    "state": "OH",
+    "plate": "HXG 7617",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "320d9569-0024-5347-b4c1-936a72e0879d",
+    "state": "CO",
+    "plate": "CEQ-I78",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "32abe29a-dbdb-5f2f-bb07-bed447e38c3c",
+    "state": "OH",
+    "plate": "HWA 5025",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "32cf15cb-0c42-5588-b202-c6f47bbee255",
+    "state": "OH",
+    "plate": "GMY 8578",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "32edfb20-d20d-5d95-b877-042097a918d8",
+    "state": "OH",
+    "plate": "HGA 7123",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "33156ae7-714a-595b-82cf-f4a776dffefc",
+    "state": "MT",
+    "plate": "22-1265A",
+    "rule_version": "2025-state-rules-v2",
+    "county_code": "22"
+  },
+  {
+    "person_id": "34628bcf-92bd-580a-8445-e97c92172c80",
+    "state": "OH",
+    "plate": "HLM 3955",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "34e71c14-139f-5133-8b93-7f3647d21d3d",
+    "state": "OH",
+    "plate": "HOR 2694",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "34ff997a-61e4-5fb2-ac3f-c880b4c181aa",
+    "state": "OH",
+    "plate": "HRT 8131",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "35b14b44-c64d-51c0-a20a-284e7ab5c683",
+    "state": "OH",
+    "plate": "GRU 5180",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "35bbe97e-a486-5984-9461-0e97ecf312be",
+    "state": "OH",
+    "plate": "HEN 1595",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "37e78e64-73b5-502f-a3bf-afe57f187ee1",
+    "state": "NJ",
+    "plate": "T14-LKP",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3861b8ad-c7b4-5bc9-a662-475d63dc0b29",
+    "state": "DE",
+    "plate": "130044",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "387b298d-dec9-59ae-9564-0d5dd8de5241",
+    "state": "OH",
+    "plate": "GDW 8973",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3a2e4372-330e-508f-b7af-2a4816680905",
+    "state": "OH",
+    "plate": "GBB 7990",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3afaa621-32cc-5b37-a914-7981d05b1851",
+    "state": "OH",
+    "plate": "HRV 9487",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3bc62553-7c39-5639-8e56-09767acc3942",
+    "state": "OH",
+    "plate": "GWU 2987",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3bfcbfd2-4724-5eca-9468-a74a898f37dc",
+    "state": "OH",
+    "plate": "GOG 2863",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3bffa904-a6fb-5af0-bdd8-df1c78cefb8f",
+    "state": "CA",
+    "plate": "7WZA792",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3c62e474-f526-53a6-878a-8a6a09deee0f",
+    "state": "OH",
+    "plate": "HNR 3473",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3c856255-eb2c-5df3-9539-aa75b490fb33",
+    "state": "ND",
+    "plate": "266 BRT",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3cb3d756-8a92-5529-8f8e-806bfd35bb57",
+    "state": "OH",
+    "plate": "HQN 9987",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3cbdf34c-d997-5097-88fc-99cfb3cf0cfd",
+    "state": "OH",
+    "plate": "GOA 2954",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3d00dee8-e2ca-5edc-9121-c6ee9c16192a",
+    "state": "NC",
+    "plate": "FRV-6781",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3d02ec6b-5ee4-50e6-97be-44759f4d386b",
+    "state": "OH",
+    "plate": "HSR 7274",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "3d7c7945-9e97-5a9c-9a95-656d36a58cc1",
+    "state": "OH",
+    "plate": "GFF 3493",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "400140a9-3f32-502e-9763-eeeedabf3dc1",
+    "state": "IL",
+    "plate": "DS 80512",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "40ba8319-158b-5407-aee5-2d57200fa1e8",
+    "state": "FL",
+    "plate": "BNT A78",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "40daf386-d75e-51f0-9815-beb7215fcfa8",
+    "state": "OH",
+    "plate": "GAK 2568",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4119d0d1-4742-529d-92d0-3e44f1e6e579",
+    "state": "DE",
+    "plate": "287360",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "41ffa096-f04b-5c3f-a397-22dbb9f8f743",
+    "state": "FL",
+    "plate": "DHN C93",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4242a20f-8159-57fc-88ae-b13d54347444",
+    "state": "OH",
+    "plate": "GFH 1273",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "43bfec09-17b6-5cad-bc28-96549bd259b4",
+    "state": "NY",
+    "plate": "HCC-2811",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "448cd8c3-6be4-53d7-8034-6b0957788b9d",
+    "state": "OH",
+    "plate": "HGW 1375",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "44abcbd9-727c-51e5-bcdc-6f24c29a020c",
+    "state": "OH",
+    "plate": "GOW 8347",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4529b8b1-670d-546b-95ff-6c27af43d432",
+    "state": "OH",
+    "plate": "HPP 5718",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "454ba3a6-d31a-5313-b18c-13256b5cfd69",
+    "state": "OH",
+    "plate": "HNW 7497",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "458d4fc8-18c7-504c-a0de-256c0a72e185",
+    "state": "FL",
+    "plate": "AWD W23",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4680ceb6-d8bb-53e9-b3c4-41af061772dd",
+    "state": "OH",
+    "plate": "GFG 3920",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "46be1d31-04b2-5162-8d74-b9b28d2bdc9a",
+    "state": "TN",
+    "plate": "BQP 3327",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4761d081-40b4-54a9-b75b-337cf69010d5",
+    "state": "OH",
+    "plate": "GGV 1962",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "47984869-9d99-5189-b3e8-277479f2bd90",
+    "state": "MT",
+    "plate": "4-91864A",
+    "rule_version": "2025-state-rules-v2",
+    "county_code": "4"
+  },
+  {
+    "person_id": "48848f81-5370-5ba5-b0d0-1143379ee4df",
+    "state": "MI",
+    "plate": "DDU 4127",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "489c8820-36c3-5892-98cd-fbb7ec6a4938",
+    "state": "OH",
+    "plate": "HVB 9474",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "48ae80aa-012e-50c6-bddc-0a78c5afb7a4",
+    "state": "MO",
+    "plate": "ZL3 L5M",
+    "rule_version": "2025-state-rules-v2",
+    "renewal_month": 12
+  },
+  {
+    "person_id": "495b8af0-2a56-5597-a25a-ab0efe505e17",
+    "state": "OH",
+    "plate": "GSP 3253",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4a553c90-f232-5568-bbf1-a5de10e11f93",
+    "state": "GA",
+    "plate": "CLS3989",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4aa005ef-d0d7-59e6-9536-098f10099e1e",
+    "state": "OH",
+    "plate": "HSL 8778",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4aedbc46-5fdb-5eb0-9aee-f64ef2b0de77",
+    "state": "OH",
+    "plate": "HTH 6001",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4b30440d-05bc-5edb-8736-33812e0a2191",
+    "state": "DE",
+    "plate": "800883",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4b65161f-8386-5125-a40f-7e2234a0a625",
+    "state": "CO",
+    "plate": "CZE-V40",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4c3c2afe-110e-5f61-ae8f-8ffa74ca50cc",
+    "state": "OH",
+    "plate": "GFV 8256",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4cb425ae-4f29-5aef-b353-fc652688ab1a",
+    "state": "OH",
+    "plate": "HIY 9959",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4d27ea0a-c2b3-5ef0-985e-86a8d403e9c1",
+    "state": "OH",
+    "plate": "HPC 1126",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4dc7e260-2b7f-58b8-93ac-387951ae7f2e",
+    "state": "OH",
+    "plate": "GBG 4334",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4e55b0b1-8708-5376-abc2-8bbe8d080dac",
+    "state": "OH",
+    "plate": "GTW 2435",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "4f2f766c-cc2e-5418-a006-2537368ca3bb",
+    "state": "OH",
+    "plate": "HNQ 5928",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "502d11f6-ebaa-5c9a-9f8e-8b462c54fe98",
+    "state": "OH",
+    "plate": "HHT 3941",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "521baf12-7961-5bbd-84be-189eb6be0482",
+    "state": "VA",
+    "plate": "VKN-9847",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "54dd63c4-c954-5557-a73f-83154477e1a3",
+    "state": "OH",
+    "plate": "GMW 1169",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "553c65d4-b695-5e9e-a146-f163f2aab612",
+    "state": "SC",
+    "plate": "SME 634",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "555db33e-49e5-5282-9f2b-90b1575e5b52",
+    "state": "SC",
+    "plate": "LOV 834",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "56014071-e036-5dd2-a6d6-7232d7448150",
+    "state": "ME",
+    "plate": "5123 WZ",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "562c98d0-ec02-5a5f-aa09-5f3d07013eb7",
+    "state": "OH",
+    "plate": "GYJ 6016",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "567e7d1c-3527-5ddf-bc6a-3dfb61cf36b8",
+    "state": "TX",
+    "plate": "STY-2371",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "56d7179d-cd7d-5344-996a-79392f864011",
+    "state": "AZ",
+    "plate": "0VA51B",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "56fddaa8-9f42-584a-885a-e320ad124524",
+    "state": "OH",
+    "plate": "GFL 7705",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "591ff24a-a66e-54fe-8e63-946b7fd567f3",
+    "state": "OH",
+    "plate": "HJC 2736",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "59682bfd-7bce-5927-8468-98e3c7b0ac82",
+    "state": "OH",
+    "plate": "HAY 7829",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "5a7f65a1-957e-5fc8-afcc-0bf52cc9389a",
+    "state": "OH",
+    "plate": "GKY 8597",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "5acb3601-5195-5eed-aaeb-8dc7f3742246",
+    "state": "OH",
+    "plate": "GCU 7656",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "5c0c9957-40b9-5650-9357-d0dda0f85303",
+    "state": "OH",
+    "plate": "GRE 2410",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "5cd5e62d-b878-5623-9bab-9315d19d4508",
+    "state": "OH",
+    "plate": "HEN 8257",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "5d708bbc-5b28-578a-9ac6-dae100e56f2c",
+    "state": "UT",
+    "plate": "A99 7YG",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "5dd8a322-f66f-5afe-b744-cfb586041fc3",
+    "state": "MT",
+    "plate": "30-5556A",
+    "rule_version": "2025-state-rules-v2",
+    "county_code": "30"
+  },
+  {
+    "person_id": "5de63a7a-d2f1-5407-99af-77b9e0a9f428",
+    "state": "OH",
+    "plate": "GNH 3820",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "5fb58f2a-07b3-5f0c-9674-9dc1ada1eeff",
+    "state": "UT",
+    "plate": "A31 7YK",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "5fc8a5ea-1fa2-5977-a2b2-23812638adf2",
+    "state": "VA",
+    "plate": "UFS-9734",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "60038af4-6532-57f1-b86a-9d7d18cd5d95",
+    "state": "TN",
+    "plate": "BHC 9580",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "623dce5e-8af5-5013-910e-e76e8b7add2b",
+    "state": "OH",
+    "plate": "HJR 5563",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "63598f46-503e-5443-8efd-b868df398ee5",
+    "state": "OH",
+    "plate": "GZE 3799",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "63bb8dcf-3305-5007-8369-a57758ae801a",
+    "state": "OH",
+    "plate": "GDR 9028",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "63ccacb7-44b5-582c-8f91-eeed9cfe8223",
+    "state": "FL",
+    "plate": "CKI Y43",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "66312fcc-c4a0-5e8b-8b4b-e0b7124d7ab3",
+    "state": "OH",
+    "plate": "HUL 8004",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "6769ee68-96ad-5776-aa50-e809d8deb66b",
+    "state": "OH",
+    "plate": "HUY 5753",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "6860855f-1c51-5453-b9d4-c4dbc65735c8",
+    "state": "MS",
+    "plate": "CYI 569",
+    "rule_version": "2025-state-rules-v2",
+    "registration_county": "Clay"
+  },
+  {
+    "person_id": "68cc3835-cb23-5848-a0e9-524243b750c9",
+    "state": "OH",
+    "plate": "GWE 3493",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "6be31840-d1bf-5206-8c37-b0b5fd9166c1",
+    "state": "OH",
+    "plate": "GEU 8451",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "6c985afe-33a0-57ac-a24a-e2935fec8f96",
+    "state": "OH",
+    "plate": "HGH 2702",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "6cb65011-8bfe-5582-9008-d1b7da12b209",
+    "state": "OH",
+    "plate": "GCR 9544",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "6d86f718-1c20-548d-b54c-70542455c1ed",
+    "state": "OH",
+    "plate": "GCF 7252",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "6db7509e-73c3-5122-9855-97c0552ba168",
+    "state": "OH",
+    "plate": "HON 2464",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "6dc72e9a-8a80-5dba-adf4-8706552e34ab",
+    "state": "OH",
+    "plate": "HWK 6258",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "6e37abe8-2585-5576-a39a-641b8a5f3c77",
+    "state": "OH",
+    "plate": "HTG 6574",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "6e83cf5f-b9d5-5aec-90e7-42af2ed10832",
+    "state": "OH",
+    "plate": "GJH 7612",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "6f8f8bdb-f12d-529a-be20-0c56a220e1ee",
+    "state": "OH",
+    "plate": "GJD 9724",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "6ff667ce-5ed7-508c-80e7-1fce7070cd1d",
+    "state": "OH",
+    "plate": "HCB 9888",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "70766ae8-93a7-59b0-adad-41e604f45e3b",
+    "state": "OH",
+    "plate": "HKQ 7763",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "714c7e71-a2b7-53e4-b781-c2b29d0759b1",
+    "state": "OH",
+    "plate": "GNL 5313",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "72010da5-a11e-5ad6-a650-7023d0b67b8b",
+    "state": "SC",
+    "plate": "LCQ 090",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "7286e302-85fc-5807-8d0a-ce10c9b8d9b3",
+    "state": "OH",
+    "plate": "HDA 1528",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "72a7ef27-d177-53eb-9a4e-a770183f3068",
+    "state": "MD",
+    "plate": "6CZ7837",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "740107fd-0f33-5a80-9f0f-4b1a3e651a87",
+    "state": "OH",
+    "plate": "HHS 9617",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "74a82efb-c493-5f90-8449-91055a37281b",
+    "state": "AR",
+    "plate": "AZG 84G",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "74c0ef9c-537e-545e-8cdf-965e79960507",
+    "state": "OH",
+    "plate": "GPX 6068",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "755343fd-d01c-58db-9e0b-2529fc8f475e",
+    "state": "OH",
+    "plate": "GKG 3474",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "756babca-de72-5ce7-9d59-0e4a55774503",
+    "state": "CO",
+    "plate": "CND-O11",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "763abb46-5b0f-56a5-ab77-c3aa33096f68",
+    "state": "OH",
+    "plate": "HEN 3745",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "76473313-7fde-596c-9a0c-9e9c15bbc3e3",
+    "state": "AZ",
+    "plate": "2DA18A",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "77267f3f-55b1-5766-8903-94331de1e8b6",
+    "state": "OH",
+    "plate": "GIP 1162",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "775db935-c59e-5600-8b04-7e0f85a830e0",
+    "state": "KS",
+    "plate": "6956ABT",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "784e75a5-b442-588e-91b6-53a793e81dea",
+    "state": "OH",
+    "plate": "GLW 7739",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "79e163c4-ad86-5c11-8161-dfa0c4ad9bde",
+    "state": "OH",
+    "plate": "GYQ 9912",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "7bf9d82c-49b7-54e4-8cff-ca6c6078bdb2",
+    "state": "CO",
+    "plate": "AAI-U59",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "7c697260-c86a-52d9-a833-d76fdd9dc766",
+    "state": "WA",
+    "plate": "AXR7363",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "7c933241-7f79-5c08-b771-44500b6896ac",
+    "state": "MS",
+    "plate": "CYT 535",
+    "rule_version": "2025-state-rules-v2",
+    "registration_county": "Clay"
+  },
+  {
+    "person_id": "7d48a2f3-3356-5ff6-a322-c29db37aeb5a",
+    "state": "OH",
+    "plate": "HWR 6997",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "7d66ca77-e89c-57f1-adf0-46a822d53e7b",
+    "state": "TN",
+    "plate": "BRQ 7729",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "7d9bddf9-6cf7-5ead-a635-a149cc9e0560",
+    "state": "TX",
+    "plate": "NNM-3722",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "7f27b7df-e53b-577b-b3bd-a34f51f7500d",
+    "state": "OK",
+    "plate": "PUS 811",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "8029a5ca-34c2-576c-832d-e7b567429838",
+    "state": "OH",
+    "plate": "GXL 9042",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "8164ec74-bb3f-576c-871c-958b5134aae1",
+    "state": "OH",
+    "plate": "HGL 1532",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "81d8064d-a64b-514b-8f7d-a0ddcba20a84",
+    "state": "OH",
+    "plate": "HLV 6290",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "82cc7972-84c3-53d7-a1ec-ccf18d008019",
+    "state": "CA",
+    "plate": "7YBJ696",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "8325320a-ce94-5819-b22b-9b6b436217f6",
+    "state": "OH",
+    "plate": "HSD 5110",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "83a380b7-1c89-53a9-b17a-f33fcfe87912",
+    "state": "OH",
+    "plate": "HQU 6231",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "83c3abd7-831c-59e1-831a-4bcd9ea55079",
+    "state": "OH",
+    "plate": "GNP 4470",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "842de46d-7d89-5589-a338-48e936a392af",
+    "state": "KS",
+    "plate": "4253ADL",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "84f8859c-befd-5be6-8f41-b91c03f792e7",
+    "state": "OH",
+    "plate": "HWB 7731",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "8571e552-11bf-5b7e-9814-9bb5e3157e2b",
+    "state": "OH",
+    "plate": "HAM 9228",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "85aefcfe-aeb7-580d-89d9-9a0dc4cb8b23",
+    "state": "GA",
+    "plate": "CDY7785",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "85f7ff0d-d074-5178-8a05-e5e673e1ab3c",
+    "state": "LA",
+    "plate": "461AUE",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "88d19e46-0ee1-5baa-bbec-934ffd592d78",
+    "state": "NE",
+    "plate": "3-B7789",
+    "rule_version": "2025-state-rules-v2",
+    "county_code": "3"
+  },
+  {
+    "person_id": "88ebc913-506c-5cc6-a095-2a8e43d63f5a",
+    "state": "OH",
+    "plate": "HEM 1186",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "893b8c28-0220-5d24-ae6b-3834a0b29394",
+    "state": "OH",
+    "plate": "HYS 7361",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "896a7165-be6f-5a41-ac93-777f9c58ea25",
+    "state": "OH",
+    "plate": "GXW 4556",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "89f2d26b-4e62-5e85-a8a9-6205d4f2e22a",
+    "state": "OH",
+    "plate": "HAG 6350",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "8b1ee2c0-529f-59c8-85ea-50f7c22d12fa",
+    "state": "OH",
+    "plate": "GWX 6960",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "8c71bf8d-320b-5d5a-b2e7-8cfe85320d2b",
+    "state": "OH",
+    "plate": "GCY 7926",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "8d3b8b15-bde3-5271-a0d7-edacfd3b60cb",
+    "state": "WI",
+    "plate": "AYJ-1995",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "8df57a62-9490-5d1a-a35f-b3617be97c4b",
+    "state": "OH",
+    "plate": "HTP 5098",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "8ec882e7-91b1-5310-a2a3-550a57a4ef66",
+    "state": "OH",
+    "plate": "GQM 1937",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "8efdfac6-30bd-5e77-940e-bf64d3b64f1b",
+    "state": "ME",
+    "plate": "1817 VQ",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "8f575bd1-f559-52d7-bb01-e45abd2ca253",
+    "state": "CA",
+    "plate": "8ACE822",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "8facb60c-c3ae-567c-8a85-27de7214fded",
+    "state": "OH",
+    "plate": "GNK 3698",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "8fff4d95-87a6-5e16-a902-c792ebea969d",
+    "state": "OH",
+    "plate": "GKZ 6807",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "905d17b7-f25c-59bc-8253-8ddbecd290df",
+    "state": "OH",
+    "plate": "GYU 6957",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "926040bf-d078-513e-a773-df916996ffc4",
+    "state": "MI",
+    "plate": "DXB 1846",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "9484231c-4f2a-5784-8273-c340c15c26db",
+    "state": "HI",
+    "plate": "KAK 145",
+    "rule_version": "2025-state-rules-v2",
+    "registration_county": "Kauai"
+  },
+  {
+    "person_id": "94be3aa5-ca78-5d5a-95f4-a2f429bddae3",
+    "state": "OH",
+    "plate": "GRV 4462",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "96206f17-e718-5c25-a74c-3774269d2f16",
+    "state": "OH",
+    "plate": "GYF 4415",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "962a6a65-7185-54c4-886a-ab959e9dfb56",
+    "state": "NE",
+    "plate": "20-C068",
+    "rule_version": "2025-state-rules-v2",
+    "county_code": "20"
+  },
+  {
+    "person_id": "971c983c-85fb-55d3-859d-d22e161dada4",
+    "state": "HI",
+    "plate": "KAS 481",
+    "rule_version": "2025-state-rules-v2",
+    "registration_county": "Kauai"
+  },
+  {
+    "person_id": "974841d5-6a01-5cd4-a349-7958dabe4be8",
+    "state": "OH",
+    "plate": "HSH 5833",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "9748543a-6242-53c1-9a02-0d914ca5c8bb",
+    "state": "OH",
+    "plate": "HYQ 2453",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "979b67d1-4041-54c6-8205-723c536a2b49",
+    "state": "OH",
+    "plate": "GJM 3407",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "986e1139-30bc-5a76-aa45-b755f7e97303",
+    "state": "OH",
+    "plate": "HDV 5563",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "9a0fb8fc-1a34-580c-b051-22ec6ec7c615",
+    "state": "OH",
+    "plate": "GPG 9556",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "9a836ebb-f532-5950-94b9-8f8448b80739",
+    "state": "OH",
+    "plate": "HGA 4962",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "9ae8719e-76f6-5735-8218-9285d798aa20",
+    "state": "OH",
+    "plate": "GJS 8755",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "9c29cf7d-0670-5cef-9da9-cc2141d29ea1",
+    "state": "OH",
+    "plate": "HDL 2949",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "9c8d9647-f695-56a4-b17a-a9dd72a63095",
+    "state": "OH",
+    "plate": "HRQ 9928",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "9cf1135a-dc4a-5ee2-a037-35a10acdb94d",
+    "state": "OH",
+    "plate": "HTA 7810",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "9f916300-c692-5a93-9861-af4f8b4cacbe",
+    "state": "OH",
+    "plate": "GUU 5293",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "9fca369e-5da7-527f-826b-3a74c136d24e",
+    "state": "FL",
+    "plate": "DSS C97",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "a005d2dc-5d0c-5959-aa64-d8c01139e495",
+    "state": "OH",
+    "plate": "GQD 4447",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "a301b2c3-7fbc-5eea-8b98-7f0fa392a894",
+    "state": "VA",
+    "plate": "UBN-6232",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "a347c654-945c-56eb-a20a-2fa49cacd0c4",
+    "state": "OH",
+    "plate": "HDF 1771",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "a3d24ea4-10a3-51da-a170-2d174a10224c",
+    "state": "OH",
+    "plate": "HCV 1649",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "a45eb241-0aa6-5e7c-bb2c-2dff3aacdef5",
+    "state": "AL",
+    "plate": "23A6870",
+    "rule_version": "2025-state-rules-v2",
+    "county_code": "23"
+  },
+  {
+    "person_id": "a4fc4b62-58e6-56bf-b89d-76c36755487d",
+    "state": "DC",
+    "plate": "HM 2097",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "a5ff8536-4b5a-512f-9d11-90d5dede8355",
+    "state": "OH",
+    "plate": "HIV 7370",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "a6796922-dae2-57ff-9588-28fedd84010f",
+    "state": "OH",
+    "plate": "GGV 2745",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "a7649af8-ba0b-5707-b1b9-0dc808d9ca3d",
+    "state": "OH",
+    "plate": "HSB 1509",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "a84f4ce8-5e2d-54fe-9168-e6d22e1629d5",
+    "state": "MD",
+    "plate": "6DZ2819",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "a9369ad3-e0b2-5ea9-9584-599f65559f0c",
+    "state": "OH",
+    "plate": "GQM 7944",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "a96458e0-8e45-5348-8650-3e71dead9047",
+    "state": "OH",
+    "plate": "GRS 6450",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "a96c0109-42a3-5c9e-a951-0313dd616bfa",
+    "state": "OH",
+    "plate": "HIT 9212",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ab35b47f-a033-55a2-8950-00e964163841",
+    "state": "WA",
+    "plate": "BFF0344",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ab70cfb1-69b9-534e-955d-c199a4763e46",
+    "state": "NM",
+    "plate": "MNH 299",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ad334983-3d19-577d-8bb1-2fb4fd055169",
+    "state": "OH",
+    "plate": "HGL 2114",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ae3ecb02-dd27-547f-8ff0-7ae154617600",
+    "state": "OH",
+    "plate": "HXK 4340",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "aea9c3e4-b1e7-504d-9b3e-aa1549a26021",
+    "state": "WA",
+    "plate": "BTV9542",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "af17abbd-e6fd-51df-a76b-c933ab75f6ed",
+    "state": "OH",
+    "plate": "HEE 3448",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b003aee0-a645-516c-8239-64321a94ee70",
+    "state": "OH",
+    "plate": "GPX 6383",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b0c30490-0de7-5592-8b5c-23dc31b5d432",
+    "state": "OH",
+    "plate": "GWR 4089",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b0c87573-8cca-5d25-9e90-f2ef68121ce8",
+    "state": "OH",
+    "plate": "HDV 8403",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b0ecf825-d4a0-5d86-abc8-e3d5dd15a3cb",
+    "state": "IN",
+    "plate": "690GLY",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b1367353-4d40-57c2-a662-04dc095c2b51",
+    "state": "OH",
+    "plate": "GWD 1248",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b1b67c56-a237-511f-afee-57052fb60ffa",
+    "state": "OH",
+    "plate": "HDP 8750",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b2f8f3df-cd50-55b2-bbc6-3e53656798a8",
+    "state": "OH",
+    "plate": "HQL 8866",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b4e351bb-c823-58cd-b9e0-34df0f670da6",
+    "state": "NV",
+    "plate": "946-9D1",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b55cbdcf-e715-5a96-9dd7-552893b02f16",
+    "state": "OH",
+    "plate": "HQX 5632",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b58ca318-758d-5213-a010-a5f5e7ced91a",
+    "state": "OH",
+    "plate": "HAA 6819",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b5e518fe-3d20-5f4e-960d-cf3f199627c6",
+    "state": "HI",
+    "plate": "HFJ 804",
+    "rule_version": "2025-state-rules-v2",
+    "registration_county": "Hawaii"
+  },
+  {
+    "person_id": "b5fe5e7b-db93-553a-83f0-4779f6d351d6",
+    "state": "OH",
+    "plate": "GYY 3461",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b65e69b3-1189-5241-a22b-d3e1705ec57e",
+    "state": "MN",
+    "plate": "JBJ 591",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b67e4cd1-5723-5e98-9008-04ff4c8a1f97",
+    "state": "OH",
+    "plate": "GAU 4558",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b8c10dd2-2212-5e26-85a5-196dc9ccd16d",
+    "state": "OH",
+    "plate": "HFK 7206",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b8d858e1-8b31-530c-93aa-16074e6a620e",
+    "state": "OH",
+    "plate": "HQH 9801",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b91d57a5-9a22-5a9c-bfe7-eea94a8ecf6a",
+    "state": "OH",
+    "plate": "GJV 8805",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b933715e-de98-5cc1-8b2b-5ba39326dd36",
+    "state": "OH",
+    "plate": "GAP 7691",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b93fc384-3921-557e-93a1-a7c18815cf70",
+    "state": "OK",
+    "plate": "PWA 791",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b9a4aa5f-aa2d-543d-a6b4-61165e94a55b",
+    "state": "OH",
+    "plate": "HGT 9476",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b9ca8e16-843e-5a9b-ac0c-0b596daaa823",
+    "state": "IN",
+    "plate": "769QEM",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "b9e5f1a0-d0ae-523d-b68f-e57da0b0d49a",
+    "state": "OH",
+    "plate": "HFG 3350",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "bab30c64-c07f-5a36-95d7-80abf44f1f48",
+    "state": "NV",
+    "plate": "155-9C6",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "bab5d8ed-e50c-5dc3-9f36-921e83aeb8ed",
+    "state": "OH",
+    "plate": "HZZ 9313",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "bb327cc7-cf60-5e08-a720-818b18cdaa43",
+    "state": "OH",
+    "plate": "GFA 4945",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "bb605704-7245-5e3a-afff-67841c353856",
+    "state": "OH",
+    "plate": "GFW 4361",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "bba4b491-5d75-5cad-a8aa-78a567967d85",
+    "state": "GA",
+    "plate": "CMD1758",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "bd0daf58-fe42-5f40-8933-c442bdc5ccec",
+    "state": "OH",
+    "plate": "GBK 9720",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "be92e631-665f-5102-8dfa-893631de0104",
+    "state": "KS",
+    "plate": "1040ADH",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "bfc4c23f-717f-5294-99ed-2fca23f27e93",
+    "state": "OK",
+    "plate": "PTP 398",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c047b282-b637-59f6-8ca9-e914d6fe87a0",
+    "state": "OH",
+    "plate": "HLS 3467",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c143689d-3566-537b-9543-1ecc03dccfcf",
+    "state": "ME",
+    "plate": "6919 TR",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c186df61-69b7-526c-a902-643f35a9473e",
+    "state": "OH",
+    "plate": "GCP 3095",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c1acdabb-93cc-51c5-9b30-42c3cace12ea",
+    "state": "OH",
+    "plate": "GWL 1452",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c406022c-9605-54eb-bd8f-44fe5405dee8",
+    "state": "OH",
+    "plate": "GES 7895",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c4698b05-bc95-50b6-b025-d1334cf63b69",
+    "state": "OH",
+    "plate": "GKL 7441",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c4be67d8-8175-5332-b01a-cded87d05515",
+    "state": "OH",
+    "plate": "HFG 9369",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c513209f-902d-5f2b-a0a7-330f51565e45",
+    "state": "OH",
+    "plate": "HCF 6846",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c5ac5144-5063-5ed7-9b58-8678ad5f32b1",
+    "state": "OH",
+    "plate": "HQF 5205",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c5d5f6a2-9b6e-5698-809d-d6cca11103f6",
+    "state": "OH",
+    "plate": "HHT 1167",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c610e230-b904-54f2-a306-5b06b2d4d010",
+    "state": "SD",
+    "plate": "30S 321",
+    "rule_version": "2025-state-rules-v2",
+    "county_code": "30",
+    "registration_county": "Gregory"
+  },
+  {
+    "person_id": "c75935f5-e538-57c0-b430-e2fbd46f2a0c",
+    "state": "OH",
+    "plate": "HAC 1947",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c7b941d9-10de-508e-939f-ba8b74ff59c1",
+    "state": "OH",
+    "plate": "GYV 4536",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c8bbddf2-3157-5e4e-9735-cff377d33413",
+    "state": "OH",
+    "plate": "GVY 8154",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c9e16f52-7ced-52e2-8e82-ecec1cc84f70",
+    "state": "OH",
+    "plate": "GNF 3150",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c9f44627-f552-53e2-9cb7-cf55187ce2bd",
+    "state": "NC",
+    "plate": "BFF-1521",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "c9f996ba-04d1-5f16-9e70-491d14730428",
+    "state": "OH",
+    "plate": "GAX 6922",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ca13ba2a-7047-5b66-bf8a-79310ccbb352",
+    "state": "OH",
+    "plate": "GFA 7569",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "cc903a8b-b8aa-5b25-9f80-146f60e5141d",
+    "state": "OH",
+    "plate": "GBG 3292",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "cc932c9c-72b5-5f24-b8ee-80ffe4d5a5e6",
+    "state": "OH",
+    "plate": "HEE 7841",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "cce0199c-db28-5f2b-9fa2-ab96035bc18a",
+    "state": "MS",
+    "plate": "BEY 326",
+    "rule_version": "2025-state-rules-v2",
+    "registration_county": "Benton"
+  },
+  {
+    "person_id": "cdf64ca8-c006-530b-bac4-d904fab62faa",
+    "state": "OH",
+    "plate": "HBG 1755",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ce1bc53f-b651-5aba-a462-bf9636734214",
+    "state": "AR",
+    "plate": "AYW 94G",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ceabeec8-aeab-528e-b991-f890f5de738e",
+    "state": "OH",
+    "plate": "GPM 1597",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "cecd6bb5-d65b-5d1a-92d4-9efa47221e7b",
+    "state": "IL",
+    "plate": "DD 20745",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "cf9314c3-819c-510c-ad3b-102d8e0b52dc",
+    "state": "OH",
+    "plate": "HUE 6045",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "cfaf0195-c342-5dec-b2e5-b1bd19f35413",
+    "state": "OH",
+    "plate": "GWN 1315",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d0196dd9-a633-5e0c-a6f6-fc1a716811da",
+    "state": "OH",
+    "plate": "GYQ 2610",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d1840850-aa9f-5ff1-a4c3-d098e4a13b36",
+    "state": "OH",
+    "plate": "GRK 2674",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d2b853f3-1ea5-58c6-97d6-1223d991eca2",
+    "state": "DE",
+    "plate": "627865",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d33c3461-33bb-56c9-ad95-d5d3c04373b2",
+    "state": "OH",
+    "plate": "HOR 5564",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d389a282-2ba4-5c7b-82d9-c4413514522a",
+    "state": "OH",
+    "plate": "GZL 2017",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d3940cfe-e39c-5001-873c-3610e312d85b",
+    "state": "MS",
+    "plate": "AMM 888",
+    "rule_version": "2025-state-rules-v2",
+    "registration_county": "Amite"
+  },
+  {
+    "person_id": "d3eeba05-6aa1-5b1b-b101-2d80dab1b12f",
+    "state": "OH",
+    "plate": "HQE 7500",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d4c99165-739b-5326-9596-df03b4785818",
+    "state": "OH",
+    "plate": "HVY 9576",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d543c31d-1762-53ee-8f7c-f2ddd54880fc",
+    "state": "OH",
+    "plate": "GBX 1049",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d58d2975-b0ee-52c6-8769-c788b4acf898",
+    "state": "OH",
+    "plate": "GFD 9657",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d5c26991-a707-5476-bf38-d0b643f19422",
+    "state": "OH",
+    "plate": "HUT 7157",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d64365b2-64e6-5e8c-a829-56c9128cfb62",
+    "state": "OH",
+    "plate": "HML 3593",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d669c0b2-2bbd-5b36-b634-5acc7fbc0c5a",
+    "state": "OH",
+    "plate": "HVR 4365",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d787c637-5ee4-5671-b4ba-5ef607d19f87",
+    "state": "SD",
+    "plate": "1FJ 108",
+    "rule_version": "2025-state-rules-v2",
+    "county_code": "1",
+    "registration_county": "Minnehaha"
+  },
+  {
+    "person_id": "d900b0b7-9d78-5787-8605-50d877f5a017",
+    "state": "OH",
+    "plate": "GIW 1432",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "d90d0391-c21c-5463-b0f7-5cee6efbfb04",
+    "state": "OH",
+    "plate": "GMU 7306",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "da75b668-21dd-5ba8-8eea-5bd3dc4aaf01",
+    "state": "SC",
+    "plate": "RHM 208",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "dae1fcb1-9cea-59a8-9cf0-b197b616aa25",
+    "state": "DC",
+    "plate": "FK 8631",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "daf8073b-1ce3-55f8-bc1f-fb062d8b2f48",
+    "state": "NV",
+    "plate": "364-5D7",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "dafe7f86-38b1-564d-b2da-5f19ca6dd71f",
+    "state": "AK",
+    "plate": "GEE 188",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "db244704-5229-59a5-994e-9a02c7b32a79",
+    "state": "CO",
+    "plate": "DXY-I17",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "db675e65-dcc1-56e5-80f7-455db828effe",
+    "state": "HI",
+    "plate": "HAX 311",
+    "rule_version": "2025-state-rules-v2",
+    "registration_county": "Hawaii"
+  },
+  {
+    "person_id": "dbc1d3e8-a250-5576-9efe-46216c9422ba",
+    "state": "OH",
+    "plate": "HGR 2449",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "dbf43a1f-f0fc-51f7-b99f-a0806417c329",
+    "state": "OH",
+    "plate": "HGA 5829",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "dbf78ee1-4063-5a2d-8b46-1ba3c6b86a54",
+    "state": "OH",
+    "plate": "GHG 2435",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "dce1db0d-18a2-5e5c-9ee0-47d426111e1b",
+    "state": "OH",
+    "plate": "HSW 4674",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ddc5b5a8-ef30-54a5-9454-7f04fbb667d5",
+    "state": "OH",
+    "plate": "GXA 4098",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ddf5ea09-d0cd-525d-90d4-b4a45f5b27b2",
+    "state": "OH",
+    "plate": "GEF 2102",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "de890d4b-7217-5b82-aa66-84118df8d0b9",
+    "state": "OH",
+    "plate": "GDJ 2529",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "df60b86c-cca1-5a37-8ec7-86ffc6e9083a",
+    "state": "OH",
+    "plate": "GVW 5818",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "dfc75b86-a82e-5916-8bbb-526a8616c6dc",
+    "state": "OH",
+    "plate": "GUF 6531",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e01a92b8-3c9a-57d2-8eaf-8f5eb4cd73bc",
+    "state": "OH",
+    "plate": "GSM 7336",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e1397ba1-667d-5091-826b-6dc9151721c5",
+    "state": "OH",
+    "plate": "HVW 1916",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e13e188e-0c4f-5a3f-afe1-4e23fc95b347",
+    "state": "OH",
+    "plate": "GNN 8988",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e18d1ca8-ce92-5dce-8de9-b5775776e5e6",
+    "state": "OH",
+    "plate": "HLX 1185",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e298a634-0965-52be-95d9-f0dff3fd8375",
+    "state": "WA",
+    "plate": "AZH8426",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e2c19c14-43cc-5b74-837d-9f4f9cef3fc2",
+    "state": "OH",
+    "plate": "HDF 6221",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e2db18a2-083e-59fb-a9da-295f21137063",
+    "state": "NH",
+    "plate": "346 5682",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e31680ad-0bba-55f0-b1ea-e1fe8d70b14d",
+    "state": "MT",
+    "plate": "12-3311A",
+    "rule_version": "2025-state-rules-v2",
+    "county_code": "12"
+  },
+  {
+    "person_id": "e3752635-3cb9-5bf4-b90c-ecbf6cc56017",
+    "state": "DE",
+    "plate": "635433",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e37d8d22-f553-5fde-960a-3f6aba3603eb",
+    "state": "DC",
+    "plate": "HG 2535",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e3a59212-39d9-53c7-8f5e-592433fb061b",
+    "state": "OH",
+    "plate": "HVR 3185",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e4666f29-32f5-5cda-825e-7899d29afe2c",
+    "state": "OH",
+    "plate": "GCD 1898",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e5948bf6-ecf9-5b0a-89fc-201760de3b0c",
+    "state": "OH",
+    "plate": "HUV 9070",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e5eeb7df-0b8f-5e30-84f9-0ab259c053f2",
+    "state": "WY",
+    "plate": "1P1570",
+    "rule_version": "2025-state-rules-v2",
+    "county_code": "1"
+  },
+  {
+    "person_id": "e6121c30-1bb6-5c4c-868b-a958f8aa2149",
+    "state": "MD",
+    "plate": "4DG5482",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e67285f7-0743-564f-9425-a01c4d2d06bd",
+    "state": "OH",
+    "plate": "HOZ 1406",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e6af15ff-5b48-50ac-8648-3a2c10e35740",
+    "state": "MD",
+    "plate": "2DC7622",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e6cc525a-d948-5d5a-bda5-cd7a8f741be3",
+    "state": "OH",
+    "plate": "GFP 2082",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e74fc1fd-e31b-5ddb-8398-2500d53d1501",
+    "state": "DE",
+    "plate": "151972",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e7bbae59-b417-5ea7-ae41-5bb248df5519",
+    "state": "NM",
+    "plate": "NDD 614",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e7cd4e33-1412-5da0-89d5-404844ca5524",
+    "state": "OH",
+    "plate": "HCA 2887",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e7e7a0ed-73b0-505a-8f60-0bf80ff9c03b",
+    "state": "OH",
+    "plate": "GPV 1650",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e87713a5-db75-5544-bc9f-cdd57a8f373f",
+    "state": "WI",
+    "plate": "ARK-9667",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e8d49360-c10a-592c-8226-8fcc1cb77d6b",
+    "state": "IN",
+    "plate": "782BJD",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e9892d86-c8ed-5562-8b99-7e0697dce512",
+    "state": "OH",
+    "plate": "HYH 8243",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "e9fa9cac-63ae-5112-bcb2-9d2292db5211",
+    "state": "OH",
+    "plate": "HHG 6453",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ea05a0ab-cd7c-5b2f-bcb2-be015d8822c9",
+    "state": "OH",
+    "plate": "GXM 2547",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "eb2496bc-2c5c-5056-8d96-424c96ec6448",
+    "state": "OH",
+    "plate": "HVK 4825",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "eb9b6835-60f4-5925-ba61-161897929802",
+    "state": "OH",
+    "plate": "HLF 3139",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ebf641ee-5268-5c74-a446-1ead2aee9753",
+    "state": "OH",
+    "plate": "HXU 7832",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ebff1a2d-05f0-5ef1-9c0a-5a4a2679db46",
+    "state": "OH",
+    "plate": "GPQ 8483",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ecb74e14-8fd6-5fdc-af57-6e1c10baa40a",
+    "state": "AZ",
+    "plate": "EWA5CA",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ed1151c5-36e9-5972-ba21-79a4e9070a10",
+    "state": "OH",
+    "plate": "HWT 8115",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ed232f3f-23bc-5bde-a3e3-b1cc4946d168",
+    "state": "OH",
+    "plate": "GEX 6000",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ee469bfb-c16a-57b3-b672-0ef398c0fcb0",
+    "state": "OK",
+    "plate": "PRG 420",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ee99c49e-943f-52f8-84f7-260d723263fc",
+    "state": "TX",
+    "plate": "TNX-2566",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "eeed0d36-ef91-5477-91d9-8f0375382dfa",
+    "state": "OH",
+    "plate": "HOS 5687",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f1ef52df-1b12-5f16-a13b-5e1ff3d23b05",
+    "state": "OH",
+    "plate": "GPY 7270",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f2b80129-405d-5767-b1f9-a65bf8090d12",
+    "state": "OH",
+    "plate": "GCB 8250",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f2d47743-ddd2-5e9e-a52a-3126970a6409",
+    "state": "OH",
+    "plate": "HHF 2895",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f2ddb81e-ea2e-59f4-bb8f-c1940a351bd9",
+    "state": "OH",
+    "plate": "GEE 1156",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f3a389ae-c296-5635-8128-ce095e64aba0",
+    "state": "OH",
+    "plate": "GJM 7382",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f3b00a39-07b8-5b30-a790-83347a99131b",
+    "state": "OH",
+    "plate": "HMP 5324",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f3c133ff-2e3f-551b-a6b5-f36c1d6e4b15",
+    "state": "PA",
+    "plate": "KGJ-3978",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f3fd236f-8f01-5a7c-92a5-c52594acc408",
+    "state": "OH",
+    "plate": "HAT 9301",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f46c6afd-4fad-52ea-9ec1-16a276206621",
+    "state": "DC",
+    "plate": "FY 5222",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f4d140b9-7345-5990-bd25-99da80b0f67b",
+    "state": "OH",
+    "plate": "HDD 1226",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f57fc696-0234-5e2b-826a-bdd84486bdf4",
+    "state": "OH",
+    "plate": "GBJ 6331",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f5d70ed0-ee8c-5db4-85df-62a5f8df8ba1",
+    "state": "OH",
+    "plate": "GCN 8045",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f7dd0f37-bff2-5f8f-90d7-939eeead782a",
+    "state": "OH",
+    "plate": "HWF 5143",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f7ff78d3-bf1f-5958-b14f-d1e00058aec6",
+    "state": "OH",
+    "plate": "HED 7737",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "f9346429-8f36-5d5b-9221-5e9521a0fa81",
+    "state": "OH",
+    "plate": "HDN 8399",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "fb4497c4-0715-5061-9469-ef40a0164b5c",
+    "state": "CO",
+    "plate": "DCO-D57",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "fb736d69-1fbf-5411-ab8b-f604340175e7",
+    "state": "GA",
+    "plate": "CKP5025",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "fbb5334a-27fe-5684-9054-5d5d90d21cc3",
+    "state": "HI",
+    "plate": "KCS 315",
+    "rule_version": "2025-state-rules-v2",
+    "registration_county": "Kauai"
+  },
+  {
+    "person_id": "fbea6f45-715f-5890-b9d4-1bed96e69d84",
+    "state": "OH",
+    "plate": "GNP 8856",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "fd3deabb-de22-5ea0-93d7-05c23c638447",
+    "state": "OH",
+    "plate": "GEF 2882",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "fd7c87c4-d7f1-5572-bfaf-b614a3d132f9",
+    "state": "OH",
+    "plate": "HHN 3387",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "fe2f97ad-2fe0-590f-a3f1-6f0109bd133b",
+    "state": "NV",
+    "plate": "366-5C8",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "fe452ed3-9263-5314-a4c0-048ff981a992",
+    "state": "TN",
+    "plate": "BKL 4067",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "fe687f29-883e-59c4-af68-5d2dc13acbae",
+    "state": "OH",
+    "plate": "GFH 7801",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "fea7c091-1230-51ea-8afb-c42d715c83ae",
+    "state": "VT",
+    "plate": "HNZ 042",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ff4907a1-9cbe-5ff4-b4f9-ff9718819b3e",
+    "state": "OH",
+    "plate": "HNS 7040",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ff5676a1-02f7-5b33-99c7-475ccd4de06c",
+    "state": "OH",
+    "plate": "HGS 3694",
+    "rule_version": "2025-state-rules-v2"
+  },
+  {
+    "person_id": "ffecfb9b-7183-5667-bf03-946e5f6f7e79",
+    "state": "GA",
+    "plate": "CEX8467",
+    "rule_version": "2025-state-rules-v2"
+  }
+]

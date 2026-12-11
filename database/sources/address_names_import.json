@@ -1,0 +1,40 @@
+{
+  "street_names": {
+    "source": "street-names.txt",
+    "sha256": "dc2b0cba1c6fa32bc285f09f0f53a19c9bd288eec3489241d750a44f08b4950f",
+    "unique_values": 1030,
+    "duplicates_removed": 18
+  },
+  "street_suffixes": {
+    "source": "street-types.txt",
+    "sha256": "8c2488fd7e0bc5f48f9057db1c3ab07b1e4b12d3d8d2012b38c19e4ab7e4bfc3",
+    "unique_values": 9,
+    "duplicates_removed": 0
+  },
+  "last_names": {
+    "source": "last-name.txt",
+    "sha256": "a08e5c826c6e66786a77dca23ca977232949a06de70e214b1ec40c2c561811b3",
+    "unique_values": 5000,
+    "duplicates_removed": 0
+  },
+  "area_codes": {
+    "source_version": "user-area-codes-dc14e2bfc06624d5",
+    "unique_codes": 283,
+    "state_mappings": 285,
+    "conflicts": {
+      "702": [
+        "NE",
+        "NV"
+      ],
+      "775": [
+        "NE",
+        "NV"
+      ]
+    }
+  },
+  "street_number": {
+    "minimum": 1,
+    "maximum": 10999,
+    "inclusive": true
+  }
+}

@@ -1,0 +1,1605 @@
+{
+  "schema_version": 2,
+  "sources": {
+    "starpoint": {
+      "title": "Driver\u2019s License Format by State",
+      "publisher": "StarPoint Screening",
+      "retrieved": "2026-09-05",
+      "local_file": "/Users/aeneas-air/Desktop/fall_26/capstone/database/sources/license_starpoint.pdf",
+      "source_url": "https://www.starpointscreening.com/driver-license-format-by-state/",
+      "notes": "Commercial screening reference supplied by the user; page states that entries are the most common formats and was updated 2026-07-30.",
+      "sha256": "4b6cfefbb6f7d217597ec52f8c7faff07d0e99bd3815026c9507d6f006853a3f"
+    },
+    "ntsi": {
+      "title": "State Driver\u2019s License Formats",
+      "publisher": "National Traffic Safety Institute",
+      "retrieved": "2026-09-05",
+      "local_file": "/Users/aeneas-air/Desktop/fall_26/capstone/database/sources/license_ntsi.pdf",
+      "source_url": "https://ntsi.com/drivers-license-format/",
+      "notes": "Reference table supplied by the user. It presents alternatives but does not document issuance period, checksum, or exclusions.",
+      "sha256": "b573bc64d562bfa0d15a2dba548425d3a1aee3a0ee1b3498b667bfc4a1efe2c5"
+    },
+    "passport": {
+      "title": "Design and Security of our Documents",
+      "publisher": "U.S. Department of State",
+      "source_urls": [
+        "https://travel.state.gov/en/passports/apply/help/security-design.html"
+      ],
+      "checked_on": "2026-09-06"
+    },
+    "official_priority_checks": {
+      "WA": "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides/washington-state-driver-guide-text-only",
+      "OR": "https://www.oregon.gov/odot/DMV/pages/driverid/samplecards.aspx",
+      "WV": "https://dmv.wv.gov/driver-services/drivers/how-obtain-your-driving-record",
+      "MD": "https://mva.maryland.gov/drivers/Pages/rookie-driver.aspx",
+      "NH": "https://www.dmv.nh.gov/drivers-licensenon-driver-ids"
+    }
+  },
+  "rules": [
+    {
+      "jurisdiction": "AL",
+      "name": "Alabama",
+      "baseline_pattern": "[0-9]{8}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{7,8}",
+            "transcription": "d{7,8}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{1,8}",
+            "transcription": "d{1,8}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{7,8}",
+        "[0-9]{1,8}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "AK",
+      "name": "Alaska",
+      "baseline_pattern": "[0-9]{7}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{7}",
+            "transcription": "d{7}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{1,7}",
+            "transcription": "d{1,7}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{7}",
+        "[0-9]{1,7}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "AZ",
+      "name": "Arizona",
+      "baseline_pattern": "[A-Z][0-9]{8}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{8}",
+            "transcription": "ad{8}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{8}",
+            "transcription": "ad{8}"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{8}",
+        "[0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "AR",
+      "name": "Arkansas",
+      "baseline_pattern": "[0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{4,9}",
+            "transcription": "d{4,9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{9}",
+        "[0-9]{4,9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "CA",
+      "name": "California",
+      "baseline_pattern": "[A-Z][0-9]{7}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{7}",
+            "transcription": "ad{7}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{7}",
+            "transcription": "ad{7}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{7}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "CO",
+      "name": "Colorado",
+      "baseline_pattern": "[0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          },
+          {
+            "pattern": "[A-Z][0-9]{3,6}",
+            "transcription": "ad{3,6}"
+          },
+          {
+            "pattern": "[A-Z]{2}[0-9]{2,5}",
+            "transcription": "a{2}d{2,5}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{9}",
+        "[A-Z][0-9]{3,6}",
+        "[A-Z]{2}[0-9]{2,5}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "CT",
+      "name": "Connecticut",
+      "baseline_pattern": "[0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "DE",
+      "name": "Delaware",
+      "baseline_pattern": "[0-9]{7}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{1,7}",
+            "transcription": "d{1,7}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{1,7}",
+            "transcription": "d{1,7}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{1,7}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "DC",
+      "name": "District of Columbia",
+      "baseline_pattern": "[0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{7,9}",
+            "transcription": "d{7,9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{7}",
+            "transcription": "d{7}"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{7,9}",
+        "[0-9]{7}",
+        "[0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "FL",
+      "name": "Florida",
+      "baseline_pattern": "[A-Z][0-9]{12}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{12}",
+            "transcription": "ad{12}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{12}",
+            "transcription": "ad{12}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{12}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "GA",
+      "name": "Georgia",
+      "baseline_pattern": "[0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{7,9}",
+            "transcription": "d{7,9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{9}",
+        "[0-9]{7,9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "HI",
+      "name": "Hawaii",
+      "baseline_pattern": "H[0-9]{8}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "H[0-9]{8}",
+            "transcription": "Hd{8}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{8}",
+            "transcription": "ad{8}"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "H[0-9]{8}",
+        "[A-Z][0-9]{8}",
+        "[0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "ID",
+      "name": "Idaho",
+      "baseline_pattern": "[A-Z]{2}[0-9]{6}[A-Z]",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z]{2}[0-9]{6}[A-Z]",
+            "transcription": "a{2}d{6}a"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z]{2}[0-9]{6}[A-Z]",
+            "transcription": "a{2}d{6}a"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z]{2}[0-9]{6}[A-Z]",
+        "[0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "IL",
+      "name": "Illinois",
+      "baseline_pattern": "[A-Z][0-9]{11}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{11}",
+            "transcription": "ad{11}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{11,12}",
+            "transcription": "ad{11,12}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{11}",
+        "[A-Z][0-9]{11,12}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "IN",
+      "name": "Indiana",
+      "baseline_pattern": "[0-9]{10}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{10}",
+            "transcription": "d{10}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{9}",
+            "transcription": "ad{9}"
+          },
+          {
+            "pattern": "[0-9]{9,10}",
+            "transcription": "d{9,10}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{10}",
+        "[A-Z][0-9]{9}",
+        "[0-9]{9,10}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "IA",
+      "name": "Iowa",
+      "baseline_pattern": "[0-9]{3}[A-Z]{2}[0-9]{4}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{3}[A-Z]{2}[0-9]{4}",
+            "transcription": "d{3}a{2}d{4}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          },
+          {
+            "pattern": "[0-9]{3}[A-Z]{2}[0-9]{4}",
+            "transcription": "d{3}a{2}d{4}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{3}[A-Z]{2}[0-9]{4}",
+        "[0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "KS",
+      "name": "Kansas",
+      "baseline_pattern": "K[0-9]{8}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "K[0-9]{8}",
+            "transcription": "Kd{8}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9][A-Z][0-9][A-Z]",
+            "transcription": "adada"
+          },
+          {
+            "pattern": "[A-Z][0-9]{8}",
+            "transcription": "ad{8}"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "K[0-9]{8}",
+        "[A-Z][0-9][A-Z][0-9][A-Z]",
+        "[A-Z][0-9]{8}",
+        "[0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "KY",
+      "name": "Kentucky",
+      "baseline_pattern": "[A-Z][0-9]{8}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{8}",
+            "transcription": "ad{8}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{8}",
+            "transcription": "ad{8}"
+          },
+          {
+            "pattern": "[A-Z][0-9]{9}",
+            "transcription": "ad{9}"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{8}",
+        "[A-Z][0-9]{9}",
+        "[0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "LA",
+      "name": "Louisiana",
+      "baseline_pattern": "[0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{1,9}",
+            "transcription": "d{1,9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{9}",
+        "[0-9]{1,9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "ME",
+      "name": "Maine",
+      "baseline_pattern": "[0-9]{7}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{7}",
+            "transcription": "d{7}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{7}",
+            "transcription": "d{7}"
+          },
+          {
+            "pattern": "[0-9]{7}[A-Z]",
+            "transcription": "d{7}a"
+          },
+          {
+            "pattern": "[0-9]{8}",
+            "transcription": "d{8}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{7}",
+        "[0-9]{7}[A-Z]",
+        "[0-9]{8}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "MD",
+      "name": "Maryland",
+      "baseline_pattern": "MD[0-9]{11}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{12}",
+            "transcription": "ad{12}"
+          },
+          {
+            "pattern": "MD[0-9]{11}",
+            "transcription": "MDd{11}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{12}",
+            "transcription": "ad{12}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{12}",
+        "MD[0-9]{11}"
+      ],
+      "verification_status": "verified_external",
+      "source_urls": [
+        "https://egov.maryland.gov/mva/idvr/support/userguide"
+      ],
+      "notes": "Maryland MVA query guide supports MD plus11digits or letter plus12digits. MD-prefixed baseline chosen; no issuance/checksum claim."
+    },
+    {
+      "jurisdiction": "MA",
+      "name": "Massachusetts",
+      "baseline_pattern": "S[0-9]{8}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "S[0-9]{8}",
+            "transcription": "Sd{8}"
+          },
+          {
+            "pattern": "SA[0-9]{7}",
+            "transcription": "SAd{7}"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{8}",
+            "transcription": "ad{8}"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "S[0-9]{8}",
+        "SA[0-9]{7}",
+        "[0-9]{9}",
+        "[A-Z][0-9]{8}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "MI",
+      "name": "Michigan",
+      "baseline_pattern": "[A-Z][0-9]{12}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{12}",
+            "transcription": "ad{12}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{10}",
+            "transcription": "ad{10}"
+          },
+          {
+            "pattern": "[A-Z][0-9]{12}",
+            "transcription": "ad{12}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{12}",
+        "[A-Z][0-9]{10}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "MN",
+      "name": "Minnesota",
+      "baseline_pattern": "[A-Z][0-9]{12}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{12}",
+            "transcription": "ad{12}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{12}",
+            "transcription": "ad{12}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{12}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "MS",
+      "name": "Mississippi",
+      "baseline_pattern": "[0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "MO",
+      "name": "Missouri",
+      "baseline_pattern": "[A-Z][0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{9}",
+            "transcription": "ad{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{3}[A-Z][0-9]{6}",
+            "transcription": "d{3}ad{6}"
+          },
+          {
+            "pattern": "[A-Z][0-9]{5,9}",
+            "transcription": "ad{5,9}"
+          },
+          {
+            "pattern": "[A-Z][0-9]{6}R",
+            "transcription": "ad{6}R"
+          },
+          {
+            "pattern": "[0-9]{8}[A-Z]{2}",
+            "transcription": "d{8}a{2}"
+          },
+          {
+            "pattern": "[0-9]{9}[A-Z]",
+            "transcription": "d{9}a"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{9}",
+        "[0-9]{3}[A-Z][0-9]{6}",
+        "[A-Z][0-9]{5,9}",
+        "[A-Z][0-9]{6}R",
+        "[0-9]{8}[A-Z]{2}",
+        "[0-9]{9}[A-Z]",
+        "[0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "MT",
+      "name": "Montana",
+      "baseline_pattern": "[0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": null,
+            "transcription": "UNSPECIFIED_13_CHARACTERS"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z]{3}[0-9]{10}",
+            "transcription": "a{3}d{10}"
+          },
+          {
+            "pattern": "[A-Z][0-9]{8}",
+            "transcription": "ad{8}"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          },
+          {
+            "pattern": "[0-9]{13,14}",
+            "transcription": "d{13,14}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{9}",
+        "[A-Z]{3}[0-9]{10}",
+        "[A-Z][0-9]{8}",
+        "[0-9]{13,14}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "NE",
+      "name": "Nebraska",
+      "baseline_pattern": "[A-Z][0-9]{8}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{8}",
+            "transcription": "ad{8}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{6,8}",
+            "transcription": "ad{6,8}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{8}",
+        "[A-Z][0-9]{6,8}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "NV",
+      "name": "Nevada",
+      "baseline_pattern": "[0-9]{12}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          },
+          {
+            "pattern": "[0-9]{10}",
+            "transcription": "d{10}"
+          },
+          {
+            "pattern": "[0-9]{12}",
+            "transcription": "d{12}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{9,10}",
+            "transcription": "d{9,10}"
+          },
+          {
+            "pattern": "[0-9]{12}",
+            "transcription": "d{12}"
+          },
+          {
+            "pattern": "X[0-9]{8}",
+            "transcription": "Xd{8}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{9}",
+        "[0-9]{10}",
+        "[0-9]{12}",
+        "[0-9]{9,10}",
+        "X[0-9]{8}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "NH",
+      "name": "New Hampshire",
+      "baseline_pattern": "[0-9]{2}[A-Z]{3}[0-9]{5}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "NHL[0-9]{8}",
+            "transcription": "NHLd{8}"
+          },
+          {
+            "pattern": "[0-9]{2}[A-Z]{3}[0-9]{5}",
+            "transcription": "d{2}a{3}d{5}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{2}[A-Z]{3}[0-9]{5}",
+            "transcription": "d{2}a{3}d{5}"
+          }
+        ]
+      },
+      "alternatives": [
+        "NHL[0-9]{8}",
+        "[0-9]{2}[A-Z]{3}[0-9]{5}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "NJ",
+      "name": "New Jersey",
+      "baseline_pattern": "[A-Z][0-9]{14}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{14}",
+            "transcription": "ad{14}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{14}",
+            "transcription": "ad{14}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{14}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "NM",
+      "name": "New Mexico",
+      "baseline_pattern": "[0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{8,9}",
+            "transcription": "d{8,9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{9}",
+        "[0-9]{8,9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "NY",
+      "name": "New York",
+      "baseline_pattern": "[0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{7}",
+            "transcription": "ad{7}"
+          },
+          {
+            "pattern": "[A-Z][0-9]{18}",
+            "transcription": "ad{18}"
+          },
+          {
+            "pattern": "[0-9]{8,9}",
+            "transcription": "d{8,9}"
+          },
+          {
+            "pattern": "[0-9]{16}",
+            "transcription": "d{16}"
+          },
+          {
+            "pattern": "[A-Z]{8}",
+            "transcription": "a{8}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{9}",
+        "[A-Z][0-9]{7}",
+        "[A-Z][0-9]{18}",
+        "[0-9]{8,9}",
+        "[0-9]{16}",
+        "[A-Z]{8}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "NC",
+      "name": "North Carolina",
+      "baseline_pattern": "[0-9]{12}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{12}",
+            "transcription": "d{12}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{1,12}",
+            "transcription": "d{1,12}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{12}",
+        "[0-9]{1,12}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "ND",
+      "name": "North Dakota",
+      "baseline_pattern": "[A-Z]{3}[0-9]{6}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z]{3}[0-9]{6}",
+            "transcription": "a{3}d{6}"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z]{3}[0-9]{6}",
+            "transcription": "a{3}d{6}"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z]{3}[0-9]{6}",
+        "[0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "OH",
+      "name": "Ohio",
+      "baseline_pattern": "[A-Z]{2}[0-9]{6}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z]{2}[0-9]{6}",
+            "transcription": "a{2}d{6}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{4,8}",
+            "transcription": "ad{4,8}"
+          },
+          {
+            "pattern": "[A-Z]{2}[0-9]{3,7}",
+            "transcription": "a{2}d{3,7}"
+          },
+          {
+            "pattern": "[0-9]{8}",
+            "transcription": "d{8}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z]{2}[0-9]{6}",
+        "[A-Z][0-9]{4,8}",
+        "[A-Z]{2}[0-9]{3,7}",
+        "[0-9]{8}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "OK",
+      "name": "Oklahoma",
+      "baseline_pattern": "[A-Z][0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{9}",
+            "transcription": "ad{9}"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{9}",
+            "transcription": "ad{9}"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{9}",
+        "[0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "OR",
+      "name": "Oregon",
+      "baseline_pattern": null,
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{6,7}",
+            "transcription": "ad{6,7}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{1,9}",
+            "transcription": "d{1,9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{6,7}",
+        "[0-9]{1,9}"
+      ],
+      "verification_status": "pending_verification",
+      "source_urls": [],
+      "notes": "Sources have disjoint numeric versus letter-prefixed formats. Hold generation until official evidence resolves the baseline."
+    },
+    {
+      "jurisdiction": "PA",
+      "name": "Pennsylvania",
+      "baseline_pattern": "[0-9]{8}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{8}",
+            "transcription": "d{8}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{8}",
+            "transcription": "d{8}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{8}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "RI",
+      "name": "Rhode Island",
+      "baseline_pattern": "[0-9]{7}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{7}",
+            "transcription": "d{7}"
+          },
+          {
+            "pattern": "[0-9]{8}",
+            "transcription": "d{8}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{7}",
+            "transcription": "d{7}"
+          },
+          {
+            "pattern": "[A-Z][0-9]{6}",
+            "transcription": "ad{6}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{7}",
+        "[0-9]{8}",
+        "[A-Z][0-9]{6}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "SC",
+      "name": "South Carolina",
+      "baseline_pattern": "[0-9]{11}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{6,11}",
+            "transcription": "d{6,11}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{5,11}",
+            "transcription": "d{5,11}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{6,11}",
+        "[0-9]{5,11}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "SD",
+      "name": "South Dakota",
+      "baseline_pattern": "[0-9]{8}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{8}",
+            "transcription": "d{8}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{6,10}",
+            "transcription": "d{6,10}"
+          },
+          {
+            "pattern": "[0-9]{12}",
+            "transcription": "d{12}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{8}",
+        "[0-9]{6,10}",
+        "[0-9]{12}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "TN",
+      "name": "Tennessee",
+      "baseline_pattern": "[0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{7,9}",
+            "transcription": "d{7,9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{9}",
+        "[0-9]{7,9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "TX",
+      "name": "Texas",
+      "baseline_pattern": "[0-9]{8}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{8}",
+            "transcription": "d{8}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{7,8}",
+            "transcription": "d{7,8}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{8}",
+        "[0-9]{7,8}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "UT",
+      "name": "Utah",
+      "baseline_pattern": "[0-9]{10}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{7,10}",
+            "transcription": "d{7,10}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{4,10}",
+            "transcription": "d{4,10}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{7,10}",
+        "[0-9]{4,10}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "VT",
+      "name": "Vermont",
+      "baseline_pattern": "[0-9]{8}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{8}",
+            "transcription": "d{8}"
+          },
+          {
+            "pattern": "[0-9]{7}A",
+            "transcription": "d{7}A"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{8}",
+            "transcription": "d{8}"
+          },
+          {
+            "pattern": "[0-9]{7}A",
+            "transcription": "d{7}A"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{8}",
+        "[0-9]{7}A"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "VA",
+      "name": "Virginia",
+      "baseline_pattern": "[A-Z][0-9]{8}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{8}",
+            "transcription": "ad{8}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{8,11}",
+            "transcription": "ad{8,11}"
+          },
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{8}",
+        "[A-Z][0-9]{8,11}",
+        "[0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "WA",
+      "name": "Washington",
+      "baseline_pattern": "WDL[A-Z0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "WDL[A-Z0-9]{9}",
+            "transcription": "WDLx{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": null,
+            "transcription": "a{1,7} THEN ALPHANUMERIC TO TOTAL_12"
+          }
+        ]
+      },
+      "alternatives": [
+        "WDL[A-Z0-9]{9}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "StarPoint WDL prefix plus9characters; alphanumeric remainder is an explicit study interpretation also compatible with NTSI total12 shape. Await official character exclusions."
+    },
+    {
+      "jurisdiction": "WV",
+      "name": "West Virginia",
+      "baseline_pattern": null,
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{7}[A-Z]{1,2}[0-9]{5,6}",
+            "transcription": "d{7}a{1,2}d{5,6}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{7}",
+            "transcription": "d{7}"
+          },
+          {
+            "pattern": "[A-Z]{1,2}[0-9]{5,6}",
+            "transcription": "a{1,2}d{5,6}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{7}[A-Z]{1,2}[0-9]{5,6}",
+        "[0-9]{7}",
+        "[A-Z]{1,2}[0-9]{5,6}"
+      ],
+      "verification_status": "pending_verification",
+      "source_urls": [],
+      "notes": "StarPoint literally concatenates 7 digits + letters + digits. NTSI lists separate numeric or letter-prefixed alternatives. Hold this discrepancy for official evidence."
+    },
+    {
+      "jurisdiction": "WI",
+      "name": "Wisconsin",
+      "baseline_pattern": "[A-Z][0-9]{13}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[A-Z][0-9]{13}",
+            "transcription": "ad{13}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[A-Z][0-9]{13}",
+            "transcription": "ad{13}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[A-Z][0-9]{13}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "WY",
+      "name": "Wyoming",
+      "baseline_pattern": "[0-9]{9}",
+      "source_attributed_alternatives": {
+        "starpoint": [
+          {
+            "pattern": "[0-9]{9}",
+            "transcription": "d{9}"
+          }
+        ],
+        "ntsi": [
+          {
+            "pattern": "[0-9]{9,10}",
+            "transcription": "d{9,10}"
+          }
+        ]
+      },
+      "alternatives": [
+        "[0-9]{9}",
+        "[0-9]{9,10}"
+      ],
+      "verification_status": "synthetic_design",
+      "source_urls": [],
+      "notes": "Selected single-format synthetic study baseline; secondary tables establish shape examples only, not issuance or personal encoding. Where possible the selection is within both sources."
+    },
+    {
+      "jurisdiction": "US-PASSPORT",
+      "name": "United States passport book",
+      "baseline_pattern": "[A-Z][0-9]{8}",
+      "alternatives": [
+        "[A-Z][0-9]{8}"
+      ],
+      "verification_status": "verified_external",
+      "source_urls": [
+        "https://travel.state.gov/en/passports/apply/help/security-design.html"
+      ],
+      "notes": "State Department confirms next-generation book number is a letter followed by8numbers. Uppercase chosen for canonical study. Ten-year baseline passports issued at age18+ under the study adult-only convention."
+    }
+  ],
+  "generation_policy": {
+    "baseline": "Generate only non-null baseline_pattern; preserve per-source alternatives. Most are secondary-source study choices, not verified DMV algorithms.",
+    "pattern_notation": "ASCII regex; fullmatch; shorthand transcriptions a=letter,d=digit,x=alphanumeric; literal capitals preserved."
+  }
+}

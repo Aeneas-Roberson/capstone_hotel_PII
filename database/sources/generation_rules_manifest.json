@@ -1,0 +1,457 @@
+[
+  {
+    "field_name": "social_security_number",
+    "jurisdiction": "US",
+    "rule_id": "a6560014-a7bc-5f37-9385-74b8bcb78065",
+    "version": "research-a0bd980598babc4a11a1f82d90e8e7d63bde1c04e415a661f8f8f0abb6040aeb",
+    "verification_status": "verified_external"
+  },
+  {
+    "field_name": "full_phone_number",
+    "jurisdiction": "US/NANP",
+    "rule_id": "aa0578b1-a193-564f-aede-d26d9a0d4ce3",
+    "version": "research-d626b3f2b02f4888e141c9c75bc57972918967d5e636d074c0d0e2c5c943a04c",
+    "verification_status": "pending_verification"
+  },
+  {
+    "field_name": "bank_account_number",
+    "jurisdiction": "US/ACH",
+    "rule_id": "5bc8863d-3799-509a-ba27-80fa7cdf8990",
+    "version": "research-7d016a4caa9fb90f36f06b3cdb682ee314d8b5c839a87c0e9f4e289e75437777",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "credit_card_number",
+    "jurisdiction": "international payment brands; pilot US documents",
+    "rule_id": "3433a774-2ec7-57d1-a222-58e3b02ac168",
+    "version": "research-25baf247a2106af5e7559f2f135a2aa03de64acda876986acd76c3b3aed309f1",
+    "verification_status": "verified_external"
+  },
+  {
+    "field_name": "credit_card_type",
+    "jurisdiction": "payment brands",
+    "rule_id": "e5f803d9-99cd-549d-acdc-01e8cdf267d0",
+    "version": "research-fd2ed131a54c96b65557a6d5381d0ec2a424514fda343d2508f09819c51737b8",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "credit_card_exp_month",
+    "jurisdiction": "payment cards",
+    "rule_id": "c97628ed-e4a6-5c13-a404-cbe9dba8ac7e",
+    "version": "research-e05df1ecc5f197415e8cb8e257c209978ef5ba8d8181bfbeedc87e0b6f8193df",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "credit_card_exp_year",
+    "jurisdiction": "payment cards",
+    "rule_id": "0c93abb7-fa56-5008-9f76-fa972266e344",
+    "version": "research-d777fe708296d24da0ba8d9648ee59087fb1181aab7708dba18ffdd3db6e1fa7",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "credit_card_cvv",
+    "jurisdiction": "payment brands",
+    "rule_id": "2d02b4c2-9a6e-594f-8dea-29d6fa0ea059",
+    "version": "research-df89a7ca6a5b163410d2481d9ae16232b90b614a6297e9464fa65a7d6be3875e",
+    "verification_status": "verified_external"
+  },
+  {
+    "field_name": "medical_record_number",
+    "jurisdiction": "US healthcare; provider assigning authority",
+    "rule_id": "22be4607-19c9-57a0-a811-73ac08e7961f",
+    "version": "research-5a6bb478d9d996b9c98e1f7908716e10e8367d75c90797dc8e2ed9736d1137c9",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "health_insurance_member_id",
+    "jurisdiction": "US health insurance; plan/issuer",
+    "rule_id": "42bef132-6174-5179-a613-c2f657e6caa5",
+    "version": "research-a1426232a0b41a4cf0d967ea49ed45858964f9b61e8ac0de1d7cb2be334b50b5",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "bank_id",
+    "jurisdiction": "local synthetic reference",
+    "rule_id": "c4712b3b-0d6b-50fb-8f46-1e9f335c3578",
+    "version": "research-f2e693038e434c68816015131c58f7c01df2380b993443f22472f1d57bcfaba1",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "medical_provider_id",
+    "jurisdiction": "local synthetic reference",
+    "rule_id": "93a12b9a-fbd9-5f25-993a-d5ecb3d8dd2d",
+    "version": "research-e1a1bd39c703ce85329cad29d53941519a7602e8e5d21ac824a1c65182c9a32d",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "health_insurance_company_id",
+    "jurisdiction": "local synthetic reference",
+    "rule_id": "2c45a6b2-2851-56ba-a4c9-f3ecd80693dc",
+    "version": "research-b9efbd58056816421d5c86a682467e4ce12f290ca1d2cbdbfac8bd152fab329f",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "username",
+    "jurisdiction": "synthetic application convention",
+    "rule_id": "9ebb7f62-b4d9-590e-97dd-39080b9b0596",
+    "version": "research-ef0edbe1884e0f6e672164e03d2858c47cd69c27077da403333beaf018c9992c",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "ip_address",
+    "jurisdiction": "IPv4 / IANA special-purpose registries",
+    "rule_id": "704d5b99-3e95-5721-af84-e8cc77887b35",
+    "version": "research-fbe0e7c79da8e9e7d2ebd0a37f46b6e911f9a29d40d32a4e59ee49717a32c33c",
+    "verification_status": "verified_external"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "AL",
+    "rule_id": "ead1d444-90f5-5b01-828a-536b1177fb1e",
+    "version": "research-c2da2c5cba190fc89cce42f85959cd1ebb5ac0498f19c12f1d8f4d5dece8fae9",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "AK",
+    "rule_id": "53493713-a23b-54da-a90b-30222f42fe81",
+    "version": "research-ac0afea949ebbc4c9be14bef550ca856ebf71ba16f45d479d8c38bc6d1236875",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "AZ",
+    "rule_id": "39a74642-4a73-5671-865d-f5bcce0c99b4",
+    "version": "research-af7791d89bf4f20dccf38a4977b1b63a7ef3411d324427ffb4c5b7514b5925cd",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "AR",
+    "rule_id": "b513fac4-86ed-5550-a470-70e4bb04da5b",
+    "version": "research-b83848d3acb874b99ce932f5dfd40216a8aad6ad50321ad9a8a19819c0034f32",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "CA",
+    "rule_id": "1f6fd04d-f3e1-54a0-995e-d896928059a7",
+    "version": "research-16a16a1174b1086f73bbd57f67e1fe9c9902cb9cc63926f45789a23b827cba75",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "CO",
+    "rule_id": "46bcb8c7-7104-5ee7-a547-f78af49ad2ad",
+    "version": "research-32927cf349c9b44666031911aa41c696ac8bd1a1caffbadb9e670fd5af2e2e2c",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "CT",
+    "rule_id": "a91a27d4-e99e-5777-bd6d-c2c3bc086009",
+    "version": "research-06ade7be7898e1c8791f9099d81b153ce62f3c190ef0cc3e0529c9d7f90e03a0",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "DE",
+    "rule_id": "f4fd011a-0b0b-5594-8e83-799972afcc8d",
+    "version": "research-72c8e274525573694343e5278e80c6d7abacbe339108dbce9f6b2fc71efc19d5",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "DC",
+    "rule_id": "c3033145-87ca-5338-bf44-51a8a9841861",
+    "version": "research-48939ac0feb5bbe5dfb9267ce1e99b60a4ffa97614843b85d31b0f92cb286403",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "FL",
+    "rule_id": "4fe5613d-8b05-59e8-b37b-691ca5af6938",
+    "version": "research-78adb1afcba2261893c41ab7bbfabb8853d76d6af3fa258b897f6fb8dad06673",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "GA",
+    "rule_id": "714ff8bc-3028-5eb9-88b5-6aa066dc3274",
+    "version": "research-fee279abcd30970a21d471bd353b6f726e12795d2781d0d394d09b5ae7c8346c",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "HI",
+    "rule_id": "0dac9ddd-3b5e-5aad-9902-7bf2f3a05226",
+    "version": "research-8a7b79a1afc6c18e9992d785e205d04858532a627eb037320dc1220c2c32db94",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "ID",
+    "rule_id": "6def24fe-014c-5b4d-a93b-c4b0ee9fab5b",
+    "version": "research-2e905d15313ce2feec47b5fe2c89bcc0b64319991068c631c103aa63c0b1401c",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "IL",
+    "rule_id": "f0f5bd85-c3e2-5eed-acc9-e31c8b3ffc1c",
+    "version": "research-530cdd3be05e46b574d83a5ca0dec26f420270dcdeccb47e29f34d9f3ae9986d",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "IN",
+    "rule_id": "acb36afa-7616-55ae-8439-2c7b2e01aec1",
+    "version": "research-1eb6c15e69b6d30dac39f4498da8f0dfa17099dfeaea9d843d84e8f6ca6dcc2a",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "IA",
+    "rule_id": "ed8979fe-783a-51c8-afc2-9ae64a2d9340",
+    "version": "research-d66d9731fb95829bf423771e08ec3d85ad15fd768782b58803623ee10ce320b8",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "KS",
+    "rule_id": "27d286a9-85eb-52be-9675-7a2effa87102",
+    "version": "research-640b39a5687cc7422e6f765eab84b4e37438508cebd33ac0e7d58d5eae9bbdab",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "KY",
+    "rule_id": "92cbda6d-39af-571d-8dce-886f3f857586",
+    "version": "research-341b34715e14353b4237398b93876921b0acc15159c29f5bd2287aafc314270f",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "LA",
+    "rule_id": "d835a6a0-cc52-52ad-807f-131a6fb19f1a",
+    "version": "research-39610d536638f53971eac0e801fe71a38aafbbd7a1b19d5e573743b544c32ce4",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "ME",
+    "rule_id": "d57db850-164c-56a2-a5f9-73d1002e1281",
+    "version": "research-9138529ff2e3b2ac2400682f4803e6d118d312b399cc3b1dba842dbce4ed0b66",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "MD",
+    "rule_id": "43c773d8-73e7-50e1-81a3-7d83f8bdf4a7",
+    "version": "research-24d0e4202990ed5d00f911da0506fd50b2df695f4569ba028ed7d802c642280c",
+    "verification_status": "verified_external"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "MA",
+    "rule_id": "142c7d6a-b5b0-581c-b4f5-0bd9ea4abc77",
+    "version": "research-b99b8cd0a44972536600b9508b160c2da70ba838fb8af420e774a1f9ce8bb016",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "MI",
+    "rule_id": "397ad60f-78e9-5101-acac-551bdf08e288",
+    "version": "research-f5fb29413b5cf398eade330d7cf04aeec13cc5cd76c17bc3bf6cf463d32eed70",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "MN",
+    "rule_id": "d1a44a08-bec1-5eef-9eb6-eb83f0ca52e1",
+    "version": "research-89a60638e99bed0eada8d1f9b7213887180b650bec19dfbb7f4ba636ebdc4a9a",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "MS",
+    "rule_id": "f8b31f76-61d7-54e5-bbfc-b5aefa7845ad",
+    "version": "research-c3b6464752564514797a5175a7afe69ba71fa2360aed7039ecc264240d3e663f",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "MO",
+    "rule_id": "1ceb8f70-8b40-54be-8bbb-070d6a85d051",
+    "version": "research-400e54ae56f87785718b7d9c2aa31e1afbba14d655190a71b17644cbc3e4bd88",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "MT",
+    "rule_id": "fe034388-94e4-5815-9576-7e1f0014b9eb",
+    "version": "research-6750a4208b2002facf5804cd05d521f6e7e8ed0b2e9640e71dcaa774569037df",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "NE",
+    "rule_id": "08067ebe-b33d-52f1-960d-080815e5ccaf",
+    "version": "research-8a6493d5ba80faf540d7efe2d40ecea39e154fb63848e90a4a06a2208357bd0e",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "NV",
+    "rule_id": "93417942-fb97-5175-b10f-b006ed460949",
+    "version": "research-3ffba75669de507e94463a718d8f4ff2eb7f4b455c18d77845d20206a13b951e",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "NH",
+    "rule_id": "5824c0f8-aa68-534e-b4e7-0e65898bc884",
+    "version": "research-6a4a99148bccfef42189ab92dd59be63b09e0665edcce66d8b627c167c546d99",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "NJ",
+    "rule_id": "4c844dc5-6c68-5441-829c-8a7c8d5affaa",
+    "version": "research-aeee0d95eb7e820064a137d8620c4d19e2b21585da857cf6cf85ba3ec7301971",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "NM",
+    "rule_id": "1b11f613-d2b7-589c-8704-8f2f3841e409",
+    "version": "research-8f4ad0ff8e7c499018821c58466a470ca0c0ddc5807d45006b9a8ed09ddb282f",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "NY",
+    "rule_id": "761d1e76-fa5e-5e25-b320-20569ab783d2",
+    "version": "research-77a3f0b93954cc80ca2ae5ad2f8ac086ef8518e45a5f04bffee54e84367801d2",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "NC",
+    "rule_id": "5c9b1dc2-e9d6-5052-a418-3ed9967774b3",
+    "version": "research-a4bcfc5377fe1b09edbe28e687a2fac0315bc978f142ab1e64b11cb230142ee8",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "ND",
+    "rule_id": "c847a499-d6a5-5ca7-a955-e8e4f7e69d21",
+    "version": "research-45835b5e53e1353c1d42cfd5ba72833797b761023f7641053a2f274b09d5cb6d",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "OH",
+    "rule_id": "e8b7d522-db25-5e17-92bd-e507a586d5fe",
+    "version": "research-5399040ceb3bdb590090bde169a4fe0e75c0546b21dcda6e4fe604b754840c8c",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "OK",
+    "rule_id": "5dc5c186-42f9-5b00-9e97-679a37364f38",
+    "version": "research-fe6be89e724ffee45ca7d1d549cdc07a9757c7d3fbf2601248f29320c779dfae",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "PA",
+    "rule_id": "9671fb3a-7b4b-5ce9-a8db-d1415f034364",
+    "version": "research-7017dcac8877a1d4590be746bcbb338187b8905a5f9e4c9553816b17c7b7a68a",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "RI",
+    "rule_id": "1a112b41-a4a0-5589-a18a-5fae85cea3a9",
+    "version": "research-a04c7aae31798c531c65f2c0080f812762dc680e33a8e463bc36d0dc64ac2538",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "SC",
+    "rule_id": "fce5f45f-e494-5fd9-8c70-341d93d8440f",
+    "version": "research-bd2c924b3cbfb13bb30cefb51a06cd47828d6ad13e95e296a0d93b9f8a0e39a3",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "SD",
+    "rule_id": "fc33be54-fdf8-54f3-8018-cde21ad85e6b",
+    "version": "research-9981f2162ccfd3d1a67912aa83a0615e1014334032eb763fc803239829e670a5",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "TN",
+    "rule_id": "5f115932-614a-502c-8812-a47079e4b67b",
+    "version": "research-48c201838f428aa0f01f7ad0e255f31386a3045151cd597347130f003bafe2ab",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "TX",
+    "rule_id": "11c45912-57ac-5a8a-aedb-a58b485b314b",
+    "version": "research-3c6f21b6bef98bd47042af43d5cc9e1292983ba2586451aa20ba5598240e165d",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "UT",
+    "rule_id": "d6b66428-e4e4-56fd-b5b3-a553d3b605a8",
+    "version": "research-89ea1ac1045a47dca3553256bf9526c529474abe5f1d687d423549a0beb24dea",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "VT",
+    "rule_id": "67256576-6237-5c58-9c17-438f64f22b68",
+    "version": "research-541c623046c64542878fd2081e0f5b6e665c7c5d1db99ea4786621d74214817c",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "VA",
+    "rule_id": "2175fc44-113c-5655-8e64-d07a723e7d0d",
+    "version": "research-016ab5e2b47a41cbe91fa496117a57c48477530659ed4465b111508cb70573ca",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "WA",
+    "rule_id": "25554c20-57b7-5f88-9fe9-3bdc7239a943",
+    "version": "research-398afc562c342abf19c2e82e884fb25299482e68b794933bd7ca6ac222a633d6",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "WI",
+    "rule_id": "0498905e-3346-5c8c-8880-354298d4141f",
+    "version": "research-c5a0566a8761e64d991b26ea3ced9fb2548b0f73c852e9efe8d2583ef604c0c4",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "dl_number",
+    "jurisdiction": "WY",
+    "rule_id": "73f51f28-bb27-59d9-a5b6-5a00dc5e1417",
+    "version": "research-fc329c9623cd7463f6d629941ee98f438bdca1421ecca57b7905f13429fd1dba",
+    "verification_status": "synthetic_design"
+  },
+  {
+    "field_name": "passport_number",
+    "jurisdiction": "US",
+    "rule_id": "69654a2e-4e80-5ac9-86de-0fa0270e03b7",
+    "version": "research-1e5d8e1cd4b55e6f0ec4532fd86ef5aeaa5f7b97540df14a60f0409c9ce6f4c8",
+    "verification_status": "verified_external"
+  }
+]

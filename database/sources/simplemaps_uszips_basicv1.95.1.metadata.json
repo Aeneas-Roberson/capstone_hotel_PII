@@ -1,0 +1,13 @@
+{
+  "source_file": "simplemaps_uszips_basicv1.95.1.zip",
+  "source_version": "simplemaps_uszips_basicv1.95.1",
+  "archive_sha256": "0308eceacccb80586a9cc454f864f42940ae1e0c02f27fdb3e0282f9d7fab2e2",
+  "source_rows": 33782,
+  "imported_rows": 32612,
+  "mapping": {
+    "zip": "zip_code",
+    "city": "city",
+    "state_id": "state_code"
+  },
+  "notes": "User-supplied SimpleMaps lookup. Other source columns and license retained in original archive. Not independently certified against USPS."
+}

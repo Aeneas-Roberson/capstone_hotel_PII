@@ -1,0 +1,230 @@
+[
+  {
+    "field_name": "social_security_number",
+    "jurisdiction": "US",
+    "parameters": {
+      "length": 9,
+      "alphabet": "ASCII digits",
+      "groups": [
+        3,
+        2,
+        4
+      ],
+      "reject_area_numbers": [
+        "000",
+        "666",
+        "900-999"
+      ],
+      "reject_group": "00",
+      "reject_serial": "0000",
+      "generation": "sample digits uniformly subject to the exclusions; store digits only"
+    },
+    "source_url": "https://www.ssa.gov/employer/randomizationfaqs.html",
+    "verification_status": "verified_external",
+    "notes": "SSA says randomization removed geographic meaning from the first three digits and excludes the listed area/group/serial values. A shape-valid SSN is not evidence of assignment to a real person."
+  },
+  {
+    "field_name": "full_phone_number",
+    "jurisdiction": "US/NANP",
+    "parameters": {
+      "canonical_length": 10,
+      "pattern": "NXX-NXX-XXXX represented as 10 digits",
+      "area_code": "Imported PDF state/territory label only; precise ZIP coverage remains pending.",
+      "subscriber_test_range": "555-0100 through 555-0199",
+      "generation": "for reserved-test rows, combine an eligible area code with a subscriber in 0100-0199; for format-valid synthetic rows, use a documented non-reserved subscriber convention and do not claim it is unassigned"
+    },
+    "source_url": "https://nanpa.com/numbering/555-line-numbers",
+    "verification_status": "pending_verification",
+    "notes": "NANPA identifies 555-0100\u20130199 as fictitious, non-working numbers reserved for entertainment/advertising. The area-code-to-location mapping is a locally imported study convention and needs exact source/version coverage review; do not treat a state match alone as official current eligibility."
+  },
+  {
+    "field_name": "bank_account_number",
+    "jurisdiction": "US/ACH",
+    "parameters": {
+      "length": "8-17 digits",
+      "alphabet": "ASCII digits; preserve leading zeros",
+      "routing_number": "not stored in truth.people; bank_id is an internal issuer key",
+      "generation": "choose length uniformly from 8..17 or use a recorded length distribution; generate digits with no checksum unless an issuer rule explicitly adds one; enforce uniqueness within the fictional issuer and batch"
+    },
+    "source_url": "https://www.nacha.org/content/ready-sign-direct-deposit-your-employer",
+    "verification_status": "synthetic_design",
+    "notes": "Nacha describes US account numbers as 8\u201317 digits and distinguishes them from the nine-digit routing number. The selected 8\u201317 digit generation rule and lack of checksum are study conventions; there is no single public account-number checksum or universal bank format."
+  },
+  {
+    "field_name": "credit_card_number",
+    "jurisdiction": "international payment brands; pilot US documents",
+    "parameters": {
+      "alphabet": "ASCII digits only in canonical truth",
+      "visa": {
+        "length": 16,
+        "prefix": "4",
+        "checksum": "Luhn"
+      },
+      "mastercard": {
+        "length": 16,
+        "prefix": "51-55 or 2221-2720",
+        "checksum": "Luhn"
+      },
+      "amex": {
+        "length": 15,
+        "prefix": "34 or 37",
+        "checksum": "Luhn"
+      },
+      "discover": {
+        "length": 16,
+        "prefix": "6011, 644-649, or 65",
+        "checksum": "Luhn"
+      },
+      "generation": "use a documented test PAN set for the pilot, or generate brand-prefix digits and solve the final Luhn check digit; never run payment authorization"
+    },
+    "source_url": "https://design.visa.com/patterns/card-input/",
+    "verification_status": "verified_external",
+    "notes": "Visa's current card-input guidance directly lists the network lengths and IIN ranges recorded here. Stripe publishes separate test PANs and expiry/CVC inputs at https://docs.stripe.com/testing; those test values are recognizable and detector impact must be measured rather than assumed. Never run payment authorization."
+  },
+  {
+    "field_name": "credit_card_type",
+    "jurisdiction": "payment brands",
+    "parameters": {
+      "allowed_values": [
+        "visa",
+        "mastercard",
+        "amex",
+        "discover"
+      ],
+      "selection": "balanced brand strata in pilot and evaluation; number prefix and length must agree with the selected brand"
+    },
+    "source_url": null,
+    "verification_status": "synthetic_design",
+    "notes": "The four-value vocabulary and balanced sampling are study choices. Visa's card-input page can support network recognition, but it does not establish this experiment's brand sampling design. Do not infer issuer identity from a prefix alone."
+  },
+  {
+    "field_name": "credit_card_exp_month",
+    "jurisdiction": "payment cards",
+    "parameters": {
+      "range": "1-12",
+      "canonical": "SMALLINT; render as two digits when using MM/YY",
+      "generation": "choose a month 1-48 months after the batch reference date"
+    },
+    "source_url": "https://docs.stripe.com/testing",
+    "verification_status": "synthetic_design",
+    "notes": "The stored month range is an application invariant; card-network test documentation supports using future expiry inputs but does not define this study's sampling window."
+  },
+  {
+    "field_name": "credit_card_exp_year",
+    "jurisdiction": "payment cards",
+    "parameters": {
+      "canonical": "four-digit year",
+      "generation": "derive with credit_card_exp_month from a future month 1-48 months after reference_date"
+    },
+    "source_url": "https://design.visa.com/patterns/card-input/",
+    "verification_status": "synthetic_design",
+    "notes": "Store the full year and render only the format required by a document template. Do not invent a day."
+  },
+  {
+    "field_name": "credit_card_cvv",
+    "jurisdiction": "payment brands",
+    "parameters": {
+      "visa_mastercard_discover": "3 ASCII digits",
+      "amex": "4 ASCII digits",
+      "generation": "uniform digits with zero padding; pair length with credit_card_type"
+    },
+    "source_url": "https://design.visa.com/patterns/card-input/",
+    "verification_status": "verified_external",
+    "notes": "Visa's design guidance says most security codes are three digits and American Express uses four. CVV is synthetic test data; do not submit it to a payment service."
+  },
+  {
+    "field_name": "medical_record_number",
+    "jurisdiction": "US healthcare; provider assigning authority",
+    "parameters": {
+      "format": "provider-specific synthetic",
+      "recommended_pattern": "MRN[A-Z0-9]{8}",
+      "uniqueness": "unique within medical_provider_id and generation batch",
+      "generation": "generate from the deterministic batch PRNG and record issuer rule/version"
+    },
+    "source_url": "https://terminology.hl7.org/en/CodeSystem-v2-0203.html",
+    "verification_status": "synthetic_design",
+    "notes": "HL7 defines a patient internal identifier as unique within an assigning authority; it does not prescribe one national MRN shape. The prefix/pattern is deliberately fictional and must not be presented as a provider's real format."
+  },
+  {
+    "field_name": "health_insurance_member_id",
+    "jurisdiction": "US health insurance; plan/issuer",
+    "parameters": {
+      "format": "issuer-specific synthetic",
+      "recommended_pattern": "H[A-Z0-9]{11}",
+      "alphabet": "uppercase ASCII letters and digits",
+      "uniqueness": "unique within health_insurance_company_id and generation batch",
+      "generation": "balanced lengths/character mixes can be added as a recorded condition; preserve leading zeros if a numeric convention is used"
+    },
+    "source_url": "https://www.cms.gov/marketplace/outreach-and-education/downloads/c2c-sample-insurance-card.pdf",
+    "verification_status": "synthetic_design",
+    "notes": "CMS describes a member number as identifying a person for billing and notes that family member numbers may look similar. CMS does not establish one universal member-ID grammar; issuer names and formats here are fictional."
+  },
+  {
+    "field_name": "bank_id",
+    "jurisdiction": "local synthetic reference",
+    "parameters": {
+      "issuer_kind": "bank",
+      "display_name": "fictional display names sampled from a versioned local pool",
+      "identifier": "UUID foreign key",
+      "generation": "seeded local pool; no real bank-name-to-account-format inference"
+    },
+    "source_url": null,
+    "verification_status": "synthetic_design",
+    "notes": "bank_id is an internal UUID foreign key to reference.issuers. Issuer names and account rules are seeded locally for this experiment."
+  },
+  {
+    "field_name": "medical_provider_id",
+    "jurisdiction": "local synthetic reference",
+    "parameters": {
+      "issuer_kind": "medical_provider",
+      "display_name": "fictional display names sampled from a versioned local pool",
+      "identifier": "UUID foreign key",
+      "generation": "seeded local pool"
+    },
+    "source_url": null,
+    "verification_status": "synthetic_design",
+    "notes": "medical_provider_id is an internal UUID foreign key to reference.issuers; it is not a national provider identifier."
+  },
+  {
+    "field_name": "health_insurance_company_id",
+    "jurisdiction": "local synthetic reference",
+    "parameters": {
+      "issuer_kind": "health_insurer",
+      "display_name": "fictional display names sampled from a versioned local pool",
+      "identifier": "UUID foreign key",
+      "generation": "seeded local pool"
+    },
+    "source_url": null,
+    "verification_status": "synthetic_design",
+    "notes": "health_insurance_company_id is an internal UUID foreign key to reference.issuers; company names and member-ID rules are seeded locally."
+  },
+  {
+    "field_name": "username",
+    "jurisdiction": "synthetic application convention",
+    "parameters": {
+      "length": "6-24 characters",
+      "alphabet": "A-Z a-z 0-9 period underscore",
+      "pattern": "[A-Za-z0-9_.]{6,24}",
+      "generation": "include balanced name-derived, non-name, numeric-suffix, underscore, and period strata; avoid real service registration"
+    },
+    "source_url": null,
+    "verification_status": "synthetic_design",
+    "notes": "No universal username standard applies to this study. The rule is chosen to exercise context-sensitive detection while remaining compatible with the database constraint."
+  },
+  {
+    "field_name": "ip_address",
+    "jurisdiction": "IPv4 / IANA special-purpose registries",
+    "parameters": {
+      "canonical": "dotted decimal, four octets 0-255",
+      "recommended_blocks": [
+        "192.0.2.0/24",
+        "198.51.100.0/24",
+        "203.0.113.0/24"
+      ],
+      "generation": "sample host addresses from TEST-NET blocks, excluding network/broadcast addresses when a host-only convention is desired; record block as a stratum"
+    },
+    "source_url": "https://www.rfc-editor.org/info/rfc5737/",
+    "verification_status": "verified_external",
+    "notes": "RFC 5737 reserves the three TEST-NET blocks for documentation. IANA's special-purpose registry records their non-global, non-forwardable properties. This narrow reserved range is safe for examples but is not representative of public IP addresses."
+  }
+]

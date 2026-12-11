@@ -1,0 +1,560 @@
+[generation]
+entries = 100000
+seed = 42
+reference_date = 2026-09-06
+
+# Balanced allocation covers every included state/DC jurisdiction.
+[population]
+jurisdiction_sampling = "balanced"
+minimum_per_jurisdiction = 1000
+female_name_probability = 0.5
+unit_probability = 0.35
+unit_patterns = ["[0-9]{1,3}", "[0-9]{1,2}[A-Z]", "[A-Z][0-9]{1,2}"]
+unit_pattern_weights = [6, 3, 1]
+# Canonical clean spelling; case noise belongs in document variations below.
+name_case = "conventional"
+street_case = "conventional"
+name_overrides = { "mcmillen" = "McMillen", "mcdonald" = "McDonald" }
+
+[population.medical_records]
+patterns = ["[0-9]{8,10}", "[A-Z]{2}[0-9]{7,9}", "[A-Z0-9]{9,12}", "MRN[A-Z0-9]{8}"]
+weights = [4, 3, 2, 1]
+
+[population.insurance_members]
+patterns = ["[0-9]{9,12}", "[A-Z]{3}[0-9]{8,10}", "[A-Z0-9]{10,13}", "H[A-Z0-9]{11}"]
+weights = [3, 3, 3, 1]
+
+[population.usernames]
+styles = ["first_last", "initial_last", "name_digits", "random_alphanumeric", "word_pair"]
+weights = [3, 2, 2, 2, 1]
+minimum_length = 6
+maximum_length = 24
+suffix_digits = 4
+# Chance of adding digits to a name-based username attempt. Uniqueness retries
+# retain the chosen style; word pairs always include digits for sufficient capacity.
+name_suffix_probability = 0.65
+words = ["cedar", "river", "silver", "maple", "orbit", "cobalt", "meadow", "summit", "amber", "harbor"]
+
+[population.finance]
+brands = ["visa", "mastercard", "amex", "discover"]
+brand_weights = [1, 1, 1, 1]
+account_min_digits = 8
+account_max_digits = 17
+expiry_min_months = 1
+expiry_max_months = 48
+
+[population.issuers]
+banks = ["Capstone Sample Bank A", "Capstone Sample Bank B", "Capstone Sample Bank C"]
+medical_providers = ["Capstone Sample Medical Center A", "Capstone Sample Medical Center B", "Capstone Sample Medical Center C"]
+health_insurers = ["Capstone Sample Health Plan A", "Capstone Sample Health Plan B", "Capstone Sample Health Plan C"]
+
+[phone]
+# Chance of selecting an area code from the person's state.
+# 1.0 = 100%, 0.8 = 80%, 0.0 = always a different included state.
+# Each person gets an independent draw; this is not an exact dataset quota.
+same_state_probability = 1.0
+
+
+[documents]
+# Chance that a document is eligible for variations. 0.0 keeps every document clean.
+variation_probability = 1.0
+# Reuse the same seed and frozen config snapshot to reproduce planned variations.
+variation_seed = 42
+# Maximum planned edits. Independent mode samples a subset if exceeded.
+# Consistent mode reports an error so repeated fields cannot silently disagree.
+max_operations_per_document = 64
+# consistent = reuse choices for repeated fields; independent = redraw per occurrence.
+repeat_policy = "consistent"
+# Processing order. Within each category, use the order of sections in this file.
+category_order = ["formatting", "context", "layout", "corruption", "scan"]
+
+# CATALOG: every operation starts at probability 0.0, so the baseline stays clean.
+# Example: set phone_format.probability = 1.0 and choose format weights.
+# weights are relative: [8, 2] gives an 80/20 choice among two options.
+# Operation probability is per eligible occurrence/document/page as specified.
+# Missing fields and inapplicable operations are skipped and logged, not invented.
+# These are validated settings and planning controls. Rendering support must be
+# implemented explicitly; unsupported requested operations must fail, never vanish.
+
+# All choices display the same ten digits.
+[variations.phone_format]
+category = "formatting"
+scope = "occurrence"
+fields = ["full_phone_number"]
+probability = 0.0
+choices = ["{area}{exchange}{subscriber}", "({area}) {exchange}-{subscriber}", "{area}-{exchange}-{subscriber}", "{area}.{exchange}.{subscriber}", "{area} {exchange} {subscriber}", "({area}){exchange}{subscriber}"]
+weights = [1, 1, 1, 1, 1, 1]
+
+# Country-code presentation, independent of area-code geography.
+[variations.phone_country_prefix]
+category = "formatting"
+scope = "occurrence"
+fields = ["full_phone_number"]
+probability = 0.0
+choices = ["", "+1 ", "1 ", "+1", "1", "001 ", "tel:+1-"]
+weights = [1, 1, 1, 1, 1, 1, 1]
+
+# Synthetic document-only extension; record the added digits separately.
+[variations.phone_extension]
+category = "context"
+scope = "occurrence"
+fields = ["full_phone_number"]
+probability = 0.0
+choices = [" ext. {extension}", " x{extension}", " extension {extension}", " #{extension}"]
+weights = [1, 1, 1, 1]
+[variations.phone_extension.parameters]
+min_digits = 2
+max_digits = 6
+
+# Reorder available components; do not invent a middle name.
+[variations.name_order]
+category = "formatting"
+scope = "occurrence"
+fields = ["full_name"]
+probability = 0.0
+choices = ["{first_name} {last_name}", "{last_name}, {first_name}", "{last_name} / {first_name}"]
+weights = [1, 1, 1]
+
+# Initials remove information; classify separately from full names.
+[variations.name_initials]
+category = "corruption"
+scope = "occurrence"
+fields = ["full_name"]
+probability = 0.0
+choices = ["{first_initial}. {last_name}", "{first_name} {last_initial}.", "{first_initial}{last_initial}"]
+weights = [1, 1, 1]
+
+# Document-only title, not a verified personal attribute.
+[variations.name_title]
+category = "context"
+scope = "occurrence"
+fields = ["full_name"]
+probability = 0.0
+choices = ["Mx. {value}", "Dr. {value}", "Mr. {value}", "Ms. {value}"]
+weights = [1, 1, 1, 1]
+
+# Only apply when the relevant character exists.
+[variations.name_punctuation]
+category = "formatting"
+scope = "occurrence"
+fields = ["first_name", "last_name"]
+probability = 0.0
+choices = ["straight_apostrophe", "curly_apostrophe", "remove_apostrophe", "hyphen_to_space", "space_to_hyphen"]
+weights = [1, 1, 1, 1, 1]
+
+# Record accent loss versus equivalent Unicode normalization separately.
+[variations.name_accents]
+category = "corruption"
+scope = "occurrence"
+fields = ["first_name", "last_name"]
+probability = 0.0
+choices = ["remove_diacritics", "unicode_decomposed"]
+weights = [1, 1]
+
+# Use the recorded synthetic gender label; do not infer it from spelling.
+[variations.gender_display]
+category = "formatting"
+scope = "occurrence"
+fields = ["gender"]
+probability = 0.0
+choices = ["word", "single_letter", "uppercase_word", "lowercase_word"]
+weights = [1, 1, 1, 1]
+
+# Mappings are editable under parameters.suffixes.
+[variations.street_suffix]
+category = "formatting"
+scope = "occurrence"
+fields = ["street_suffix"]
+probability = 0.0
+choices = ["full", "abbreviation", "abbreviation_period", "alternate_spelling"]
+weights = [1, 1, 1, 1]
+[variations.street_suffix.parameters]
+suffixes = { "Street" = ["Street", "St", "St.", "Str", "Str."], "Avenue" = ["Avenue", "Ave", "Ave.", "Av"], "Road" = ["Road", "Rd", "Rd."], "Boulevard" = ["Boulevard", "Blvd", "Blvd."], "Drive" = ["Drive", "Dr", "Dr."], "Lane" = ["Lane", "Ln", "Ln."], "Court" = ["Court", "Ct", "Ct."], "Circle" = ["Circle", "Cir", "Cir."], "Place" = ["Place", "Pl", "Pl."], "Way" = ["Way", "Wy", "Wy."], "Trail" = ["Trail", "Trl", "Trl."], "Cove" = ["Cove", "Cv", "Cv."], "Parkway" = ["Parkway", "Pkwy", "Pkwy."] }
+
+# Expand only existing directional tokens, not letters inside street names.
+[variations.street_direction]
+category = "formatting"
+scope = "occurrence"
+fields = ["street_name"]
+probability = 0.0
+choices = ["full", "abbreviated", "abbreviated_period"]
+weights = [1, 1, 1]
+
+# Convert known ordinal tokens only; leave other street names alone.
+[variations.street_ordinal]
+category = "formatting"
+scope = "occurrence"
+fields = ["street_name"]
+probability = 0.0
+choices = ["numeric_ordinal", "spelled_ordinal"]
+weights = [1, 1]
+
+# Padding affects document display only.
+[variations.house_number]
+category = "formatting"
+scope = "occurrence"
+fields = ["street_number"]
+probability = 0.0
+choices = ["digits", "zero_padded", "number_prefix"]
+weights = [1, 1, 1]
+[variations.house_number.parameters]
+padding_width = 5
+prefix = "No. "
+
+# Use only if a unit exists. Suite versus apartment is an intentional wording condition.
+[variations.unit_label]
+category = "formatting"
+scope = "occurrence"
+fields = ["unit_number"]
+probability = 0.0
+choices = ["Unit {value}", "Apt {value}", "Apt. {value}", "Suite {value}", "Ste. {value}", "#{value}"]
+weights = [1, 1, 1, 1, 1, 1]
+
+# Recompose from the same address components.
+[variations.address_layout]
+category = "layout"
+scope = "occurrence"
+fields = ["full_address"]
+probability = 0.0
+choices = ["one_line_commas", "two_lines", "three_lines", "postal_first", "semicolon_separated"]
+weights = [1, 1, 1, 1, 1]
+
+# Maps to the same included state.
+[variations.state_display]
+category = "formatting"
+scope = "occurrence"
+fields = ["state"]
+probability = 0.0
+choices = ["two_letter", "full_name", "two_letter_periods"]
+weights = [1, 1, 1]
+
+# Removing leading zero is information loss. Never invent ZIP+4 as accurate data.
+[variations.zip_display]
+category = "formatting"
+scope = "occurrence"
+fields = ["zip_code"]
+probability = 0.0
+choices = ["five_digits", "space_after_three", "hyphen_after_three", "remove_leading_zero"]
+weights = [1, 1, 1, 1]
+
+# Ambiguous date order and two-digit years need recorded interpretation.
+[variations.date_display]
+category = "formatting"
+scope = "occurrence"
+fields = ["date_of_birth", "passport_issue_date", "passport_exp_date"]
+probability = 0.0
+choices = ["YYYY-MM-DD", "MM/DD/YYYY", "M/D/YYYY", "DD/MM/YYYY", "MM-DD-YY", "DD Mon YYYY", "Month D, YYYY", "YYYYMMDD"]
+weights = [1, 1, 1, 1, 1, 1, 1, 1]
+
+# Month/year only; never invent an expiration day.
+[variations.card_expiry_display]
+category = "formatting"
+scope = "occurrence"
+fields = ["credit_card_exp_date"]
+probability = 0.0
+choices = ["MM/YY", "MM/YYYY", "MM-YY", "YYYY-MM", "Month YYYY"]
+weights = [1, 1, 1, 1, 1]
+
+# The group boundaries remain 3-2-4.
+[variations.ssn_display]
+category = "formatting"
+scope = "occurrence"
+fields = ["social_security_number"]
+probability = 0.0
+choices = ["{d0_3}{d3_5}{d5_9}", "{d0_3}-{d3_5}-{d5_9}", "{d0_3} {d3_5} {d5_9}", "{d0_3}.{d3_5}.{d5_9}"]
+weights = [1, 1, 1, 1]
+
+# Chunk lengths and separators belong to this display condition, not issuer rules.
+[variations.identifier_grouping]
+category = "formatting"
+scope = "occurrence"
+fields = ["dl_number", "passport_number", "bank_account_number", "medical_record_number", "health_insurance_member_id"]
+probability = 0.0
+choices = ["none", "spaces", "hyphens", "periods"]
+weights = [1, 1, 1, 1]
+[variations.identifier_grouping.parameters]
+chunk_length = 3
+
+# Brand-aware grouping uses 4-6-5 for Amex and 4-4-4-4 for selected sixteen-digit cards.
+[variations.card_number_display]
+category = "formatting"
+scope = "occurrence"
+fields = ["credit_card_number"]
+probability = 0.0
+choices = ["ungrouped", "brand_grouped_spaces", "brand_grouped_hyphens", "four_digit_chunks"]
+weights = [1, 1, 1, 1]
+
+# Short codes follow user names VS, MC, AX, DS.
+[variations.card_brand_display]
+category = "formatting"
+scope = "occurrence"
+fields = ["credit_card_type"]
+probability = 0.0
+choices = ["full_name", "short_code", "uppercase", "lowercase"]
+weights = [1, 1, 1, 1]
+[variations.card_brand_display.parameters]
+aliases = { "visa" = "VS", "mastercard" = "MC", "amex" = "AX", "discover" = "DS" }
+
+# Use aliases of the same fictional issuer, not another issuer.
+[variations.issuer_display]
+category = "context"
+scope = "occurrence"
+fields = ["bank_name", "health_insurance_company"]
+probability = 0.0
+choices = ["full_name", "configured_alias", "initials"]
+weights = [1, 1, 1]
+[variations.issuer_display.parameters]
+aliases = {  }
+
+# Wrappers are document context; canonical username stays unchanged.
+[variations.username_display]
+category = "context"
+scope = "occurrence"
+fields = ["username"]
+probability = 0.0
+choices = ["{value}", "@{value}", "user:{value}", "/{value}"]
+weights = [1, 1, 1, 1]
+
+# Zero-padded octets and defanged forms are display variants, not new canonical IPs.
+[variations.ip_display]
+category = "formatting"
+scope = "occurrence"
+fields = ["ip_address"]
+probability = 0.0
+choices = ["dotted_decimal", "bracketed", "dots_as_bracket_dot", "dots_as_word", "spaces_around_dots", "zero_padded_octets"]
+weights = [1, 1, 1, 1, 1, 1]
+
+# Applies only to letters. Case-sensitive identifiers require a content-change flag.
+[variations.capitalization]
+category = "formatting"
+scope = "occurrence"
+fields = ["*"]
+probability = 0.0
+choices = ["lowercase", "uppercase", "title_case", "alternating_case", "random_case"]
+weights = [1, 1, 1, 1, 1]
+
+# Distinguish Unicode rendering from changed identifier content.
+[variations.unicode_style]
+category = "formatting"
+scope = "occurrence"
+fields = ["*"]
+probability = 0.0
+choices = ["fullwidth_digits", "fullwidth_letters", "arabic_indic_digits", "smart_quotes", "nonbreaking_hyphens"]
+weights = [1, 1, 1, 1, 1]
+
+# Minimum/maximum padding controls are below.
+[variations.field_padding]
+category = "formatting"
+scope = "occurrence"
+fields = ["*"]
+probability = 0.0
+choices = ["leading_spaces", "trailing_spaces", "both", "tabs"]
+weights = [1, 1, 1, 1]
+[variations.field_padding.parameters]
+min_characters = 1
+max_characters = 4
+
+# Invisible separators still count toward character offsets.
+[variations.internal_whitespace]
+category = "formatting"
+scope = "occurrence"
+fields = ["*"]
+probability = 0.0
+choices = ["double_spaces", "tabs", "nonbreaking_spaces", "thin_spaces", "zero_width_spaces", "remove_spaces"]
+weights = [1, 1, 1, 1, 1, 1]
+
+# Rename labels using configured aliases; do not rename truth fields.
+[variations.labels]
+category = "context"
+scope = "document"
+fields = ["*"]
+probability = 0.0
+choices = ["abbreviate", "synonym", "omit", "move_after_value", "label_on_previous_line"]
+weights = [1, 1, 1, 1, 1]
+[variations.labels.parameters]
+aliases = { "full_phone_number" = ["Phone", "Telephone", "Tel.", "Contact number"], "date_of_birth" = ["Date of birth", "DOB", "Birth date"], "social_security_number" = ["SSN", "Social Security number"], "dl_number" = ["License number", "DL #"], "passport_number" = ["Passport number", "Passport #"], "bank_account_number" = ["Account number", "Acct #"], "medical_record_number" = ["Medical record number", "MRN"], "health_insurance_member_id" = ["Member ID", "Subscriber number"] }
+
+# An omitted field is not a missed detection. Record it as absent from this document.
+[variations.field_omission]
+category = "context"
+scope = "document"
+fields = ["*"]
+probability = 0.0
+choices = ["omit_selected_field"]
+weights = [1]
+
+# Every displayed occurrence requires its own answer-key span.
+[variations.field_repetition]
+category = "layout"
+scope = "document"
+fields = ["*"]
+probability = 0.0
+choices = ["repeat_inline", "repeat_in_footer", "repeat_in_second_section"]
+weights = [1, 1, 1]
+[variations.field_repetition.parameters]
+min_repetitions = 1
+max_repetitions = 3
+
+# Reorder selected fields without changing values.
+[variations.field_order]
+category = "layout"
+scope = "document"
+fields = ["*"]
+probability = 0.0
+choices = ["shuffle", "reverse", "group_by_category"]
+weights = [1, 1, 1]
+
+# Separator can be chosen once per document.
+[variations.label_value_separator]
+category = "layout"
+scope = "document"
+fields = ["*"]
+probability = 0.0
+choices = [": ", " = ", " - ", "\t", "\n", " | "]
+weights = [1, 1, 1, 1, 1, 1]
+
+# Store exact final characters and offsets.
+[variations.line_endings]
+category = "layout"
+scope = "document"
+fields = ["*"]
+probability = 0.0
+choices = ["LF", "CRLF", "CR"]
+weights = [1, 1, 1]
+
+# Hard wrapping inside identifiers needs fragment annotations.
+[variations.line_wrap]
+category = "layout"
+scope = "document"
+fields = ["*"]
+probability = 0.0
+choices = ["word_boundary", "inside_identifier"]
+weights = [1, 1]
+[variations.line_wrap.parameters]
+min_columns = 30
+max_columns = 80
+
+# Visual column layout requires the future document renderer.
+[variations.columns]
+category = "layout"
+scope = "document"
+fields = ["*"]
+probability = 0.0
+choices = ["single_column", "two_columns", "three_columns", "table"]
+weights = [1, 1, 1, 1]
+
+# Use configurable synthetic distractor text, never unannotated copied PII.
+[variations.surrounding_text]
+category = "context"
+scope = "document"
+fields = ["*"]
+probability = 0.0
+choices = ["short_prose", "long_prose", "unrelated_numbers", "duplicate_labels", "header_footer"]
+weights = [1, 1, 1, 1, 1]
+[variations.surrounding_text.parameters]
+snippets = ["Reference number: 123456", "Page 1 of 2", "Please review the information below."]
+min_snippets = 1
+max_snippets = 3
+
+# True value changes stay separate from formatting-only results.
+[variations.character_substitution]
+category = "corruption"
+scope = "occurrence"
+fields = ["*"]
+probability = 0.0
+choices = ["ocr_confusion", "keyboard_neighbor", "random_same_class"]
+weights = [1, 1, 1]
+[variations.character_substitution.parameters]
+min_edits = 1
+max_edits = 2
+confusions = { "0" = ["O", "o"], "1" = ["I", "l"], "5" = ["S"], "8" = ["B"], "rn" = ["m"], "cl" = ["d"] }
+
+# Track exactly which characters disappeared.
+[variations.character_deletion]
+category = "corruption"
+scope = "occurrence"
+fields = ["*"]
+probability = 0.0
+choices = ["random_position", "first_character", "last_character"]
+weights = [1, 1, 1]
+[variations.character_deletion.parameters]
+min_edits = 1
+max_edits = 2
+
+# Track inserted characters and their positions.
+[variations.character_insertion]
+category = "corruption"
+scope = "occurrence"
+fields = ["*"]
+probability = 0.0
+choices = ["duplicate_character", "random_digit", "random_letter", "punctuation"]
+weights = [1, 1, 1, 1]
+[variations.character_insertion.parameters]
+min_edits = 1
+max_edits = 2
+
+# Do not modify canonical values.
+[variations.character_transposition]
+category = "corruption"
+scope = "occurrence"
+fields = ["*"]
+probability = 0.0
+choices = ["adjacent_pair", "two_positions"]
+weights = [1, 1]
+[variations.character_transposition.parameters]
+min_edits = 1
+max_edits = 1
+
+# Already-masked input is a separate experimental condition.
+[variations.partial_mask]
+category = "corruption"
+scope = "occurrence"
+fields = ["social_security_number", "bank_account_number", "credit_card_number", "dl_number", "passport_number"]
+probability = 0.0
+choices = ["keep_last", "keep_first", "mask_middle"]
+weights = [1, 1, 1]
+[variations.partial_mask.parameters]
+keep_characters = 4
+mask_character = "*"
+
+# Retained length is configurable below.
+[variations.field_truncation]
+category = "corruption"
+scope = "occurrence"
+fields = ["*"]
+probability = 0.0
+choices = ["keep_first", "keep_last"]
+weights = [1, 1]
+[variations.field_truncation.parameters]
+keep_characters = 6
+
+# Requires rendering; record actual font file/version.
+[variations.visual_font]
+category = "scan"
+scope = "document"
+fields = ["*"]
+probability = 0.0
+choices = ["standard", "monospace", "condensed", "serif", "mixed"]
+weights = [1, 1, 1, 1, 1]
+[variations.visual_font.parameters]
+minimum_points = 8
+maximum_points = 14
+
+# Pixel operations require rendered pages plus OCR and coordinate alignment.
+[variations.visual_degradation]
+category = "scan"
+scope = "page"
+fields = ["*"]
+probability = 0.0
+choices = ["rotation", "blur", "noise", "low_contrast", "jpeg_compression", "downsample", "faint_text", "clipped_margin"]
+weights = [1, 1, 1, 1, 1, 1, 1, 1]
+[variations.visual_degradation.parameters]
+rotation_min_degrees = -3.0
+rotation_max_degrees = 3.0
+blur_radius_pixels = 1.0
+noise_fraction = 0.01
+contrast_multiplier = 0.7
+jpeg_quality = 60
+dpi = 150
+opacity = 0.7
+clip_margin_pixels = 8

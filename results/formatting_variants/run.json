@@ -1,0 +1,137 @@
+{
+  "created_utc": "2026-10-30T05:24:58.695828+00:00",
+  "runs": [
+    "output/sdp_inspections/20261030T051836Z_93b1527c",
+    "output/sdp_inspections/20261030T052422Z_211f227c",
+    "output/sdp_inspections/20261030T052423Z_4ae53585",
+    "output/sdp_inspections/20261030T052426Z_8018593e"
+  ],
+  "keys": "output/answer_keys/20261030T050600Z_bf7fba8b",
+  "documents_scored": 2550,
+  "documents_in_key_not_scored": 0,
+  "missing_examples": [],
+  "failures": [
+    {
+      "run": "20261030T051836Z_93b1527c",
+      "document_id": "RSV-838c24de-103",
+      "file": "output/text_extractions/20261030T050600Z_bf7fba8b/document_variants__street_suffix__reservation_cards__reservations_838c24de.json",
+      "status": "failed",
+      "http": [
+        429,
+        429,
+        429,
+        429
+      ],
+      "recovered": true
+    },
+    {
+      "run": "20261030T051836Z_93b1527c",
+      "document_id": "RSV-838c24de-105",
+      "file": "output/text_extractions/20261030T050600Z_bf7fba8b/document_variants__street_suffix__reservation_cards__reservations_838c24de.json",
+      "status": "failed",
+      "http": [
+        429,
+        429,
+        429,
+        429
+      ],
+      "recovered": true
+    },
+    {
+      "run": "20261030T051836Z_93b1527c",
+      "document_id": "RSV-838c24de-126",
+      "file": "output/text_extractions/20261030T050600Z_bf7fba8b/document_variants__street_suffix__reservation_cards__reservations_838c24de.json",
+      "status": "failed",
+      "http": [
+        429,
+        429,
+        429,
+        429
+      ],
+      "recovered": true
+    },
+    {
+      "run": "20261030T051836Z_93b1527c",
+      "document_id": "RSV-838c24de-137",
+      "file": "output/text_extractions/20261030T050600Z_bf7fba8b/document_variants__street_suffix__reservation_cards__reservations_838c24de.json",
+      "status": "failed",
+      "http": [
+        429,
+        429,
+        429,
+        429
+      ],
+      "recovered": true
+    },
+    {
+      "run": "20261030T051836Z_93b1527c",
+      "document_id": "RSV-838c24de-141",
+      "file": "output/text_extractions/20261030T050600Z_bf7fba8b/document_variants__street_suffix__reservation_cards__reservations_838c24de.json",
+      "status": "failed",
+      "http": [
+        429,
+        429,
+        429,
+        429
+      ],
+      "recovered": true
+    },
+    {
+      "run": "20261030T051836Z_93b1527c",
+      "document_id": "RSV-838c24de-104",
+      "file": "output/text_extractions/20261030T050600Z_bf7fba8b/guest_folios__reservations_838c24de.json",
+      "status": "failed",
+      "http": [
+        429,
+        429,
+        429,
+        429
+      ],
+      "recovered": true
+    },
+    {
+      "run": "20261030T051836Z_93b1527c",
+      "document_id": "RSV-838c24de-123",
+      "file": "output/text_extractions/20261030T050600Z_bf7fba8b/guest_folios__reservations_838c24de.json",
+      "status": "failed",
+      "http": [
+        429,
+        429,
+        429,
+        429
+      ],
+      "recovered": true
+    },
+    {
+      "run": "20261030T051836Z_93b1527c",
+      "document_id": "RSV-838c24de-139",
+      "file": "output/text_extractions/20261030T050600Z_bf7fba8b/guest_folios__reservations_838c24de.json",
+      "status": "failed",
+      "http": [
+        429,
+        429,
+        429,
+        429
+      ],
+      "recovered": true
+    },
+    {
+      "run": "20261030T051836Z_93b1527c",
+      "document_id": "RSV-838c24de-111",
+      "file": "output/text_extractions/20261030T050600Z_bf7fba8b/reservation_cards__reservations_838c24de.json",
+      "status": "failed",
+      "http": [
+        429,
+        429,
+        429,
+        429
+      ],
+      "recovered": true
+    }
+  ],
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 2026103001,
+    "clusters": 210
+  }
+}

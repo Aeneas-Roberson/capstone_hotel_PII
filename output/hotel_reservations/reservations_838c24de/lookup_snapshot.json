@@ -1,0 +1,711 @@
+{
+  "rooms": [
+    {
+      "room_number": 101,
+      "room_type_code": "XKLN",
+      "room_type_name": "King Penthouse Suite"
+    },
+    {
+      "room_number": 102,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 103,
+      "room_type_code": "KWHN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 104,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 105,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 106,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 107,
+      "room_type_code": "XKLN",
+      "room_type_name": "King Penthouse Suite"
+    },
+    {
+      "room_number": 108,
+      "room_type_code": "XDBN",
+      "room_type_name": "Two Queen Beds with Sofa Sleeper"
+    },
+    {
+      "room_number": 109,
+      "room_type_code": "XDBN",
+      "room_type_name": "Two Queen Beds with Sofa Sleeper"
+    },
+    {
+      "room_number": 110,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 201,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 202,
+      "room_type_code": "KWHN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 203,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 204,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 205,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 206,
+      "room_type_code": "XFTN",
+      "room_type_name": "King Suite with Separate Living Area"
+    },
+    {
+      "room_number": 207,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 208,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 209,
+      "room_type_code": "XFTN",
+      "room_type_name": "King Suite with Separate Living Area"
+    },
+    {
+      "room_number": 210,
+      "room_type_code": "XFTN",
+      "room_type_name": "King Suite with Separate Living Area"
+    },
+    {
+      "room_number": 211,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 212,
+      "room_type_code": "XDBN",
+      "room_type_name": "Two Queen Beds with Sofa Sleeper"
+    },
+    {
+      "room_number": 213,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 214,
+      "room_type_code": "XKLN",
+      "room_type_name": "King Penthouse Suite"
+    },
+    {
+      "room_number": 215,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 216,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 217,
+      "room_type_code": "XDBN",
+      "room_type_name": "Two Queen Beds with Sofa Sleeper"
+    },
+    {
+      "room_number": 218,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 219,
+      "room_type_code": "XKLN",
+      "room_type_name": "King Penthouse Suite"
+    },
+    {
+      "room_number": 220,
+      "room_type_code": "XKLN",
+      "room_type_name": "King Penthouse Suite"
+    },
+    {
+      "room_number": 221,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 222,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 223,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 224,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 225,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 226,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 227,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 228,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 229,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 230,
+      "room_type_code": "XFTN",
+      "room_type_name": "King Suite with Separate Living Area"
+    },
+    {
+      "room_number": 231,
+      "room_type_code": "TWBN",
+      "room_type_name": "Two Full-Size Beds with Accessible Bathroom"
+    },
+    {
+      "room_number": 232,
+      "room_type_code": "XKLN",
+      "room_type_name": "King Penthouse Suite"
+    },
+    {
+      "room_number": 233,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 234,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 235,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 236,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 301,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 302,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 303,
+      "room_type_code": "KWEN",
+      "room_type_name": "King Bedroom with Accessible Bathroom"
+    },
+    {
+      "room_number": 304,
+      "room_type_code": "TWBN",
+      "room_type_name": "Two Full-Size Beds with Accessible Bathroom"
+    },
+    {
+      "room_number": 305,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 306,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 307,
+      "room_type_code": "XFTN",
+      "room_type_name": "King Suite with Separate Living Area"
+    },
+    {
+      "room_number": 308,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 309,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 310,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 311,
+      "room_type_code": "KWEN",
+      "room_type_name": "King Bedroom with Accessible Bathroom"
+    },
+    {
+      "room_number": 312,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 313,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 314,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 315,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 316,
+      "room_type_code": "XKLN",
+      "room_type_name": "King Penthouse Suite"
+    },
+    {
+      "room_number": 317,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 318,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 319,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 320,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 321,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 322,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 323,
+      "room_type_code": "XKLN",
+      "room_type_name": "King Penthouse Suite"
+    },
+    {
+      "room_number": 324,
+      "room_type_code": "XKLN",
+      "room_type_name": "King Penthouse Suite"
+    },
+    {
+      "room_number": 325,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 326,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 327,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 328,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 329,
+      "room_type_code": "XKLN",
+      "room_type_name": "King Penthouse Suite"
+    },
+    {
+      "room_number": 330,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 331,
+      "room_type_code": "XDBN",
+      "room_type_name": "Two Queen Beds with Sofa Sleeper"
+    },
+    {
+      "room_number": 332,
+      "room_type_code": "XDBN",
+      "room_type_name": "Two Queen Beds with Sofa Sleeper"
+    },
+    {
+      "room_number": 333,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 334,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 335,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 336,
+      "room_type_code": "XDBN",
+      "room_type_name": "Two Queen Beds with Sofa Sleeper"
+    },
+    {
+      "room_number": 337,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 338,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 401,
+      "room_type_code": "XKLN",
+      "room_type_name": "King Penthouse Suite"
+    },
+    {
+      "room_number": 402,
+      "room_type_code": "XDBN",
+      "room_type_name": "Two Queen Beds with Sofa Sleeper"
+    },
+    {
+      "room_number": 403,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 404,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 405,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 406,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 407,
+      "room_type_code": "XKLN",
+      "room_type_name": "King Penthouse Suite"
+    },
+    {
+      "room_number": 408,
+      "room_type_code": "KWEN",
+      "room_type_name": "King Bedroom with Accessible Bathroom"
+    },
+    {
+      "room_number": 409,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 410,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 411,
+      "room_type_code": "XKLN",
+      "room_type_name": "King Penthouse Suite"
+    },
+    {
+      "room_number": 412,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 413,
+      "room_type_code": "KEXN",
+      "room_type_name": "Standard King Bedroom"
+    },
+    {
+      "room_number": 414,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 415,
+      "room_type_code": "XDBN",
+      "room_type_name": "Two Queen Beds with Sofa Sleeper"
+    },
+    {
+      "room_number": 416,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    },
+    {
+      "room_number": 417,
+      "room_type_code": "TQNN",
+      "room_type_name": "Two Queen Beds"
+    }
+  ],
+  "rates": [
+    {
+      "rate_code": "IAD09",
+      "nightly_room_rate": "151.18"
+    },
+    {
+      "rate_code": "IAO0G",
+      "nightly_room_rate": "173.53"
+    },
+    {
+      "rate_code": "IAU0Q",
+      "nightly_room_rate": "138.59"
+    },
+    {
+      "rate_code": "IBS7B",
+      "nightly_room_rate": "151.81"
+    },
+    {
+      "rate_code": "IBS7G",
+      "nightly_room_rate": "112.76"
+    },
+    {
+      "rate_code": "IBV0C",
+      "nightly_room_rate": "159.66"
+    },
+    {
+      "rate_code": "IDD2Y",
+      "nightly_room_rate": "123.83"
+    },
+    {
+      "rate_code": "IEG12",
+      "nightly_room_rate": "176.95"
+    },
+    {
+      "rate_code": "IEJ1A",
+      "nightly_room_rate": "159.21"
+    },
+    {
+      "rate_code": "IFV5C",
+      "nightly_room_rate": "173.13"
+    },
+    {
+      "rate_code": "IFY8S",
+      "nightly_room_rate": "139.15"
+    },
+    {
+      "rate_code": "IGA7V",
+      "nightly_room_rate": "148.30"
+    },
+    {
+      "rate_code": "IHR4V",
+      "nightly_room_rate": "111.90"
+    },
+    {
+      "rate_code": "IIB95",
+      "nightly_room_rate": "120.24"
+    },
+    {
+      "rate_code": "IJD84",
+      "nightly_room_rate": "101.21"
+    },
+    {
+      "rate_code": "IJN65",
+      "nightly_room_rate": "145.95"
+    },
+    {
+      "rate_code": "IJX9J",
+      "nightly_room_rate": "143.30"
+    },
+    {
+      "rate_code": "IJZ28",
+      "nightly_room_rate": "131.58"
+    },
+    {
+      "rate_code": "ILU4Z",
+      "nightly_room_rate": "165.41"
+    },
+    {
+      "rate_code": "ILU95",
+      "nightly_room_rate": "139.07"
+    },
+    {
+      "rate_code": "ILX05",
+      "nightly_room_rate": "173.66"
+    },
+    {
+      "rate_code": "IMN1T",
+      "nightly_room_rate": "133.77"
+    },
+    {
+      "rate_code": "INF0G",
+      "nightly_room_rate": "85.68"
+    },
+    {
+      "rate_code": "INJ7J",
+      "nightly_room_rate": "151.30"
+    },
+    {
+      "rate_code": "IOG19",
+      "nightly_room_rate": "107.21"
+    },
+    {
+      "rate_code": "IOJ9R",
+      "nightly_room_rate": "86.37"
+    },
+    {
+      "rate_code": "IOK7G",
+      "nightly_room_rate": "168.50"
+    },
+    {
+      "rate_code": "IOX66",
+      "nightly_room_rate": "118.34"
+    },
+    {
+      "rate_code": "IPZ97",
+      "nightly_room_rate": "161.64"
+    },
+    {
+      "rate_code": "IQF8U",
+      "nightly_room_rate": "138.81"
+    },
+    {
+      "rate_code": "IQH6F",
+      "nightly_room_rate": "170.11"
+    },
+    {
+      "rate_code": "IQO0K",
+      "nightly_room_rate": "135.43"
+    },
+    {
+      "rate_code": "IQT4Q",
+      "nightly_room_rate": "152.69"
+    },
+    {
+      "rate_code": "IRE5R",
+      "nightly_room_rate": "111.12"
+    },
+    {
+      "rate_code": "IRJ4G",
+      "nightly_room_rate": "142.32"
+    },
+    {
+      "rate_code": "IRZ5O",
+      "nightly_room_rate": "94.51"
+    },
+    {
+      "rate_code": "ISZ6C",
+      "nightly_room_rate": "86.07"
+    },
+    {
+      "rate_code": "ITK7B",
+      "nightly_room_rate": "172.46"
+    },
+    {
+      "rate_code": "ITM4I",
+      "nightly_room_rate": "139.51"
+    },
+    {
+      "rate_code": "ITQ3A",
+      "nightly_room_rate": "104.48"
+    },
+    {
+      "rate_code": "IUE41",
+      "nightly_room_rate": "172.45"
+    },
+    {
+      "rate_code": "IUF9A",
+      "nightly_room_rate": "169.39"
+    },
+    {
+      "rate_code": "IVE0M",
+      "nightly_room_rate": "174.46"
+    },
+    {
+      "rate_code": "IVF04",
+      "nightly_room_rate": "86.80"
+    },
+    {
+      "rate_code": "IVG32",
+      "nightly_room_rate": "137.82"
+    },
+    {
+      "rate_code": "IVX0U",
+      "nightly_room_rate": "94.32"
+    },
+    {
+      "rate_code": "IXW2N",
+      "nightly_room_rate": "148.09"
+    },
+    {
+      "rate_code": "IYR2C",
+      "nightly_room_rate": "168.14"
+    },
+    {
+      "rate_code": "IZI0J",
+      "nightly_room_rate": "121.91"
+    },
+    {
+      "rate_code": "IZY7H",
+      "nightly_room_rate": "113.97"
+    }
+  ]
+}

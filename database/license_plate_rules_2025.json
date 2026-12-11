@@ -1,0 +1,1553 @@
+{
+  "version": "2025-state-rules-v2",
+  "reviewed_on": "2026-10-26",
+  "scope": "50 states plus DC; selected ordinary passenger serial families compatible with 2025, including retained older plates. Not an exhaustive DMV issuance emulator.",
+  "sampling_policy": "Position pools may deliberately select only earlier series or a conservative subset of otherwise permitted letters. These restrictions are dataset choices, not assertions that other characters are illegal. County and renewal-month codes are synthetic attributes, independent of profile address/stay date.",
+  "states": {
+    "AK": {
+      "state": "AK",
+      "name": "Alaska",
+      "format_example": "ABC 123",
+      "positions": [
+        "GH",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        " ",
+        "123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Flag passenger series; sample established G/H prefixes and numbers 100\u2013999.",
+      "sources": [
+        {
+          "url": "https://dmv.alaska.gov/vehicle-services/license-plates/",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/AK",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/AK.txt"
+        }
+      ]
+    },
+    "AL": {
+      "state": "AL",
+      "name": "Alabama",
+      "format_example": "1A12345 / 12A1234",
+      "positions": [],
+      "notes": "County code 1\u201367, A series, numeric subset of the seven-character county sequence; variable suffix width. County is sampled independently of address.",
+      "sources": [
+        {
+          "url": "https://www.revenue.alabama.gov/motor-vehicle/license-plate-and-registration-information/",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/AL",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/AL.txt"
+        }
+      ],
+      "kind": "county",
+      "counties": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "county_style": "AL"
+    },
+    "AR": {
+      "state": "AR",
+      "name": "Arkansas",
+      "format_example": "ABC 12D",
+      "positions": [
+        "A",
+        "ABCDEFGHIJKLMNPRSTUVWXYZ",
+        "ABCDEFGHIJKLMNPRSTUVWXYZ",
+        " ",
+        "0123456789",
+        "0123456789",
+        "ABCDEFGHIJKLMNPRSTUVWXYZ"
+      ],
+      "notes": "2021 passenger layout; A-prefix subset.",
+      "sources": [
+        {
+          "url": "https://www.licenseplates.cc/AR",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/AR.txt"
+        }
+      ]
+    },
+    "AZ": {
+      "state": "AZ",
+      "name": "Arizona",
+      "format_example": "ABA1BC",
+      "positions": [
+        "ABCDEFGHJKLMNPRSTVWXYZ0123456789",
+        "ABCDEFGHJKLMNPRSTVWXYZ0123456789",
+        "A",
+        "0123456789",
+        "ABCDEFGHJKLMNPRSTVWXYZ0123456789",
+        "AB"
+      ],
+      "notes": "2021 six-character mixed sequence; fourth position numeric; I/O/Q/U excluded. Sample early third-position A, final A/B subset.",
+      "sources": [
+        {
+          "url": "https://azdot.gov/news/your-eyes-dont-deceive-you-new-license-plate-numbers-are-different",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/AZ",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/AZ.txt"
+        },
+        {
+          "url": "https://www.licenseplates.cc/arizona.php",
+          "type": "collector numbering analysis"
+        }
+      ]
+    },
+    "CA": {
+      "state": "CA",
+      "name": "California",
+      "format_example": "1ABC123",
+      "positions": [
+        "678",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Pre-2026 seven-character passenger format; I/O/Q allowed only in middle letter. Sample 6\u20138 first digits.",
+      "sources": [
+        {
+          "url": "https://www.dmv.ca.gov/portal/handbook/vehicle-industry-registration-procedures-manual-2/special-plates/personalized-configurations-mandatory-refusal/",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/CA",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/CA.txt"
+        }
+      ]
+    },
+    "CO": {
+      "state": "CO",
+      "name": "Colorado",
+      "format_example": "ABC-D12",
+      "positions": [
+        "ABCD",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "-",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "2018 all-purpose layout, all letters available; sampled earlier prefix block.",
+      "sources": [
+        {
+          "url": "https://dmv.colorado.gov/standard-license-plates",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/CO",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/CO.txt"
+        }
+      ]
+    },
+    "CT": {
+      "state": "CT",
+      "name": "Connecticut",
+      "format_example": "AB-12345",
+      "positions": [
+        "AB",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "-",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "2015 passenger layout; I/O/Q omitted; sampled A/B prefix block.",
+      "sources": [
+        {
+          "url": "https://portal.ct.gov/dmv/vehicle-services/get-vanity-special-plates",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/CT",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/CT.txt"
+        }
+      ]
+    },
+    "DC": {
+      "state": "DC",
+      "name": "District of Columbia",
+      "format_example": "AB 1234",
+      "positions": [
+        "FGH",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        " ",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Two letters and four digits; sampled established F/G/H block.",
+      "sources": [
+        {
+          "url": "https://www.licenseplates.cc/DC",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/DC.txt"
+        }
+      ]
+    },
+    "DE": {
+      "state": "DE",
+      "name": "Delaware",
+      "format_example": "123456",
+      "positions": [
+        "123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Passenger numbers range 1\u2013999999; sample six-digit numbers without a leading zero.",
+      "sources": [
+        {
+          "url": "https://www.licenseplates.cc/DE",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/DE.txt"
+        }
+      ]
+    },
+    "FL": {
+      "state": "FL",
+      "name": "Florida",
+      "format_example": "ABC D12",
+      "positions": [
+        "ABCD",
+        "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+        "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+        " ",
+        "ABCDEFGHIJKLMNPQRSTUVWXYZ",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Sunshine State layout in use 2009\u20132025; omit O. Sample established A\u2013D prefixes.",
+      "sources": [
+        {
+          "url": "https://www.flhsmv.gov/motor-vehicles-tags-titles/license-plates-registration/",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/FL",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/FL.txt"
+        }
+      ]
+    },
+    "GA": {
+      "state": "GA",
+      "name": "Georgia",
+      "format_example": "ABC1234",
+      "positions": [
+        "C",
+        "ABCDEFGHJKLMNPQRSTUVWXYZ",
+        "ABCDEFGHJKLMNPQRSTUVWXYZ",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "2012 passenger layout; sample C-series with a conservative I/O-free letter subset. Do not use the new 2026 six-character series.",
+      "sources": [
+        {
+          "url": "https://dor.georgia.gov/georgia-standard-license-plate-designs",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/GA",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/GA.txt"
+        }
+      ]
+    },
+    "HI": {
+      "state": "HI",
+      "name": "Hawaii",
+      "format_example": "ABC 123",
+      "positions": [],
+      "notes": "County-specific passenger prefix subsets: Hawaii HAA\u2013HMZ; Honolulu N-series (no A/E/U in second position); Maui L-series; Kauai KA\u2013KD. No I/O/Q. Issuing county sampled independently of home city.",
+      "sources": [
+        {
+          "url": "https://hidot.hawaii.gov/highways/motorcycle/motor-vehicle-registration/",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/HI",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/HI.txt"
+        }
+      ],
+      "kind": "hawaii"
+    },
+    "IA": {
+      "state": "IA",
+      "name": "Iowa",
+      "format_example": "ABC 123",
+      "positions": [
+        "HJK",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        " ",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "2018 series; sampled H/J/K prefixes and conservative I/O/Q-free subset.",
+      "sources": [
+        {
+          "url": "https://iowadot.gov/registration-plates/license-plates",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/IA",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/IA.txt"
+        }
+      ]
+    },
+    "ID": {
+      "state": "ID",
+      "name": "Idaho",
+      "format_example": "1A 1234U",
+      "positions": [],
+      "notes": "County designator plus four digits and U: numeric subset of the 2020 mixed series. County sampled independently.",
+      "sources": [
+        {
+          "url": "https://www.licenseplates.cc/ID",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/ID.txt"
+        }
+      ],
+      "kind": "county",
+      "county_style": "ID",
+      "counties": [
+        "1A",
+        "2A",
+        "1B",
+        "2B",
+        "3B",
+        "4B",
+        "5B",
+        "6B",
+        "7B",
+        "8B",
+        "9B",
+        "10B",
+        "1C",
+        "2C",
+        "3C",
+        "4C",
+        "5C",
+        "6C",
+        "7C",
+        "E",
+        "1F",
+        "2F",
+        "1G",
+        "2G",
+        "3G",
+        "4G",
+        "I",
+        "1J",
+        "2J",
+        "K",
+        "1L",
+        "2L",
+        "3L",
+        "4L",
+        "1M",
+        "2M",
+        "N",
+        "1O",
+        "2O",
+        "1P",
+        "2P",
+        "S",
+        "1T",
+        "2T",
+        "V",
+        "W"
+      ]
+    },
+    "IL": {
+      "state": "IL",
+      "name": "Illinois",
+      "format_example": "AB 12345",
+      "positions": [
+        "ABCD",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        " ",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "2017 passenger series; sample earlier prefixes, five-digit numeric component at least 01000. Conservative I/O/Q-free sample.",
+      "sources": [
+        {
+          "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/vsd934.pdf",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/IL",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/IL.txt"
+        }
+      ],
+      "number_slice": [
+        3,
+        8
+      ],
+      "number_min": 1000
+    },
+    "IN": {
+      "state": "IN",
+      "name": "Indiana",
+      "format_example": "123ABC",
+      "positions": [
+        "123456789",
+        "0123456789",
+        "0123456789",
+        "ABCDEFGHJKLMNPQRSTUVWYZ",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "notes": "Passenger 3-digit/3-letter option. First letter excludes I/O and unobserved X; other letter positions permit all letters.",
+      "sources": [
+        {
+          "url": "https://www.in.gov/bmv/files/PLP_Quick_Reference_for_Customers.pdf",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/IN",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/IN.txt"
+        }
+      ]
+    },
+    "KS": {
+      "state": "KS",
+      "name": "Kansas",
+      "format_example": "1234ABC",
+      "positions": [
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "A",
+        "BCDE",
+        "ABCDEFGHJKLMNPRSTUVWXYZ"
+      ],
+      "notes": "Seven-character sequence introduced in 2024; sample early A[B\u2013E] suffixes. Conservative I/O/Q-free last letter.",
+      "sources": [
+        {
+          "url": "https://www.ksrevenue.gov/dovnewplate.html",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/KS",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/KS.txt"
+        }
+      ]
+    },
+    "KY": {
+      "state": "KY",
+      "name": "Kentucky",
+      "format_example": "A1B234",
+      "positions": [
+        "ABCDE",
+        "0123456789",
+        "ABCDEFGHJKLMNPRSTVWXYZ",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "2020 A0A000 layout; omit I/O/Q/U; sample earlier prefixes.",
+      "sources": [
+        {
+          "url": "https://www.kentucky.gov/Pages/Activity-stream.aspx?n=DepartmentofTransportation&prId=134",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/KY",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/KY.txt"
+        }
+      ]
+    },
+    "LA": {
+      "state": "LA",
+      "name": "Louisiana",
+      "format_example": "123 ABC",
+      "positions": [
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "ABCDEFG",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+      ],
+      "notes": "Pelican number-first layout, pre-2025 suffix subset; older Pelican plates remain compatible with the scenario.",
+      "sources": [
+        {
+          "url": "https://expresslane.dps.louisiana.gov/plate/plate.aspx",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/LA",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/LA.txt"
+        }
+      ]
+    },
+    "MA": {
+      "state": "MA",
+      "name": "Massachusetts",
+      "format_example": "1ABC 23",
+      "positions": [
+        "123456789",
+        "ABCDEFGHJKLMNPRSTVWXYZ",
+        "ABCDEFGHJKLMNPRSTVWXYZ",
+        "ABCDEFGHJKLMNPRSTVWXYZ",
+        " ",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "2018-era 0AAA00 layout; final digit is expiry month (0=October, 1\u20139=Jan\u2013Sep). Conservative I/O/Q/U-free subset.",
+      "sources": [
+        {
+          "url": "https://www.mass.gov/doc/passenger-plates-manual-0/download",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/MA",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/MA.txt"
+        }
+      ]
+    },
+    "MD": {
+      "state": "MD",
+      "name": "Maryland",
+      "format_example": "1AB2345",
+      "positions": [
+        "123456789",
+        "CD",
+        "ABCDEFGHJKLMNPRSTVWXYZ",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "2016 series; no I/O/Q/U; first digit nonzero, sample earlier C/D letter block.",
+      "sources": [
+        {
+          "url": "https://egov.maryland.gov/mva/idvr/support/userguide",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/MD",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/MD.txt"
+        }
+      ]
+    },
+    "ME": {
+      "state": "ME",
+      "name": "Maine",
+      "format_example": "1234 AB",
+      "positions": [
+        "123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        " ",
+        "RSTVWX",
+        "ABCDEFGHJKLMNPQRSTUVWXYZ"
+      ],
+      "notes": "Chickadee-era four-digit/two-letter layout, valid during 2025 and retainable on replacement plates. Exclude problematic suffixes through selected R/S/T/V/W/X blocks and I/O-free final letter; new Pine Tree numbers begin May 2025.",
+      "sources": [
+        {
+          "url": "https://www1.maine.gov/sos/bmv/vehicles/pine-tree-plate",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/ME",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/ME.txt"
+        }
+      ]
+    },
+    "MI": {
+      "state": "MI",
+      "name": "Michigan",
+      "format_example": "ABC 1234",
+      "positions": [
+        "D",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        " ",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Pure Michigan standard 2013 series; sample D prefix and conservative I/O/Q-free subset.",
+      "sources": [
+        {
+          "url": "https://www.licenseplates.cc/MI",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/MI.txt"
+        }
+      ]
+    },
+    "MN": {
+      "state": "MN",
+      "name": "Minnesota",
+      "format_example": "ABC 123",
+      "positions": [
+        "BCDFGHJKL",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        " ",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Current prefix layout; sample earlier over-the-counter prefixes, conservative I/O/Q-free subset.",
+      "sources": [
+        {
+          "url": "https://www.licenseplates.cc/MN",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/MN.txt"
+        }
+      ]
+    },
+    "MO": {
+      "state": "MO",
+      "name": "Missouri",
+      "format_example": "AB1 C2D",
+      "positions": [],
+      "notes": "2018 passenger format; first letter tied to one of 12 renewal months. Digits at positions 3 and 5 jointly range 01\u201399; O excluded, I/Q also omitted in the sampling subset.",
+      "sources": [
+        {
+          "url": "https://dor.mo.gov/motor-vehicle/titling-registration/about-license-plates.html",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/MO",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/MO.txt"
+        }
+      ],
+      "kind": "missouri"
+    },
+    "MS": {
+      "state": "MS",
+      "name": "Mississippi",
+      "format_example": "ABC 123",
+      "positions": [],
+      "notes": "2024 county allocation: selected documented county ranges (Adams AD, Amite AM, Benton BE, Clay CY, Clarke CK, Leake LJ). No O and no numeric 666. County sampled independently of home city.",
+      "sources": [
+        {
+          "url": "https://www.dor.ms.gov/news/design-chosen-2024-mississippi-license-plate",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/MS",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/MS.txt"
+        }
+      ],
+      "kind": "mississippi"
+    },
+    "MT": {
+      "state": "MT",
+      "name": "Montana",
+      "format_example": "1-12345A / 12-1234A",
+      "positions": [],
+      "notes": "2010 passenger sequence, retained during 2025. County 1\u201356; suffix width depends on county code length. Use A suffix numeric subset. Avoid May-2025-only new layout because profiles are reused all year.",
+      "sources": [
+        {
+          "url": "https://mvdmt.gov/license-plate-information/standard-license-plates/",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/MT",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/MT.txt"
+        }
+      ],
+      "kind": "county",
+      "county_style": "MT",
+      "counties": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ]
+    },
+    "NC": {
+      "state": "NC",
+      "name": "North Carolina",
+      "format_example": "ABC-1234",
+      "positions": [
+        "BCDEFHJK",
+        "ABCDEFHJKLMNPRSTVWXYZ",
+        "ABCDEFHJKLMNPRSTVWXYZ",
+        "-",
+        "123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "First in Flight layout; omit G/I/O/Q/U; sample earlier prefixes and numbers 1001\u20139999.",
+      "sources": [
+        {
+          "url": "https://www.licenseplates.cc/NC",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/NC.txt"
+        }
+      ],
+      "number_slice": [
+        4,
+        8
+      ],
+      "number_min": 1001
+    },
+    "ND": {
+      "state": "ND",
+      "name": "North Dakota",
+      "format_example": "123 ABC",
+      "positions": [
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        " ",
+        "ABCD",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ"
+      ],
+      "notes": "Number-first Badlands layout; sampled A\u2013D suffix block and conservative I/O/Q-free subset.",
+      "sources": [
+        {
+          "url": "https://www.dot.nd.gov/motor-vehicle/license-plates",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/ND",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/ND.txt"
+        }
+      ]
+    },
+    "NE": {
+      "state": "NE",
+      "name": "Nebraska",
+      "format_example": "1-A1234 / 12-A123",
+      "positions": [],
+      "notes": "County-coded 2023 layout; counties 1/2/59 instead use metro ABC123. For county plates use A\u2013C and width based on code length.",
+      "sources": [
+        {
+          "url": "https://www.nebraskalegislature.gov/laws/statutes.php?print=true&statute=60-370",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/NE",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/NE.txt"
+        }
+      ],
+      "kind": "county",
+      "county_style": "NE",
+      "counties": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ]
+    },
+    "NH": {
+      "state": "NH",
+      "name": "New Hampshire",
+      "format_example": "123 4567",
+      "positions": [
+        "1234",
+        "0123456789",
+        "0123456789",
+        " ",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Seven digits on 1999 base; sample established one-to-four-million range.",
+      "sources": [
+        {
+          "url": "https://gc.nh.gov/rules/state_agencies/saf-c500.html",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/NH",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/NH.txt"
+        }
+      ]
+    },
+    "NJ": {
+      "state": "NJ",
+      "name": "New Jersey",
+      "format_example": "A12-BCD",
+      "positions": [
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "123456789",
+        "0123456789",
+        "-",
+        "FGHJKL",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ"
+      ],
+      "notes": "2010 A10AAA layout; 10\u201399 numeric component, no I/O/Q; sample established suffix blocks.",
+      "sources": [
+        {
+          "url": "https://www.nj.gov/mvc/vehicles/standplates.htm",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/NJ",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/NJ.txt"
+        }
+      ]
+    },
+    "NM": {
+      "state": "NM",
+      "name": "New Mexico",
+      "format_example": "ABC 123",
+      "positions": [
+        "MN",
+        "ABCDFGHJKLMNPRSTWXYZ",
+        "ABCDFGHJKLMNPRSTWXYZ",
+        " ",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Turquoise passenger option, established M/N prefixes; exclude E/I/O/U/Q/V.",
+      "sources": [
+        {
+          "url": "https://www.mvd.newmexico.gov/vehicles/license-plates/",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/NM",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/NM.txt"
+        }
+      ]
+    },
+    "NV": {
+      "state": "NV",
+      "name": "Nevada",
+      "format_example": "123-4A5",
+      "positions": [
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "-",
+        "0123456789",
+        "ABCD",
+        "0123456789"
+      ],
+      "notes": "2016 Home Means Nevada counter series, digit at position 4 after separator; sample A\u2013D in only letter position. Collector documents exact 123-4A5 layout; official overview also lists older 123-A45.",
+      "sources": [
+        {
+          "url": "https://dmv.nv.gov/platesmain.htm",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/NV",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/NV.txt"
+        }
+      ]
+    },
+    "NY": {
+      "state": "NY",
+      "name": "New York",
+      "format_example": "ABC-1234",
+      "positions": [
+        "GHJ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "-",
+        "123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Retained Empire Gold-era passenger layout; sample G/H/J prefixes, conservative I/O/Q-free subset. Avoid recalled/unissued KC ranges.",
+      "sources": [
+        {
+          "url": "https://www.licenseplates.cc/NY",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/NY.txt"
+        }
+      ]
+    },
+    "OH": {
+      "state": "OH",
+      "name": "Ohio",
+      "format_example": "ABC 1234",
+      "positions": [
+        "GH",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "ABCDEFGHJKLMNPQRSTUVWXYZ",
+        " ",
+        "123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Established Ohio Pride G/H passenger prefixes valid in 2025. I/O only in second letter; Q allowed second/third. Numeric component 1000\u20139999.",
+      "sources": [
+        {
+          "url": "https://ohiobmv.gov/vr-sp-geninfo.aspx",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/OH",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/OH.txt"
+        }
+      ]
+    },
+    "OK": {
+      "state": "OK",
+      "name": "Oklahoma",
+      "format_example": "ABC 123",
+      "positions": [
+        "P",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        " ",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Passenger prefix layout; sampled P-series on Scissortail/Iconic bases. Conservative I/O/Q-free subset.",
+      "sources": [
+        {
+          "url": "https://oklahoma.gov/ltgovpinnell/newsroom/2024/august/lt--governor-pinnell-and-service-oklahoma-announce-new-license-p.html",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/OK",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/OK.txt"
+        }
+      ]
+    },
+    "OR": {
+      "state": "OR",
+      "name": "Oregon",
+      "format_example": "123 ABC",
+      "positions": [
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        " ",
+        "BCDFGHJK",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ"
+      ],
+      "notes": "Tree base number-first series since 2004; sampled established suffix blocks with conservative I/O/Q-free subset.",
+      "sources": [
+        {
+          "url": "https://www.oregon.gov/ODOT/Forms/DMV/6726.pdf",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/OR",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/OR.txt"
+        }
+      ]
+    },
+    "PA": {
+      "state": "PA",
+      "name": "Pennsylvania",
+      "format_example": "ABC-1234",
+      "positions": [
+        "JKL",
+        "BCDFGHJKLMNPRSTVWXYZ",
+        "ABCDEFGHJKLMNPRSTVWXYZ",
+        "-",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Retained visitPA layout; I/O/Q/U excluded throughout; A/E also excluded in middle letter.",
+      "sources": [
+        {
+          "url": "https://www.pa.gov/agencies/dmv/vehicle-services/registration-plates/standard-issue-registration-plate",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/PA",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/PA.txt"
+        }
+      ]
+    },
+    "RI": {
+      "state": "RI",
+      "name": "Rhode Island",
+      "format_example": "1AB 234",
+      "positions": [
+        "1",
+        "ABCDEFGHJKLMNPRSTVWXYZ",
+        "ABCDEFGHJKLMNPRSTVWXYZ",
+        " ",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "2023 passenger layout; sample 1-prefix and conservative I/O/Q/U-free letter subset.",
+      "sources": [
+        {
+          "url": "https://dmv.ri.gov/registrations-plates-titles/license-plates/plate-types",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/RI",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/RI.txt"
+        }
+      ]
+    },
+    "SC": {
+      "state": "SC",
+      "name": "South Carolina",
+      "format_example": "ABC 123",
+      "positions": [
+        "LMNPRST",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        " ",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Retained 2016 passenger layout; pre-2025 issued block; mail-out number-first plates also exist but are outside this selected family.",
+      "sources": [
+        {
+          "url": "https://dmv.sc.gov/Vehicle-Owners/Registration/License-Plates",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/SC",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/SC.txt"
+        }
+      ]
+    },
+    "SD": {
+      "state": "SD",
+      "name": "South Dakota",
+      "format_example": "1AB 123 / 12A 123",
+      "positions": [],
+      "notes": "Selected 2023 county layouts using documented county blocks: Minnehaha 1FE\u20131FZ; Gregory 30S; Harding 35H. County sampled independently.",
+      "sources": [
+        {
+          "url": "https://dor.sd.gov/individuals/motor-vehicle/all-vehicles-title-fees-registration/",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/SD",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/SD.txt"
+        }
+      ],
+      "kind": "south_dakota"
+    },
+    "TN": {
+      "state": "TN",
+      "name": "Tennessee",
+      "format_example": "ABC 1234",
+      "positions": [
+        "B",
+        "BCDFGHJKLMNPQRSTVWXZ",
+        "BCDFGHJKLMNPQRSTVWXZ",
+        " ",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "2022 standard letters-first series. Exclude vowels and Y; sample B prefix.",
+      "sources": [
+        {
+          "url": "https://www.tn.gov/revenue/title-and-registration/license-plates/additional-license-plate-information/standard-plate-faq.html",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/TN",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/TN.txt"
+        }
+      ]
+    },
+    "TX": {
+      "state": "TX",
+      "name": "Texas",
+      "format_example": "ABC-1234",
+      "positions": [
+        "MNPRST",
+        "BCDFGHJKLMNPRSTVWXYZ",
+        "BCDFGHJKLMNPRSTVWXYZ",
+        "-",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Texas Classic 2012 series; vowels/Q excluded, sampled established M\u2013T block.",
+      "sources": [
+        {
+          "url": "https://www.txdmv.gov/motorists/license-plates",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/TX",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/TX.txt"
+        }
+      ]
+    },
+    "UT": {
+      "state": "UT",
+      "name": "Utah",
+      "format_example": "A12 3BC",
+      "positions": [
+        "A",
+        "0123456789",
+        "0123456789",
+        " ",
+        "0123456789",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ"
+      ],
+      "notes": "Skier passenger family; A plus three digits and two letters; sampled conservative I/O/Q-free subset. Dormant A-series numbers reused in 2025.",
+      "sources": [
+        {
+          "url": "https://dmv.utah.gov/plates/license-plates/",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/UT",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/UT.txt"
+        }
+      ]
+    },
+    "VA": {
+      "state": "VA",
+      "name": "Virginia",
+      "format_example": "ABC-1234",
+      "positions": [
+        "TUV",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "-",
+        "123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Lovers passenger family; no I/O/Q; established T/U/V prefixes.",
+      "sources": [
+        {
+          "url": "https://www.dmv.virginia.gov/news/media",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/VA",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/VA.txt"
+        }
+      ]
+    },
+    "VT": {
+      "state": "VT",
+      "name": "Vermont",
+      "format_example": "ABC 123",
+      "positions": [
+        "GHK",
+        "ABCDEFGHKLMNPRSTUVWXYZ",
+        "ABCDEFGHKLMNPRSTUVWXYZ",
+        " ",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "Passenger layout; omit I/J/O/Q, U/V/Z are permitted since late 2023. Sample established prefixes.",
+      "sources": [
+        {
+          "url": "https://dmv.vermont.gov/registrations/license-plates",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/VT",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/VT.txt"
+        }
+      ]
+    },
+    "WA": {
+      "state": "WA",
+      "name": "Washington",
+      "format_example": "ABC1234",
+      "positions": [
+        "AB",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "2009 seven-character passenger series; I/O/Q excluded in third letter only. Sample established A/B prefixes.",
+      "sources": [
+        {
+          "url": "https://wsp.wa.gov/wp-content/uploads/2026/02/Washington-DOL-License-Plates.pdf",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/WA",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/WA.txt"
+        }
+      ]
+    },
+    "WI": {
+      "state": "WI",
+      "name": "Wisconsin",
+      "format_example": "ABC-1234",
+      "positions": [
+        "A",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "ABCDEFGHJKLMNPRSTUVWXYZ",
+        "-",
+        "0123456789",
+        "0123456789",
+        "0123456789",
+        "0123456789"
+      ],
+      "notes": "2017 seven-character A-series; no I/O/Q. B series begins February 2025, so A avoids later-year dependency.",
+      "sources": [
+        {
+          "url": "https://wisconsindot.gov/Pages/about-wisdot/newsroom/news-rel/020625bplate.aspx",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/WI",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/WI.txt"
+        }
+      ]
+    },
+    "WV": {
+      "state": "WV",
+      "name": "West Virginia",
+      "format_example": "1AB 234",
+      "positions": [],
+      "notes": "Retained 1995-base six-character month-coded format: 1\u20139=Jan\u2013Sep, O/N/D=Oct\u2013Dec. Sample B\u2013H second letter to avoid October OM/ON/OS exceptions.",
+      "sources": [
+        {
+          "url": "https://transportation.wv.gov/DMV/DMVFormSearch/PLATE-POSTERS.pdf",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/WV",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/WV.txt"
+        }
+      ],
+      "kind": "west_virginia"
+    },
+    "WY": {
+      "state": "WY",
+      "name": "Wyoming",
+      "format_example": "1P1234 / 12P1234",
+      "positions": [],
+      "notes": "2025 series: real county code 1\u201323 plus passenger class P and numeric subset 1000\u20131999. No dash in stored identifier.",
+      "sources": [
+        {
+          "url": "https://www.uwyo.edu/transportation/parking/license-plate-format.html",
+          "type": "issuing authority or government reference"
+        },
+        {
+          "url": "https://www.licenseplates.cc/WY",
+          "type": "collector observations and series history",
+          "local_snapshot": "reference_examples/license_plate_research/WY.txt"
+        }
+      ],
+      "kind": "county",
+      "county_style": "WY",
+      "counties": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  }
+}

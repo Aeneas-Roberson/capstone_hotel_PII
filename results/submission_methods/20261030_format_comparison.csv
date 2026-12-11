@@ -1,0 +1,26 @@
+variant,category,f1_text,f1_text repeat,f1_PDF,f1_OCR text,f1_JSON packed,f1_JSON size-only
+clean,person_name,0.910,0.910,0.906,0.906,0.875,0.483
+clean,street_address,0.938,0.938,0.897,0.932,0.828,0.666
+clean,phone,0.973,0.973,0.973,0.947,0.973,0.825
+clean,email,0.999,0.999,0.999,0.991,0.999,0.861
+clean,all,0.929,0.929,0.918,0.923,0.889,0.614
+lowercase,person_name,0.943,0.943,0.934,0.937,0.927,0.426
+lowercase,street_address,0.865,0.866,0.793,0.875,0.764,0.623
+lowercase,phone,0.973,0.973,0.973,0.965,0.973,0.854
+lowercase,email,0.999,0.999,0.999,0.990,0.999,0.881
+lowercase,all,0.930,0.930,0.915,0.931,0.909,0.586
+uppercase,person_name,0.911,0.911,0.903,0.900,0.859,0.456
+uppercase,street_address,0.850,0.850,0.847,0.872,0.814,0.616
+uppercase,phone,0.974,0.974,0.974,0.949,0.974,0.789
+uppercase,email,0.999,0.999,0.999,0.993,0.999,0.837
+uppercase,all,0.906,0.906,0.907,0.907,0.879,0.583
+street_suffix,person_name,0.910,0.910,0.905,0.906,0.875,0.485
+street_suffix,street_address,0.903,0.905,0.737,0.893,0.633,0.508
+street_suffix,phone,0.973,0.973,0.973,0.941,0.973,0.849
+street_suffix,email,0.999,0.999,0.999,0.991,0.999,0.877
+street_suffix,all,0.922,0.922,0.891,0.914,0.859,0.591
+phone_format,person_name,0.910,0.910,0.906,0.906,0.875,0.483
+phone_format,street_address,0.938,0.938,0.902,0.925,0.834,0.678
+phone_format,phone,0.973,0.973,0.973,0.921,0.973,0.822
+phone_format,email,0.999,0.999,0.999,0.990,0.999,0.858
+phone_format,all,0.929,0.929,0.919,0.919,0.890,0.615
